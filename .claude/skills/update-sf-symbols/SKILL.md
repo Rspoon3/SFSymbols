@@ -10,52 +10,39 @@ Regenerates `Sources/SFSymbols/**` from the installed SF Symbols app using the
 commands from the repository root.
 
 ## 0. Prerequisites
-- Install the target **SF Symbols Beta app** at `/Applications/SF Symbols Beta.app`.
+- Install the target **SF Symbols app** (or the beta) at `/Applications/SF Symbols.app` or `/Applications/SF Symbols Beta.app`.
 - Run on the **latest macOS** — only the system CoreGlyphs bundle is OS-tied (it
   supplies deprecation aliases, availability, and category mappings). Restrictions,
   Unicode points, and the Draw category come from the app itself (OS-independent), so
   this is purely about keeping CoreGlyphs' deprecation/availability data current.
-- **Xcode command-line tools** (`lldb`, `codesign`, `otool`) — required for automatic
-  Draw-category extraction (step 1). Verify with `xcode-select -p`.
-- Confirm the version you're targeting: `defaults read "/Applications/SF Symbols Beta.app/Contents/Info.plist" CFBundleShortVersionString` (and `CFBundleVersion`).
+- Confirm the version you're targeting: `defaults read "/Applications/SF Symbols.app/Contents/Info.plist" CFBundleShortVersionString` (and `CFBundleVersion`).
 
-## 1. Draw category (automatic)
-Draw membership is in **no** metadata file — the app computes it at render time from
-glyph geometry. The pipeline extracts it automatically (step 2 runs it; or run it
-standalone):
-```bash
-swift run --package-path Tools sfsym-gen draw --app "/Applications/SF Symbols Beta.app" --output draw.txt
-```
-How it works (`Tools/Sources/SFSymbolsGenKit/DrawExtraction.swift`): it clones the app,
-ad-hoc re-signs the copy with `get-task-allow`, then drives the app's own
-`UnifiedSymbolAnnotation.hasDrawInfo` under lldb — calling its draw-check function for
-every glyph. Takes ~2 min with a progress bar. The throwaway app copy **freezes while
-lldb drives it — that's expected**; it's killed when done. It **soft-fails** to a manual
-clipboard prompt (select **Draw** → ⌘A → ⌘⇧C) if anything goes wrong.
+## 1. Draw category (copy from the app, every release)
+Draw membership is in **no** metadata file; the app reads it from stored per-layer draw
+data in the font. The reliable source is the app's own list. In SF Symbols, select
+**Draw** in the sidebar, press ⌘A, then ⌘⇧C, and either save the clipboard to
+`draw.txt` in the repo root or let `sfsym-gen update` prompt for it. The copy has one
+name per **base symbol** (774 in SF Symbols 27.3). The tool adds every variant from
+`base_symbols_map.json` (`.fill`, `.circle`, `.slash`, …), giving the sidebar total
+(1,654 in 27.3), so check that the printed total matches the count the app shows next
+to Draw. A list with fewer than 100 names is rejected so a stale clipboard cannot wipe
+the category. `draw.txt` is deleted after the run.
 
-**If auto-extraction can't locate the draw-check function** (it moves every app build),
-find it by hand and pass `--draw-func`:
-```bash
-SF="/Applications/SF Symbols Beta.app/Contents/Frameworks/SFSymbolsShared.framework/Versions/A/SFSymbolsShared"
-APP="/Applications/SF Symbols Beta.app/Contents/MacOS/SF Symbols Beta"
-nm "$SF" | grep -i hasDrawInfo | swift demangle          # confirm the getter still exists
-otool -arch arm64 -tV "$APP" | grep -n hasDrawInfoSbvg    # its SOLE caller (the `bl`)
-# → scroll up to the nearest function prologue after a `ret`/`brk`; pass that as:
-#   sfsym-gen update --draw-func 0x…
-```
-If the `hasDrawInfo` getter is renamed/removed entirely, the method needs revisiting
-(it's the anchor for both auto-detection and the disassembly).
+
+There is no automatic extraction: the app offers no way to read the list, and the
+stored per-layer draw data over-includes about 24 base symbols, so the copied list is
+the source of truth. Repeat this step every release.
 
 ## 2. Run the update
 ```bash
-swift run --package-path Tools sfsym-gen update --app "/Applications/SF Symbols Beta.app"
+swift run --package-path Tools sfsym-gen update --app "/Applications/SF Symbols.app"
 ```
-This auto-extracts the Draw category (step 1, unless `draw.txt` is already staged),
+This reads the Draw list (step 1: `draw.txt` if staged, otherwise the clipboard prompt),
 decrypts use-restrictions from the font, merges CoreGlyphs ∪ app metadata (so symbols
 for an unreleased OS are included), applies Draw + restrictions, writes the generated
 sources, and cleans up temp files. The decrypt step **soft-fails** to CoreGlyphs-only
-restrictions if the private symbol is unavailable; Draw soft-fails to a manual prompt.
-Pass `--draw-func 0x…` here too if Draw auto-detection needs an override (see step 1).
+restrictions if the private symbol is unavailable. If `draw.txt` is absent it prompts
+for the Draw list (step 1).
 
 ## 3. Verify
 ```bash
@@ -73,8 +60,10 @@ git diff --stat -- Sources
 
 ## 4. Version + changelog
 - Bump the README version badge.
-- Add a `CHANGELOG.md` entry. Align the package version with the **SF Symbols app
-  release** (e.g. SF Symbols 8.0 → package `8.0`), not a single OS number.
+- Add a `CHANGELOG.md` entry. The package uses its own sequential versioning (a new
+  OS's symbols are normally a minor bump, e.g. `3.2.1` → `3.3`); it does **not** track
+  the SF Symbols app number (Apple now versions the app by year, e.g. `27.3 (157)`).
+  Record the app version/build the data was generated from in the changelog body.
 - Note new symbol counts, metadata refreshes, and any Draw/restriction deltas.
 
 ## Notes

@@ -37,14 +37,40 @@ fileprivate func fourCC(_ s: String) -> UInt32 {
     s.utf8.reduce(0) { ($0 << 8) | UInt32($1) }
 }
 
+/// Locates the app's `CoreGlyphsLib` binary. Older SF Symbols builds nest it inside
+/// `SFSymbolsShared.framework`; SF Symbols 27.x ships it at the top level of `Frameworks`.
+func coreGlyphsLibURL(appPath: String) -> URL? {
+    let frameworks = URL(fileURLWithPath: appPath).appendingPathComponent("Contents/Frameworks")
+    let relativePaths = [
+        "CoreGlyphsLib.framework/Versions/A/CoreGlyphsLib",
+        "SFSymbolsShared.framework/Versions/A/Frameworks/CoreGlyphsLib.framework/Versions/A/CoreGlyphsLib",
+    ]
+    return relativePaths
+        .map { frameworks.appendingPathComponent($0) }
+        .first { FileManager.default.fileExists(atPath: $0.path) }
+}
+
+/// `dlopen`s the app's `CoreGlyphsLib`. SF Symbols 27.x links it against
+/// `@rpath/CoreSVG.framework`, which this process can't resolve, so the app's own
+/// copy (a sibling in `Contents/Frameworks`) is loaded first when present.
+func loadCoreGlyphsLib(at coreGlyphsLib: URL) -> Bool {
+    // …/Frameworks/CoreGlyphsLib.framework/Versions/A/CoreGlyphsLib → …/Frameworks
+    let frameworks = coreGlyphsLib
+        .deletingLastPathComponent().deletingLastPathComponent()
+        .deletingLastPathComponent().deletingLastPathComponent()
+    let coreSVG = frameworks.appendingPathComponent("CoreSVG.framework/Versions/A/CoreSVG")
+    if FileManager.default.fileExists(atPath: coreSVG.path) {
+        _ = dlopen(coreSVG.path, RTLD_NOW | RTLD_GLOBAL)
+    }
+    return dlopen(coreGlyphsLib.path, RTLD_NOW) != nil
+}
+
 /// Decrypts the app font's obfuscated `symp` CSV table and returns it as a string.
 /// Returns nil on any failure (missing framework/font, decryptor symbol changed, …).
 /// Shared by the use-restriction and Draw-category extractors.
 func decryptedSympCSV(appPath: String) -> String? {
-    let coreGlyphsLib = URL(fileURLWithPath: appPath)
-        .appendingPathComponent("Contents/Frameworks/SFSymbolsShared.framework/Versions/A/Frameworks/CoreGlyphsLib.framework/Versions/A/CoreGlyphsLib")
-    guard FileManager.default.fileExists(atPath: coreGlyphsLib.path),
-          dlopen(coreGlyphsLib.path, RTLD_NOW) != nil else { return nil }
+    guard let coreGlyphsLib = coreGlyphsLibURL(appPath: appPath),
+          loadCoreGlyphsLib(at: coreGlyphsLib) else { return nil }
 
     let fontURL = URL(fileURLWithPath: appPath)
         .appendingPathComponent("Contents/Resources/Fonts/SFSymbolsFallback.otf")
@@ -123,12 +149,7 @@ fileprivate func parseCSV(_ text: String) -> [[String]] {
 /// changing, dlopen failure, etc.) just logs a warning and returns without
 /// writing the file, leaving restrictions to be sourced from CoreGlyphs.
 func generateFontRestrictions(appPath: String, workingDir: URL) {
-    let frameworksDir = URL(fileURLWithPath: appPath)
-        .appendingPathComponent("Contents/Frameworks/SFSymbolsShared.framework/Versions/A/Frameworks")
-    let coreGlyphsLib = frameworksDir
-        .appendingPathComponent("CoreGlyphsLib.framework/Versions/A/CoreGlyphsLib")
-
-    guard FileManager.default.fileExists(atPath: coreGlyphsLib.path) else {
+    guard let coreGlyphsLib = coreGlyphsLibURL(appPath: appPath) else {
         print("⚠️  CoreGlyphsLib not found in the app bundle — using CoreGlyphs restrictions only.")
         return
     }
@@ -136,7 +157,7 @@ func generateFontRestrictions(appPath: String, workingDir: URL) {
     // Resolve the private decryptor symbol at runtime. The @_silgen_name binding
     // stays undefined at link time (-undefined dynamic_lookup) and is satisfied
     // once CoreGlyphsLib is loaded here.
-    guard dlopen(coreGlyphsLib.path, RTLD_NOW) != nil else {
+    guard loadCoreGlyphsLib(at: coreGlyphsLib) else {
         let message = dlerror().map { String(cString: $0) } ?? "unknown error"
         print("⚠️  Could not dlopen CoreGlyphsLib (\(message)). Falling back to CoreGlyphs restrictions.")
         return

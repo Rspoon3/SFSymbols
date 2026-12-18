@@ -30,7 +30,7 @@ The `sfsym-gen` executable is a thin ArgumentParser wrapper over these.
 ## The `update` pipeline (`runUpdate`)
 
 ```
-            ┌─► [1] Draw category   (DrawExtraction.swift)  drive app's hasDrawInfo under lldb → draw.txt
+            ┌─► [1] Draw category   (UpdatePipeline.swift)     app's copied Draw list → draw.txt (+ variants)
 SF Symbols ─┤
    app      ├─► [2] Decrypt          (Decrypt.swift)        font `symp` table → font_restrictions.tsv
             │
@@ -39,11 +39,11 @@ CoreGlyphs ─┼─► [3] Generate         (GenerateSymbolsJSON)  merge → sy
             └─► [4] Write sources     (UpdatePipeline.swift) symbols.json → Sources/SFSymbols/**
 ```
 
-Step 1 auto-extracts the Draw category by driving the app's own `hasDrawInfo` logic
-(clone + ad-hoc re-sign the app, then call its draw-check function for every glyph
-under lldb — see `DrawExtraction.swift`). It soft-fails
-to a manual clipboard prompt. Use `sfsym-gen draw` to run just this step, or
-`--draw-func 0x…` to override the auto-detected function address after an app update.
+Step 1 reads `draw.txt` (or prompts for the app's copied Draw list: select Draw, ⌘A,
+⌘⇧C). The list holds one name per base symbol; variants from `base_symbols_map.json` are
+added in step 3, which gives the app's sidebar total. Lists under 100 names are rejected.
+There is no automatic extraction (the former lldb extractor and `sfsym-gen draw` were
+removed), so repeat the copy every release.
 
 Steps 1–3 communicate through small files in a temp working directory (`draw.txt`,
 `font_restrictions.tsv`, `symbols.json`) — the same boundaries the original scripts
@@ -63,7 +63,7 @@ used, which is why the output is byte-for-byte identical to the old pipeline.
 | System CoreGlyphs bundle (`/System/Library/CoreServices/CoreGlyphs.bundle`) | **primary, OS-tied** | names, availability, deprecation aliases, category mappings |
 | SF Symbols app `Metadata/` | **union/supplement, OS-independent** | symbols for an unreleased OS not yet in CoreGlyphs, layersets, category labels, search terms |
 | SF Symbols font `symp` table (decrypted) | **authoritative, OS-independent** | use-restriction text + Unicode code points for every symbol, incl. unreleased-OS symbols CoreGlyphs lacks |
-| App's own `hasDrawInfo` (driven under lldb) | **Draw category, OS-independent** | the Draw category membership (computed at render time; not present in any metadata file) |
+| App's copied Draw list + `base_symbols_map.json` | **Draw category, OS-independent** | the Draw category membership (not present in any metadata file) |
 
 Only the **CoreGlyphs** row is tied to the installed OS, so run the pipeline on the
 **latest macOS** to keep its deprecation/availability/category data current. The other
@@ -108,7 +108,7 @@ name (`nm … | swift demangle | grep decryptObfuscated`) if a future app build 
 
 ```bash
 # Full symbol update (from the repo root):
-swift run --package-path Tools sfsym-gen update --app "/Applications/SF Symbols Beta.app"
+swift run --package-path Tools sfsym-gen update --app "/Applications/SF Symbols.app"
 
 # Regenerate wrappers from an Xcode-exported documentation RTF:
 swift run --package-path Tools sfsym-gen wrappers swiftui --rtf SwiftUIDocumenationFromXcode.rtf
@@ -116,14 +116,13 @@ swift run --package-path Tools sfsym-gen wrappers uikit   --rtf UIKitDocumentati
 ```
 
 See the repo `README.md` ("Updating The Symbols") for the end-to-end maintainer flow.
-The Draw category is now extracted automatically (see `DrawExtraction.swift` and the
-`update-sf-symbols` skill).
+The Draw category is read from the app's copied list (see the `update-sf-symbols` skill).
 
 ---
 
 ## Requirements & guarantees
 
-- **macOS** (uses CoreText/AppKit), the **SF Symbols Beta app** installed, and `swiftc`.
+- **macOS** (uses CoreText/AppKit), the **SF Symbols app** (or beta) installed, and `swiftc`.
 - **Idempotent:** re-running `update` against the same app produces a **zero git diff** —
   this is the acceptance test for any change in here.
 - **Models are intentionally duplicated** across files: each ported file keeps its own

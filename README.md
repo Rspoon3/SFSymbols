@@ -1,7 +1,7 @@
 # SFSymbols
 [![Build Status](https://travis-ci.org/Nirma/SFSymbol.svg?branch=master)](https://travis-ci.org/Nirma/SFSymbol)
 ![Swift 6.0](https://img.shields.io/badge/Swift-6.0-orange.svg)
-![Version 8.0](https://img.shields.io/badge/version-8.0-blue.svg)
+![Version 3.3](https://img.shields.io/badge/version-3.3-blue.svg)
 [![Swift Package Manager compatible](https://img.shields.io/badge/Swift%20Package%20Manager-compatible-purple.svg)](https://github.com/apple/swift-package-manager)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%20|iPadOS%20|%20tvOS%20|%20watchOS%20|%20macOS-FF69B4.svg)
 [![License](http://img.shields.io/:license-mit-blue.svg)](http://doge.mit-license.org)
@@ -123,8 +123,8 @@ travels with the app, it stays correct **even on an older macOS**:
   availability (hierarchical/multicolor), category labels, search terms.
 - **App font (`symp` table, decrypted)** — authoritative **use-restrictions** and
   **Unicode code points**, including for new-OS symbols CoreGlyphs doesn't yet know.
-- **Draw category** — computed by driving the app's own `hasDrawInfo` logic under lldb;
-  it isn't stored in any metadata file (see [Updating The Symbols](#updating-the-symbols)).
+- **Draw category** — not stored in any metadata file, so it comes from the app's own
+  copied list (see [Updating The Symbols](#updating-the-symbols)).
 
 ```
 /Applications/SF Symbols.app/Contents/Resources/Metadata/
@@ -226,7 +226,7 @@ If you have any suggestions or ideas for improving the project, please feel free
 
 To update the SFSymbols files, follow these steps. The `sfsym-gen update` command will automatically handle updating all relevant files in place.
 
-> **Important:** Run the update on the latest macOS. The system **CoreGlyphs bundle** is tied to your OS and supplies deprecation aliases, base availability, and category mappings, so an older macOS may yield missing or outdated deprecation data. This is now the *only* reason to be current — use-restrictions and Unicode code points come authoritatively from the app's font, and the Draw category is computed from the app itself, all OS-independent.
+> **Important:** Run the update on the latest macOS. The system **CoreGlyphs bundle** is tied to your OS and supplies deprecation aliases, base availability, and category mappings, so an older macOS may yield missing or outdated deprecation data. This is now the *only* reason to be current — use-restrictions and Unicode code points come authoritatively from the app's font, and the Draw category comes from the app itself, all OS-independent.
 
 1. **Navigate to the `SFSymbols` directory** in your terminal:
 
@@ -234,24 +234,30 @@ To update the SFSymbols files, follow these steps. The `sfsym-gen update` comman
     cd path/to/SFSymbols
     ```
 
-2. **Draw category (automatic):**
+2. **Copy the Draw category from the SF Symbols app:**
 
-   The "Draw" category isn't in any metadata file — the app computes it at render time
-   from glyph geometry. The update extracts it automatically by driving the app's own
-   `hasDrawInfo` logic under lldb (it clones and ad-hoc re-signs the app, so **Xcode
-   command-line tools** must be installed). No manual step is required; it falls back to
-   a clipboard prompt only if extraction fails. See the `update-sf-symbols` skill for
-   details and the `--draw-func` override.
+   The "Draw" category isn't in any metadata file, so copy it from the app:
+
+   1. Open SF Symbols and select **Draw** in the sidebar.
+   2. Select all symbols (⌘A).
+   3. Copy the symbol names (⌘⇧C).
+
+   Then either save the clipboard to `draw.txt` in the repo root, or skip this and
+   paste when `sfsym-gen update` prompts for it. The copy has one name per base symbol;
+   the update adds every variant (`.fill`, `.circle`, `.slash`, …), so the total it prints
+   is larger than the app's cell count and should match the number shown next to Draw in
+   the sidebar (SF Symbols 27.3: 774 copied, 1,654 total). Lists under 100 names are
+   rejected so a stale clipboard cannot wipe the category.
 
 3. **Run the update command** with the path to your SF Symbols application:
 
     ```bash
-    swift run --package-path Tools sfsym-gen update --app "/Applications/SF Symbols Beta.app"
+    swift run --package-path Tools sfsym-gen update --app "/Applications/SF Symbols.app"
     ```
 
 4. **Update the `CHANGELOG.md`** with any relevant notes about the new symbols or changes.
 
-> **Note:** The Draw category is written to a temporary `draw.txt` during the update and cleaned up automatically afterward. Pre-stage your own `draw.txt` in the repo root to skip auto-extraction.
+> **Note:** `draw.txt` is deleted after the update, so repeat step 2 for each release.
 
 > **Use-restrictions:** The update command automatically decrypts the SF Symbols app's font `symp` metadata table in-process, reusing the app's own routine to extract authoritative use-restriction text (written to a temporary `font_restrictions.tsv`). This covers symbols for an unreleased OS that the system CoreGlyphs bundle doesn't yet know about. It resolves a private framework symbol at runtime (via `dlopen` of the app's CoreGlyphsLib) and is used only for local code generation — never shipped. If it ever fails (e.g. Apple renames the symbol), the command logs a warning and falls back to CoreGlyphs restrictions.
 

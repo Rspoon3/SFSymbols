@@ -25,8 +25,46 @@ fileprivate func getClipboardContents() -> String? {
     return NSPasteboard.general.string(forType: .string)
 }
 
-/// Loads draw category symbols from draw.txt or clipboard
-fileprivate func loadDrawCategorySymbols(drawFilePath: URL) -> Set<String> {
+/// Smallest plausible Draw list. The real category has hundreds of cells, so
+/// anything shorter is a stale or wrong clipboard and would wipe the category.
+let minimumDrawSymbolCount = 100
+
+/// Adds every variant of each listed base symbol (`.fill`, `.circle`, `.slash`, …).
+///
+/// The SF Symbols app's Draw category is evaluated per base symbol and shows one
+/// cell per base, so select-all/copy yields base names only (774 in SF Symbols
+/// 27.3). The sidebar's own count (1,654 in 27.3) is those bases plus every variant
+/// in `base_symbols_map.json`. Applying this to a list that already contains
+/// variants is harmless.
+func expandDrawVariants(_ names: Set<String>, metadataURL: URL) -> Set<String> {
+    let mapURL = metadataURL.appendingPathComponent("base_symbols_map.json")
+    guard let data = try? Data(contentsOf: mapURL),
+          let map = try? JSONDecoder().decode([String: [String]].self, from: data) else {
+        print("Warning: Could not read base_symbols_map.json; Draw variants not expanded")
+        return names
+    }
+    var expanded = names
+    for name in names {
+        expanded.formUnion(map[name] ?? [])
+    }
+    return expanded
+}
+
+/// Loads draw category symbols from draw.txt or clipboard, then adds variants.
+fileprivate func loadDrawCategorySymbols(drawFilePath: URL, metadataURL: URL) -> Set<String> {
+    let bases = loadDrawCategoryBases(drawFilePath: drawFilePath)
+    guard !bases.isEmpty else { return [] }
+    guard bases.count >= minimumDrawSymbolCount else {
+        print("Warning: Only \(bases.count) Draw symbols found (expected hundreds); ignoring the list. Re-copy Draw from the app and try again.")
+        return []
+    }
+    let expanded = expandDrawVariants(bases, metadataURL: metadataURL)
+    print("Draw category: \(bases.count) base symbols + variants = \(expanded.count) symbols")
+    return expanded
+}
+
+/// Loads the listed draw category base symbols from draw.txt or clipboard.
+fileprivate func loadDrawCategoryBases(drawFilePath: URL) -> Set<String> {
     // Check if draw.txt already exists
     if FileManager.default.fileExists(atPath: drawFilePath.path) {
         if let contents = try? String(contentsOf: drawFilePath, encoding: .utf8) {
@@ -461,7 +499,7 @@ func generateSymbolsJSON(appPath: String, workingDir: URL) throws {
 
     // MARK: - Load Draw Category
 
-    let drawCategorySymbols = loadDrawCategorySymbols(drawFilePath: drawFilePath)
+    let drawCategorySymbols = loadDrawCategorySymbols(drawFilePath: drawFilePath, metadataURL: inputURL)
 
     // Add "draw" category to the category list if it doesn't exist
     let drawCategoryKey = "draw"
