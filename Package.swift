@@ -4,6 +4,7 @@ import PackageDescription
 
 let package = Package(
     name: "SFSymbols",
+    defaultLocalization: "en",
     platforms: [
         .iOS(.v13),
         .macOS(.v11),
@@ -19,7 +20,8 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "SFSymbols"
+            name: "SFSymbols",
+            resources: [.process("Resources")]
         ),
         .testTarget(
             name: "SFSymbolsTests",
