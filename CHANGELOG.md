@@ -1,6 +1,21 @@
 # Change Log
 
-## Version 3.2 (TBD)
+## Version 3.3 (12-18-2026)
+### Additions
+- Added 506 new symbols for iOS 27 (313 for 27.0, 122 for 27.2, 71 for 27.3) and equivalent versions on other platforms, generated from SF Symbols 27.3 (157)
+- Added a `unicodes` property to `SFSymbol` with the symbol's Unicode code points (hex strings, e.g. `["278A", "2776"]` for `1.circle.fill`), plus a `unicodeScalars` convenience accessor. Sourced from the SF Symbols font's `symp` metadata table; 295 symbols carry code points.
+- Refreshed symbol metadata (layersets, localizations, search terms, restrictions) to match SF Symbols 27.3 (157)
+- Re-synced the Draw category against SF Symbols 27.3 (157): 1,654 symbols, matching the app's Draw category. These are the 774 base symbols the app lists plus all of their variants (`.fill`, `.circle`, `.slash`, …) from `base_symbols_map.json`
+- Use-restrictions are now sourced authoritatively from the SF Symbols app's font (via the new `DecryptFontMetadata.swift` helper), so symbols for an unreleased OS get correct restrictions (e.g. 44 iOS 27 symbols such as `airpods.pro.gen3`). Previously restrictions came only from the system CoreGlyphs bundle, which lacks unreleased-OS symbols. Falls back to CoreGlyphs if decryption is unavailable.
+
+### Changed
+- Decryption of the SF Symbols font metadata works with SF Symbols 27.3, where `CoreGlyphsLib.framework` moved to the app's top-level `Frameworks` folder and needs the app's `CoreSVG.framework` loaded first
+- The Draw category is now built from the app's own copied list (select Draw, ⌘A, ⌘⇧C), with variants added automatically. The lldb-based extractor stopped working in SF Symbols 27.3, so it, the `sfsym-gen draw` command and the `--draw-func` option were removed. A list with fewer than 100 names is rejected so a stale clipboard can no longer wipe the category
+- Update pipeline now sources symbol names and availability from the SF Symbols app's `name_availability.plist` (unioned on top of the system CoreGlyphs bundle), so symbols for an unreleased OS present only in a beta SF Symbols app are captured. Previously the symbol list came solely from CoreGlyphs, which is tied to the installed OS and lagged behind beta apps.
+- Category mappings now fall back to the SF Symbols app for symbols the system CoreGlyphs bundle doesn't yet know about
+
+-----
+## Version 3.2 (2-2-2026)
 ### Additions
 - Added automated wrapper generation scripts (ParseSwiftUIDoc.swift and ParseUIKitDoc.swift)
 - Generated 56 new SwiftUI initializers across 8 types (Button, ContentUnavailableView, ControlGroup, Label, Menu, Picker, Tab, Toggle)

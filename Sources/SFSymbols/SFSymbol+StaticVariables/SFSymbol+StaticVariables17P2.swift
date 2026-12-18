@@ -13,7 +13,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowUpBadgeClock = SFSymbol(
         title: "square.and.arrow.up.badge.clock",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["export", "share", "sharrow", "upload"],
         releaseInfo: ReleaseInfo(iOS: 17.2, macOS: 14.2, tvOS: 17.2, watchOS: 10.2, visionOS: 1.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -24,7 +24,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowUpBadgeClockFill = SFSymbol(
         title: "square.and.arrow.up.badge.clock.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["export", "share", "sharrow", "upload"],
         releaseInfo: ReleaseInfo(iOS: 17.2, macOS: 14.2, tvOS: 17.2, watchOS: 10.2, visionOS: 1.1),
         layersets: [.monochrome, .hierarchical, .multicolor]

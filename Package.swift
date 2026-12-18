@@ -21,7 +21,6 @@ let package = Package(
     targets: [
         .target(
             name: "SFSymbols",
-            exclude: ["../../UpdateScript.swift"],
             resources: [.process("Resources")]
         ),
         .testTarget(

@@ -35,7 +35,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cableConnectorVideo = SFSymbol(
         title: "cable.connector.video",
-        categories: [.devices, .draw],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical]
@@ -248,7 +248,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let handThumbsdownSlash = SFSymbol(
         title: "hand.thumbsdown.slash",
-        categories: [.human, .draw],
+        categories: [.human],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical]
@@ -259,7 +259,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let handThumbsdownSlashFill = SFSymbol(
         title: "hand.thumbsdown.slash.fill",
-        categories: [.human, .draw],
+        categories: [.human],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical]
@@ -270,7 +270,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let handThumbsupSlash = SFSymbol(
         title: "hand.thumbsup.slash",
-        categories: [.human, .draw],
+        categories: [.human],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical]
@@ -281,7 +281,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let handThumbsupSlashFill = SFSymbol(
         title: "hand.thumbsup.slash.fill",
-        categories: [.human, .draw],
+        categories: [.human],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical]
@@ -303,7 +303,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let memoriesBadgeCheckmark = SFSymbol(
         title: "memories.badge.checkmark",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -314,7 +314,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let memoriesBadgeXmark = SFSymbol(
         title: "memories.badge.xmark",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -399,7 +399,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowDownBadgeCheckmark = SFSymbol(
         title: "square.and.arrow.down.badge.checkmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["download", "import", "save"],
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -410,7 +410,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowDownBadgeCheckmarkFill = SFSymbol(
         title: "square.and.arrow.down.badge.checkmark.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["download", "import", "save"],
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -421,7 +421,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowDownBadgeXmark = SFSymbol(
         title: "square.and.arrow.down.badge.xmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["download", "import", "save"],
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -432,7 +432,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowDownBadgeXmarkFill = SFSymbol(
         title: "square.and.arrow.down.badge.xmark.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["download", "import", "save"],
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -443,7 +443,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let waveformBadgeCheckmark = SFSymbol(
         title: "waveform.badge.checkmark",
-        categories: [.communication, .multicolor, .variable],
+        categories: [.communication, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -454,7 +454,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let waveformBadgeXmark = SFSymbol(
         title: "waveform.badge.xmark",
-        categories: [.communication, .multicolor, .variable],
+        categories: [.communication, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -512,14 +512,14 @@ public extension SFSymbol {
 
     /// waveform.path.ecg.text.page
     /// - Since: iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1
-    /// - Layersets: monochrome, multicolor
+    /// - Layersets: monochrome
     /// - Localizations: Right-to-Left
     static let waveformPathEcgTextPage = SFSymbol(
         title: "waveform.path.ecg.text.page",
         categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1),
-        layersets: [.monochrome, .multicolor],
+        layersets: [.monochrome],
         localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 18.1, macOS: 15.1, tvOS: 18.1, watchOS: 11.1, visionOS: 2.1))]
     )
 

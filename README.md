@@ -1,7 +1,7 @@
 # SFSymbols
 [![Build Status](https://travis-ci.org/Nirma/SFSymbol.svg?branch=master)](https://travis-ci.org/Nirma/SFSymbol)
 ![Swift 6.0](https://img.shields.io/badge/Swift-6.0-orange.svg)
-![Version 3.0](https://img.shields.io/badge/version-3.0-blue.svg)
+![Version 3.3](https://img.shields.io/badge/version-3.3-blue.svg)
 [![Swift Package Manager compatible](https://img.shields.io/badge/Swift%20Package%20Manager-compatible-purple.svg)](https://github.com/apple/swift-package-manager)
 ![Platforms](https://img.shields.io/badge/Platforms-iOS%20|iPadOS%20|%20tvOS%20|%20watchOS%20|%20macOS-FF69B4.svg)
 [![License](http://img.shields.io/:license-mit-blue.svg)](http://doge.mit-license.org)
@@ -97,32 +97,105 @@ Thats what this micro library aims to do. Additionally, this library includes re
 
 ## Data Sources
 
-The library generates symbol data from two sources:
+The library generates symbol data from the system CoreGlyphs bundle and the SF Symbols
+app (its metadata **and** its font):
 
-### System CoreGlyphs Bundle (Primary)
+### System CoreGlyphs Bundle (Primary — OS-tied)
 The system's CoreGlyphs bundle is the **primary** data source, providing:
 - Symbol names and availability
 - Deprecation aliases (renamed symbols)
 - Category mappings
-- Usage restrictions
 
 ```
 /System/Library/CoreServices/CoreGlyphs.bundle/Contents/Resources/
 ```
 
-**Why CoreGlyphs?** This bundle is always current with your OS version and contains the same data that `UIImage(systemName:)` uses at runtime. Using CoreGlyphs ensures:
-- Symbol names match what the OS actually supports
-- Deprecation warnings point to symbols that exist
-- Generated code stays in sync with runtime behavior
+**Why CoreGlyphs?** It's always current with your OS version and contains the same data
+`UIImage(systemName:)` uses at runtime, so names match what the OS supports and
+deprecation warnings point to symbols that exist. Because it's **tied to the installed
+OS**, run the update on the latest macOS for current deprecation/availability data — see
+[Updating The Symbols](#updating-the-symbols).
 
-### SF Symbols App Metadata (Supplementary)
-The SF Symbols app provides supplementary data not available in CoreGlyphs:
-- Layerset availability (hierarchical, multicolor rendering support)
-- Category definitions (human-readable labels)
+### SF Symbols App (Supplementary — OS-independent)
+The app ships its own metadata and font, read directly from the app bundle. Because this
+travels with the app, it stays correct **even on an older macOS**:
+- **App `Metadata/`** — symbols for an unreleased OS not yet in CoreGlyphs, layerset
+  availability (hierarchical/multicolor), category labels, search terms.
+- **App font (`symp` table, decrypted)** — authoritative **use-restrictions** and
+  **Unicode code points**, including for new-OS symbols CoreGlyphs doesn't yet know.
+- **Draw category** — not stored in any metadata file, so it comes from the app's own
+  copied list (see [Updating The Symbols](#updating-the-symbols)).
 
 ```
 /Applications/SF Symbols.app/Contents/Resources/Metadata/
 ```
+
+## Build Performance
+
+SFSymbols is a large, fully generated library: **77 source files / ~104,000 lines**, of
+which the `SFSymbol+StaticVariables*.swift` files account for **~94,000 lines (≈90%)** —
+one `static var` per symbol. That bulk is what drives compile time, so it's worth knowing
+what to expect.
+
+### Results
+
+Measured with `swift build -c debug`, 5 runs each, averaged. Machine: Apple M4 Pro
+(14 cores), macOS 26.5.1, Swift 6.3.2.
+
+| Scenario | What it measures | Avg | Individual runs (s) |
+|---|---|---:|---|
+| **Clean build** | `rm -rf .build` before each run — compiles everything from scratch | **9.61 s** | 9.97 / 9.51 / 9.35 / 9.86 / 9.36 |
+| **Incremental build** | Touch one source file, rebuild | **5.80 s** | 5.81 / 5.73 / 5.82 / 5.78 / 5.88 |
+| **Warm no-op build** | Nothing changed | **0.50 s** | 0.51 / 0.49 / 0.49 / 0.50 / 0.50 |
+
+### Takeaways
+
+- The cost is concentrated in the generated static-variable files; the five largest alone
+  total ~68,000 lines.
+- Because every symbol lives in the **same module**, even a one-file edit forces the module
+  to be re-emitted — hence incremental builds (~5.8 s) cost more than half of a clean
+  build. There is no per-symbol tree-shaking at the source level.
+- **This only hits when SFSymbols itself is (re)compiled.** In a consumer app the
+  compiled module is cached, so it's paid once on a clean build / fresh CI checkout and is
+  ~0 on subsequent warm and incremental app builds.
+
+### Reproducing this test
+
+From the repository root:
+
+```bash
+# 1. Clean build (compiles everything from scratch)
+rm -rf .build && time swift build -c debug
+
+# 2. Warm no-op build (run immediately after a successful build)
+time swift build -c debug
+
+# 3. Incremental build (single-file edit)
+touch Sources/SFSymbols/Models/SFCategory.swift
+time swift build -c debug
+```
+
+For an averaged run (5 iterations of each), use the helper below:
+
+```bash
+avg() { local s=0; for v in "$@"; do s=$((s+v)); done; echo "scale=3; $s/$#/1000" | bc; }
+
+clean=(); for i in $(seq 5); do rm -rf .build; s=$(date +%s%N); \
+  swift build -c debug >/dev/null 2>&1; clean+=($(( ($(date +%s%N)-s)/1000000 ))); done
+echo "Clean avg: $(avg ${clean[@]})s — runs: ${clean[*]}"
+
+swift build -c debug >/dev/null 2>&1   # warm
+noop=(); for i in $(seq 5); do s=$(date +%s%N); \
+  swift build -c debug >/dev/null 2>&1; noop+=($(( ($(date +%s%N)-s)/1000000 ))); done
+echo "No-op avg: $(avg ${noop[@]})s — runs: ${noop[*]}"
+
+inc=(); for i in $(seq 5); do touch Sources/SFSymbols/Models/SFCategory.swift; s=$(date +%s%N); \
+  swift build -c debug >/dev/null 2>&1; inc+=($(( ($(date +%s%N)-s)/1000000 ))); done
+echo "Incremental avg: $(avg ${inc[@]})s — runs: ${inc[*]}"
+```
+
+> Absolute numbers depend on your hardware and toolchain; the **relative** cost
+> (clean ≫ incremental ≫ no-op) is what's meaningful.
 
 ## Installation
 
@@ -151,9 +224,9 @@ If you have any suggestions or ideas for improving the project, please feel free
 
 ## Updating The Symbols
 
-To update the SFSymbols files, follow these steps. The `UpdateScript.swift` will automatically handle updating all relevant files in place.
+To update the SFSymbols files, follow these steps. The `sfsym-gen update` command will automatically handle updating all relevant files in place.
 
-> **Important:** Run the update script on the latest macOS version. The deprecation data comes from the system's CoreGlyphs bundle, which is updated with each OS release. Using an older macOS may result in missing or outdated deprecation warnings.
+> **Important:** Run the update on the latest macOS. The system **CoreGlyphs bundle** is tied to your OS and supplies deprecation aliases, base availability, and category mappings, so an older macOS may yield missing or outdated deprecation data. This is now the *only* reason to be current — use-restrictions and Unicode code points come authoritatively from the app's font, and the Draw category comes from the app itself, all OS-independent.
 
 1. **Navigate to the `SFSymbols` directory** in your terminal:
 
@@ -161,25 +234,32 @@ To update the SFSymbols files, follow these steps. The `UpdateScript.swift` will
     cd path/to/SFSymbols
     ```
 
-2. **Prepare the Draw category** (first time only):
+2. **Copy the Draw category from the SF Symbols app:**
 
-   The "Draw" category is not included in Apple's `symbol_categories.plist`, so it must be captured manually:
-   - Open the SF Symbols app
-   - Select "Draw" from the sidebar
-   - Select all symbols (Cmd+A)
-   - Copy symbol names (Cmd+Shift+C)
+   The "Draw" category isn't in any metadata file, so copy it from the app:
 
-   When you run the update script, it will prompt you to press Enter to read from your clipboard.
+   1. Open SF Symbols and select **Draw** in the sidebar.
+   2. Select all symbols (⌘A).
+   3. Copy the symbol names (⌘⇧C).
 
-3. **Run the update script** with the path to your SF Symbols application:
+   Then either save the clipboard to `draw.txt` in the repo root, or skip this and
+   paste when `sfsym-gen update` prompts for it. The copy has one name per base symbol;
+   the update adds every variant (`.fill`, `.circle`, `.slash`, …), so the total it prints
+   is larger than the app's cell count and should match the number shown next to Draw in
+   the sidebar (SF Symbols 27.3: 774 copied, 1,654 total). Lists under 100 names are
+   rejected so a stale clipboard cannot wipe the category.
+
+3. **Run the update command** with the path to your SF Symbols application:
 
     ```bash
-    swift UpdateScript.swift /Applications/SF\ Symbols\ beta.app
+    swift run --package-path Tools sfsym-gen update --app "/Applications/SF Symbols.app"
     ```
 
 4. **Update the `CHANGELOG.md`** with any relevant notes about the new symbols or changes.
 
-> **Note:** The Draw category symbols are saved to `draw.txt` during the update and cleaned up automatically afterward. If you need to update the Draw category in subsequent runs, delete any existing `draw.txt` file first.
+> **Note:** `draw.txt` is deleted after the update, so repeat step 2 for each release.
+
+> **Use-restrictions:** The update command automatically decrypts the SF Symbols app's font `symp` metadata table in-process, reusing the app's own routine to extract authoritative use-restriction text (written to a temporary `font_restrictions.tsv`). This covers symbols for an unreleased OS that the system CoreGlyphs bundle doesn't yet know about. It resolves a private framework symbol at runtime (via `dlopen` of the app's CoreGlyphsLib) and is used only for local code generation — never shipped. If it ever fails (e.g. Apple renames the symbol), the command logs a warning and falls back to CoreGlyphs restrictions.
 
 ## Generating SwiftUI Wrapper Extensions
 
@@ -187,9 +267,9 @@ The project includes an automated script to generate SwiftUI initializer wrapper
 
 ### How It Works
 
-The `ParseSwiftUIDoc.swift` script:
-1. Parses SwiftUI documentation exported from Xcode
-2. Extracts initializers with `systemImage` parameters
+The `sfsym-gen wrappers` subcommand:
+1. Parses SwiftUI (or UIKit) documentation exported from Xcode
+2. Extracts initializers with `systemImage` (or UIKit `image`) parameters
 3. Generates extension files with wrapped initializers that accept `SFSymbol`
 4. Preserves documentation, availability attributes, and generic constraints
 
@@ -200,9 +280,14 @@ The `ParseSwiftUIDoc.swift` script:
    - Export the interface to an RTF file
    - Save as `SwiftUIDocumenationFromXcode.rtf` in the project root
 
-2. **Run the generation script**:
+2. **Run the generation command** (from the repository root):
    ```bash
-   swift ParseSwiftUIDoc.swift SwiftUIDocumenationFromXcode.rtf
+   swift run --package-path Tools sfsym-gen wrappers swiftui --rtf SwiftUIDocumenationFromXcode.rtf
+   ```
+
+   To generate the UIKit wrappers instead, export the UIKit documentation and run:
+   ```bash
+   swift run --package-path Tools sfsym-gen wrappers uikit --rtf UIKitDocumentation.rtf
    ```
 
 3. **Verify the output**:

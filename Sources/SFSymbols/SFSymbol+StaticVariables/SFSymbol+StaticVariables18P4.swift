@@ -446,7 +446,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hydrogenCircle = SFSymbol(
         title: "hydrogen.circle",
-        categories: [.automotive, .variable, .draw],
+        categories: [.automotive, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.4, macOS: 15.4, tvOS: 18.4, watchOS: 11.4, visionOS: 2.4),
         layersets: [.monochrome, .hierarchical]
@@ -468,7 +468,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hydrogenSquare = SFSymbol(
         title: "hydrogen.square",
-        categories: [.automotive, .draw],
+        categories: [.automotive],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.4, macOS: 15.4, tvOS: 18.4, watchOS: 11.4, visionOS: 2.4),
         layersets: [.monochrome, .hierarchical]
@@ -678,7 +678,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let memoriesSlash = SFSymbol(
         title: "memories.slash",
-        categories: [.arrows],
+        categories: [.arrows, .draw],
         searchTerms: ["arrow", "play"],
         releaseInfo: ReleaseInfo(iOS: 18.4, macOS: 15.4, tvOS: 18.4, watchOS: 11.4, visionOS: 2.4),
         layersets: [.monochrome, .hierarchical]
@@ -847,7 +847,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let piCircle = SFSymbol(
         title: "pi.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.4, macOS: 15.4, tvOS: 18.4, watchOS: 11.4, visionOS: 2.4),
         layersets: [.monochrome, .hierarchical]
@@ -869,7 +869,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let piSquare = SFSymbol(
         title: "pi.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.4, macOS: 15.4, tvOS: 18.4, watchOS: 11.4, visionOS: 2.4),
         layersets: [.monochrome, .hierarchical]
@@ -992,7 +992,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowUpBadgeCheckmark = SFSymbol(
         title: "square.and.arrow.up.badge.checkmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["export", "share", "sharrow", "upload"],
         releaseInfo: ReleaseInfo(iOS: 18.4, macOS: 15.4, tvOS: 18.4, watchOS: 11.4, visionOS: 2.4),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1003,7 +1003,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowUpBadgeCheckmarkFill = SFSymbol(
         title: "square.and.arrow.up.badge.checkmark.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["export", "share", "sharrow", "upload"],
         releaseInfo: ReleaseInfo(iOS: 18.4, macOS: 15.4, tvOS: 18.4, watchOS: 11.4, visionOS: 2.4),
         layersets: [.monochrome, .hierarchical, .multicolor]

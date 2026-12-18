@@ -13,7 +13,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let airConditioner = SFSymbol(
         title: "air.conditioner",
-        categories: [.automotive, .whatsNew],
+        categories: [.automotive],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -24,7 +24,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let airConditionerSlash = SFSymbol(
         title: "air.conditioner.slash",
-        categories: [.automotive, .whatsNew, .draw],
+        categories: [.automotive],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome, .hierarchical]
@@ -32,13 +32,15 @@ public extension SFSymbol {
 
     /// arrowtriangle.backward.inset.filled.trailingthird.rectangle
     /// - Since: iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1
-    /// - Layersets: monochrome, hierarchical, multicolor
+    /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "arrowtriangleBackwardInsetFilledLeadingthirdRectangle", message: "Use 'arrowtriangleBackwardInsetFilledLeadingthirdRectangle' instead. This symbol has been renamed.")
     static let arrowtriangleBackwardInsetFilledTrailingthirdRectangle = SFSymbol(
         title: "arrowtriangle.backward.inset.filled.trailingthird.rectangle",
-        categories: [.multicolor, .whatsNew, .draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
-        layersets: [.monochrome, .hierarchical, .multicolor]
+        layersets: [.monochrome],
+        deprecatedNewName: "arrowtriangle.backward.inset.filled.leadingthird.rectangle"
     )
 
     /// arrowtriangle.down.2
@@ -46,7 +48,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let arrowtriangleDown2 = SFSymbol(
         title: "arrowtriangle.down.2",
-        categories: [.arrows, .whatsNew],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -57,7 +59,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let arrowtriangleDown2Fill = SFSymbol(
         title: "arrowtriangle.down.2.fill",
-        categories: [.arrows, .whatsNew],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -65,13 +67,13 @@ public extension SFSymbol {
 
     /// arrowtriangle.forward.inset.filled.trailingthird.rectangle
     /// - Since: iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1
-    /// - Layersets: monochrome, hierarchical, multicolor
+    /// - Layersets: monochrome, hierarchical
     static let arrowtriangleForwardInsetFilledTrailingthirdRectangle = SFSymbol(
         title: "arrowtriangle.forward.inset.filled.trailingthird.rectangle",
-        categories: [.multicolor, .whatsNew, .draw],
+        categories: [.draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
-        layersets: [.monochrome, .hierarchical, .multicolor]
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// arrowtriangle.up.2
@@ -79,7 +81,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let arrowtriangleUp2 = SFSymbol(
         title: "arrowtriangle.up.2",
-        categories: [.arrows, .whatsNew],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -90,7 +92,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let arrowtriangleUp2Fill = SFSymbol(
         title: "arrowtriangle.up.2.fill",
-        categories: [.arrows, .whatsNew],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -101,7 +103,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buttonHorizontalTop = SFSymbol(
         title: "button.horizontal.top",
-        categories: [.devices, .whatsNew],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -112,7 +114,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buttonHorizontalTopFill = SFSymbol(
         title: "button.horizontal.top.fill",
-        categories: [.devices, .whatsNew],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -123,7 +125,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buttonVerticalLeft = SFSymbol(
         title: "button.vertical.left",
-        categories: [.devices, .whatsNew],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -134,7 +136,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buttonVerticalLeftFill = SFSymbol(
         title: "button.vertical.left.fill",
-        categories: [.devices, .whatsNew],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -145,7 +147,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buttonVerticalRight = SFSymbol(
         title: "button.vertical.right",
-        categories: [.devices, .whatsNew],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -156,7 +158,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buttonVerticalRightFill = SFSymbol(
         title: "button.vertical.right.fill",
-        categories: [.devices, .whatsNew],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome]
@@ -167,7 +169,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let cameraViewfinderBadgeAutomatic = SFSymbol(
         title: "camera.viewfinder.badge.automatic",
-        categories: [.cameraAndPhotos, .multicolor, .objectsAndTools, .whatsNew],
+        categories: [.cameraAndPhotos, .multicolor, .objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -179,7 +181,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Digital Crown.
     static let digitalcrown = SFSymbol(
         title: "digitalcrown",
-        categories: [.accessibility, .devices, .whatsNew],
+        categories: [.accessibility, .devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome],
@@ -192,7 +194,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Digital Crown.
     static let digitalcrownFill = SFSymbol(
         title: "digitalcrown.fill",
-        categories: [.accessibility, .devices, .whatsNew],
+        categories: [.accessibility, .devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome],
@@ -205,7 +207,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Digital Crown.
     static let digitalcrownHorizontal = SFSymbol(
         title: "digitalcrown.horizontal",
-        categories: [.accessibility, .devices, .whatsNew],
+        categories: [.accessibility, .devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome],
@@ -218,7 +220,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Digital Crown.
     static let digitalcrownHorizontalFill = SFSymbol(
         title: "digitalcrown.horizontal.fill",
-        categories: [.accessibility, .devices, .whatsNew],
+        categories: [.accessibility, .devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome],
@@ -240,15 +242,17 @@ public extension SFSymbol {
 
     /// inset.filled.rectangle.and.person.filled.slash
     /// - Since: iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1
-    /// - Layersets: monochrome, hierarchical
+    /// - Layersets: monochrome
     /// - Localizations: Right-to-Left
+    @available(*, deprecated, renamed: "insetFilledRectangleAndPersonSlash", message: "Use 'insetFilledRectangleAndPersonSlash' instead. This symbol has been renamed.")
     static let insetFilledRectangleAndPersonFilledSlash = SFSymbol(
         title: "inset.filled.rectangle.and.person.filled.slash",
-        categories: [.human, .whatsNew],
-        searchTerms: ["people", "screen sharing"],
+        categories: nil,
+        searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
-        layersets: [.monochrome, .hierarchical],
-        localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1))]
+        layersets: [.monochrome],
+        localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1))],
+        deprecatedNewName: "inset.filled.rectangle.and.person.slash"
     )
 
     /// radicand.squareroot
@@ -269,7 +273,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectangleBadgeSparkles = SFSymbol(
         title: "rectangle.badge.sparkles",
-        categories: [.whatsNew],
+        categories: [.draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome, .hierarchical]
@@ -280,7 +284,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectangleBadgeSparklesFill = SFSymbol(
         title: "rectangle.badge.sparkles.fill",
-        categories: [.whatsNew],
+        categories: [.draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome, .hierarchical]
@@ -291,7 +295,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let sliderHorizontalBelowSunMin = SFSymbol(
         title: "slider.horizontal.below.sun.min",
-        categories: [.editing, .whatsNew],
+        categories: [.editing],
         searchTerms: ["adjust", "edit"],
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome, .hierarchical]
@@ -302,7 +306,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let starRectangle = SFSymbol(
         title: "star.rectangle",
-        categories: [.whatsNew, .draw],
+        categories: nil,
         searchTerms: ["favorite"],
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome, .hierarchical]
@@ -313,7 +317,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let starRectangleFill = SFSymbol(
         title: "star.rectangle.fill",
-        categories: [.multicolor, .whatsNew],
+        categories: [.multicolor],
         searchTerms: ["favorite"],
         releaseInfo: ReleaseInfo(iOS: 26.1, macOS: 26.1, tvOS: 26.1, watchOS: 26.1, visionOS: 26.1),
         layersets: [.monochrome, .hierarchical, .multicolor]
