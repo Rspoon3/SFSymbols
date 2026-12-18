@@ -221,7 +221,7 @@ fileprivate struct SFSymbol: Codable {
 private func createSFCategoryFile(for categories: [SFCategory], plistDict: [String: String], repoRoot: URL) throws {
     let staticVars = categories.map { category in
         let camelCased = convertTitleToCamelCased(string: category.title, modifyKeywords: false)
-        return "    public static let \(camelCased) = SFCategory(icon: \"\(category.icon)\", title: \"\(category.title)\")"
+        return "    public static let \(camelCased) = SFCategory(icon: \"\(category.icon)\", title: String(localized: \"\(category.title)\", bundle: .module))"
     }.joined(separator: "\n")
 
     let allCases = categories.map {
