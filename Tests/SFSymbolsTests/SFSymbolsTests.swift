@@ -1,3 +1,4 @@
+import Foundation
 import Testing
 @testable import SFSymbols
 
@@ -173,6 +174,51 @@ struct SFSymbolsTests {
     @available(iOS 26.1, macOS 26.1, tvOS 26.1, watchOS 26.1, visionOS 26.1, *)
     func correctNumberOfSymbols26P1() {
         #expect(SFSymbol.allSymbols26P1.count == 27)
+    }
+
+    @Test
+    @available(iOS 27.0, macOS 27.0, tvOS 27.0, watchOS 27.0, visionOS 27.0, *)
+    func correctNumberOfSymbols27() {
+        #expect(SFSymbol.allSymbols27.count == 313)
+    }
+
+    @Test
+    @available(iOS 27.2, macOS 27.2, tvOS 27.2, watchOS 27.2, visionOS 27.2, *)
+    func correctNumberOfSymbols27P2() {
+        #expect(SFSymbol.allSymbols27P2.count == 122)
+    }
+
+    @Test
+    @available(iOS 27.3, macOS 27.3, tvOS 27.3, watchOS 27.3, visionOS 27.3, *)
+    func correctNumberOfSymbols27P3() {
+        #expect(SFSymbol.allSymbols27P3.count == 71)
+    }
+
+    // MARK: - Draw
+
+    @Test
+    @available(iOS 27.3, macOS 27.3, tvOS 27.3, watchOS 27.3, visionOS 27.3, *)
+    func drawCategoryHasExpectedNumberOfSymbols() {
+        // SF Symbols 27.3 (157): 774 base symbols plus their variants.
+        let drawSymbols = SFSymbol.allSymbols.filter { $0.categories?.contains(.draw) ?? false }
+        #expect(drawSymbols.count == 1654)
+    }
+
+    // MARK: - Unicode
+
+    @Test
+    func unicodesMatchTheFont() {
+        // Sourced from the SF Symbols font; 295 symbols carry code points in 27.3.
+        let withUnicodes = SFSymbol.allSymbols.filter { !($0.unicodes ?? []).isEmpty }
+        #expect(withUnicodes.count == 295)
+        #expect(SFSymbol.circleFill.unicodes == ["25CF"])
+    }
+
+    @Test
+    func unicodeScalarsAreDerivedFromUnicodes() {
+        for symbol in SFSymbol.allSymbols where !(symbol.unicodes ?? []).isEmpty {
+            #expect(symbol.unicodeScalars.count == symbol.unicodes?.count, "\(symbol.title) has an invalid code point")
+        }
     }
 
     // MARK: - Layersets

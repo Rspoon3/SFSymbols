@@ -1,6 +1,6 @@
 # Change Log
 
-## Version 3.3 (TBD)
+## Version 3.3 (12-18-2026)
 ### Additions
 - Added 506 new symbols for iOS 27 (313 for 27.0, 122 for 27.2, 71 for 27.3) and equivalent versions on other platforms, generated from SF Symbols 27.3 (157)
 - Added a `unicodes` property to `SFSymbol` with the symbol's Unicode code points (hex strings, e.g. `["278A", "2776"]` for `1.circle.fill`), plus a `unicodeScalars` convenience accessor. Sourced from the SF Symbols font's `symp` metadata table; 295 symbols carry code points.
@@ -15,7 +15,7 @@
 - Category mappings now fall back to the SF Symbols app for symbols the system CoreGlyphs bundle doesn't yet know about
 
 -----
-## Version 3.2 (TBD)
+## Version 3.2 (2-2-2026)
 ### Additions
 - Added automated wrapper generation scripts (ParseSwiftUIDoc.swift and ParseUIKitDoc.swift)
 - Generated 56 new SwiftUI initializers across 8 types (Button, ContentUnavailableView, ControlGroup, Label, Menu, Picker, Tab, Toggle)
