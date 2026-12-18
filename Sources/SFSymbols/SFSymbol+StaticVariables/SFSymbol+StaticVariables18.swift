@@ -323,7 +323,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s AirPlay.
     static let airplayAudioBadgeExclamationmark = SFSymbol(
         title: "airplay.audio.badge.exclamationmark",
-        categories: [.multicolor, .variable],
+        categories: [.multicolor, .variable, .draw],
         searchTerms: ["warning"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -349,7 +349,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s AirPlay.
     static let airplayAudioCircleFill = SFSymbol(
         title: "airplay.audio.circle.fill",
-        categories: [.multicolor, .variable],
+        categories: [.multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -388,7 +388,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s AirPlay.
     static let airplayVideoCircle = SFSymbol(
         title: "airplay.video.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -528,7 +528,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let americanFootballCircle = SFSymbol(
         title: "american.football.circle",
-        categories: [.fitness, .objectsAndTools, .variable, .draw],
+        categories: [.fitness, .objectsAndTools, .variable],
         searchTerms: ["sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -572,7 +572,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let americanFootballProfessionalCircle = SFSymbol(
         title: "american.football.professional.circle",
-        categories: [.fitness, .objectsAndTools, .variable, .draw],
+        categories: [.fitness, .objectsAndTools, .variable],
         searchTerms: ["sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -616,7 +616,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let antennaRadiowavesLeftAndRightSlashCircleFill = SFSymbol(
         title: "antenna.radiowaves.left.and.right.slash.circle.fill",
-        categories: [.connectivity, .multicolor, .objectsAndTools],
+        categories: [.connectivity, .multicolor, .objectsAndTools, .draw],
         searchTerms: ["cellular", "lte", "remove"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -724,14 +724,14 @@ public extension SFSymbol {
 
     /// apple.image.playground.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
-    /// - Layersets: monochrome
+    /// - Layersets: monochrome, multicolor
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Image Playground app.
     static let appleImagePlaygroundFill = SFSymbol(
         title: "apple.image.playground.fill",
         categories: [.multicolor],
         searchTerms: ["sparkles"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome],
+        layersets: [.monochrome, .multicolor],
         restriction: "This symbol may not be modified and may only be used to refer to Apple’s Image Playground app."
     )
 
@@ -741,7 +741,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple Intelligence.
     static let appleIntelligence = SFSymbol(
         title: "apple.intelligence",
-        categories: [.multicolor],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome],
@@ -754,7 +754,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Meditation in Fitness+.
     static let appleMeditateCircle = SFSymbol(
         title: "apple.meditate.circle",
-        categories: [.health, .nature, .variable, .draw],
+        categories: [.health, .nature, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -853,7 +853,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowDownBackwardAndArrowUpForwardRectangle = SFSymbol(
         title: "arrow.down.backward.and.arrow.up.forward.rectangle",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -864,7 +864,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowDownBackwardAndArrowUpForwardRectangleFill = SFSymbol(
         title: "arrow.down.backward.and.arrow.up.forward.rectangle.fill",
-        categories: [.arrows, .multicolor, .draw],
+        categories: [.arrows, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -908,7 +908,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowDownForwardAndArrowUpBackwardRectangle = SFSymbol(
         title: "arrow.down.forward.and.arrow.up.backward.rectangle",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -919,7 +919,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowDownForwardAndArrowUpBackwardRectangleFill = SFSymbol(
         title: "arrow.down.forward.and.arrow.up.backward.rectangle.fill",
-        categories: [.arrows, .multicolor, .draw],
+        categories: [.arrows, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -941,7 +941,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowDownLeftAndArrowUpRightRectangle = SFSymbol(
         title: "arrow.down.left.and.arrow.up.right.rectangle",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -952,7 +952,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowDownLeftAndArrowUpRightRectangleFill = SFSymbol(
         title: "arrow.down.left.and.arrow.up.right.rectangle.fill",
-        categories: [.arrows, .multicolor, .draw],
+        categories: [.arrows, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -974,7 +974,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowDownRightAndArrowUpLeftRectangle = SFSymbol(
         title: "arrow.down.right.and.arrow.up.left.rectangle",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -985,7 +985,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowDownRightAndArrowUpLeftRectangleFill = SFSymbol(
         title: "arrow.down.right.and.arrow.up.left.rectangle.fill",
-        categories: [.arrows, .multicolor, .draw],
+        categories: [.arrows, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1470,7 +1470,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowUpBackwardAndArrowDownForwardRectangle = SFSymbol(
         title: "arrow.up.backward.and.arrow.down.forward.rectangle",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1481,7 +1481,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowUpBackwardAndArrowDownForwardRectangleFill = SFSymbol(
         title: "arrow.up.backward.and.arrow.down.forward.rectangle.fill",
-        categories: [.arrows, .multicolor, .draw],
+        categories: [.arrows, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1536,7 +1536,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowUpForwardAndArrowDownBackwardRectangle = SFSymbol(
         title: "arrow.up.forward.and.arrow.down.backward.rectangle",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1547,7 +1547,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowUpForwardAndArrowDownBackwardRectangleFill = SFSymbol(
         title: "arrow.up.forward.and.arrow.down.backward.rectangle.fill",
-        categories: [.arrows, .multicolor, .draw],
+        categories: [.arrows, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1569,7 +1569,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowUpLeftAndArrowDownRightRectangle = SFSymbol(
         title: "arrow.up.left.and.arrow.down.right.rectangle",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1580,7 +1580,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowUpLeftAndArrowDownRightRectangleFill = SFSymbol(
         title: "arrow.up.left.and.arrow.down.right.rectangle.fill",
-        categories: [.arrows, .multicolor, .draw],
+        categories: [.arrows, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1635,7 +1635,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australianFootballCircle = SFSymbol(
         title: "australian.football.circle",
-        categories: [.fitness, .objectsAndTools, .variable, .draw],
+        categories: [.fitness, .objectsAndTools, .variable],
         searchTerms: ["sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1668,7 +1668,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australiandollarsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "australiandollarsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1677,23 +1677,27 @@ public extension SFSymbol {
     /// australiandollarsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "australiandollarsignBuildingClassical", message: "Use 'australiandollarsignBuildingClassical' instead. This symbol has been renamed.")
     static let australiandollarsignBankBuilding = SFSymbol(
         title: "australiandollarsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "australiandollarsign.building.classical"
     )
 
     /// australiandollarsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "australiandollarsignBuildingClassicalFill", message: "Use 'australiandollarsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let australiandollarsignBankBuildingFill = SFSymbol(
         title: "australiandollarsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "australiandollarsign.building.classical.fill"
     )
 
     /// australiandollarsign.gauge.chart.lefthalf.righthalf
@@ -1723,7 +1727,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australiandollarsignRing = SFSymbol(
         title: "australiandollarsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1745,7 +1749,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "australsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1754,23 +1758,27 @@ public extension SFSymbol {
     /// australsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "australsignBuildingClassical", message: "Use 'australsignBuildingClassical' instead. This symbol has been renamed.")
     static let australsignBankBuilding = SFSymbol(
         title: "australsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "australsign.building.classical"
     )
 
     /// australsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "australsignBuildingClassicalFill", message: "Use 'australsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let australsignBankBuildingFill = SFSymbol(
         title: "australsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "australsign.building.classical.fill"
     )
 
     /// australsign.gauge.chart.lefthalf.righthalf
@@ -1800,7 +1808,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australsignRing = SFSymbol(
         title: "australsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1822,7 +1830,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bahtsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "bahtsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -1831,23 +1839,27 @@ public extension SFSymbol {
     /// bahtsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "bahtsignBuildingClassical", message: "Use 'bahtsignBuildingClassical' instead. This symbol has been renamed.")
     static let bahtsignBankBuilding = SFSymbol(
         title: "bahtsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "bahtsign.building.classical"
     )
 
     /// bahtsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "bahtsignBuildingClassicalFill", message: "Use 'bahtsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let bahtsignBankBuildingFill = SFSymbol(
         title: "bahtsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "bahtsign.building.classical.fill"
     )
 
     /// bahtsign.gauge.chart.lefthalf.righthalf
@@ -1877,7 +1889,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bahtsignRing = SFSymbol(
         title: "bahtsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -2154,7 +2166,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bitcoinsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "bitcoinsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -2163,23 +2175,27 @@ public extension SFSymbol {
     /// bitcoinsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "bitcoinsignBuildingClassical", message: "Use 'bitcoinsignBuildingClassical' instead. This symbol has been renamed.")
     static let bitcoinsignBankBuilding = SFSymbol(
         title: "bitcoinsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "bitcoinsign.building.classical"
     )
 
     /// bitcoinsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "bitcoinsignBuildingClassicalFill", message: "Use 'bitcoinsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let bitcoinsignBankBuildingFill = SFSymbol(
         title: "bitcoinsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "bitcoinsign.building.classical.fill"
     )
 
     /// bitcoinsign.gauge.chart.lefthalf.righthalf
@@ -2209,7 +2225,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bitcoinsignRing = SFSymbol(
         title: "bitcoinsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -2231,7 +2247,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let brazilianrealsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "brazilianrealsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -2240,23 +2256,27 @@ public extension SFSymbol {
     /// brazilianrealsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "brazilianrealsignBuildingClassical", message: "Use 'brazilianrealsignBuildingClassical' instead. This symbol has been renamed.")
     static let brazilianrealsignBankBuilding = SFSymbol(
         title: "brazilianrealsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "brazilianrealsign.building.classical"
     )
 
     /// brazilianrealsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "brazilianrealsignBuildingClassicalFill", message: "Use 'brazilianrealsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let brazilianrealsignBankBuildingFill = SFSymbol(
         title: "brazilianrealsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "brazilianrealsign.building.classical.fill"
     )
 
     /// brazilianrealsign.gauge.chart.lefthalf.righthalf
@@ -2286,7 +2306,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let brazilianrealsignRing = SFSymbol(
         title: "brazilianrealsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -2332,7 +2352,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cameraMacroSlash = SFSymbol(
         title: "camera.macro.slash",
-        categories: [.cameraAndPhotos, .nature, .draw],
+        categories: [.cameraAndPhotos, .nature],
         searchTerms: ["macro"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -2343,7 +2363,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cameraMacroSlashCircle = SFSymbol(
         title: "camera.macro.slash.circle",
-        categories: [.cameraAndPhotos, .nature, .variable, .draw],
+        categories: [.cameraAndPhotos, .nature, .variable],
         searchTerms: ["macro"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3040,7 +3060,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cedisignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "cedisign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3049,23 +3069,27 @@ public extension SFSymbol {
     /// cedisign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "cedisignBuildingClassical", message: "Use 'cedisignBuildingClassical' instead. This symbol has been renamed.")
     static let cedisignBankBuilding = SFSymbol(
         title: "cedisign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "cedisign.building.classical"
     )
 
     /// cedisign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "cedisignBuildingClassicalFill", message: "Use 'cedisignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let cedisignBankBuildingFill = SFSymbol(
         title: "cedisign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "cedisign.building.classical.fill"
     )
 
     /// cedisign.gauge.chart.lefthalf.righthalf
@@ -3095,7 +3119,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cedisignRing = SFSymbol(
         title: "cedisign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3117,7 +3141,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let centsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "centsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3126,23 +3150,27 @@ public extension SFSymbol {
     /// centsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "centsignBuildingClassical", message: "Use 'centsignBuildingClassical' instead. This symbol has been renamed.")
     static let centsignBankBuilding = SFSymbol(
         title: "centsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "centsign.building.classical"
     )
 
     /// centsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "centsignBuildingClassicalFill", message: "Use 'centsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let centsignBankBuildingFill = SFSymbol(
         title: "centsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "centsign.building.classical.fill"
     )
 
     /// centsign.gauge.chart.lefthalf.righthalf
@@ -3172,7 +3200,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let centsignRing = SFSymbol(
         title: "centsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3195,7 +3223,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Bengali, Gujarati, Hebrew, Hindi, Japanese, Kannada, Korean, Malayalam, Marathi, Odia, Punjabi, Sinhala, Tamil, Telugu, Thai, Chinese
     static let characterCircle = SFSymbol(
         title: "character.circle",
-        categories: [.textFormatting, .variable, .draw],
+        categories: [.textFormatting, .variable],
         searchTerms: ["a"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -3243,7 +3271,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Bengali, Gujarati, Hebrew, Hindi, Japanese, Kannada, Korean, Malayalam, Marathi, Odia, Punjabi, Sinhala, Tamil, Telugu, Thai, Chinese
     static let characterSquare = SFSymbol(
         title: "character.square",
-        categories: [.textFormatting, .draw],
+        categories: [.textFormatting],
         searchTerms: ["a"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -3551,7 +3579,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronUpChevronDownSquare = SFSymbol(
         title: "chevron.up.chevron.down.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3639,7 +3667,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chineseyuanrenminbisignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "chineseyuanrenminbisign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3648,23 +3676,27 @@ public extension SFSymbol {
     /// chineseyuanrenminbisign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "chineseyuanrenminbisignBuildingClassical", message: "Use 'chineseyuanrenminbisignBuildingClassical' instead. This symbol has been renamed.")
     static let chineseyuanrenminbisignBankBuilding = SFSymbol(
         title: "chineseyuanrenminbisign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "chineseyuanrenminbisign.building.classical"
     )
 
     /// chineseyuanrenminbisign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "chineseyuanrenminbisignBuildingClassicalFill", message: "Use 'chineseyuanrenminbisignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let chineseyuanrenminbisignBankBuildingFill = SFSymbol(
         title: "chineseyuanrenminbisign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "chineseyuanrenminbisign.building.classical.fill"
     )
 
     /// chineseyuanrenminbisign.gauge.chart.lefthalf.righthalf
@@ -3694,7 +3726,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chineseyuanrenminbisignRing = SFSymbol(
         title: "chineseyuanrenminbisign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3738,7 +3770,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let clockArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "clock.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .time, .draw],
+        categories: [.arrows, .time],
         searchTerms: ["time", "time machine", "timemachine"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3793,7 +3825,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let coloncurrencysignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "coloncurrencysign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -3802,23 +3834,27 @@ public extension SFSymbol {
     /// coloncurrencysign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "coloncurrencysignBuildingClassical", message: "Use 'coloncurrencysignBuildingClassical' instead. This symbol has been renamed.")
     static let coloncurrencysignBankBuilding = SFSymbol(
         title: "coloncurrencysign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "coloncurrencysign.building.classical"
     )
 
     /// coloncurrencysign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "coloncurrencysignBuildingClassicalFill", message: "Use 'coloncurrencysignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let coloncurrencysignBankBuildingFill = SFSymbol(
         title: "coloncurrencysign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "coloncurrencysign.building.classical.fill"
     )
 
     /// coloncurrencysign.gauge.chart.lefthalf.righthalf
@@ -3848,7 +3884,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let coloncurrencysignRing = SFSymbol(
         title: "coloncurrencysign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4244,7 +4280,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cruzeirosignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "cruzeirosign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4253,23 +4289,27 @@ public extension SFSymbol {
     /// cruzeirosign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "cruzeirosignBuildingClassical", message: "Use 'cruzeirosignBuildingClassical' instead. This symbol has been renamed.")
     static let cruzeirosignBankBuilding = SFSymbol(
         title: "cruzeirosign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "cruzeirosign.building.classical"
     )
 
     /// cruzeirosign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "cruzeirosignBuildingClassicalFill", message: "Use 'cruzeirosignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let cruzeirosignBankBuildingFill = SFSymbol(
         title: "cruzeirosign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "cruzeirosign.building.classical.fill"
     )
 
     /// cruzeirosign.gauge.chart.lefthalf.righthalf
@@ -4299,7 +4339,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cruzeirosignRing = SFSymbol(
         title: "cruzeirosign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4343,7 +4383,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let danishkronesignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "danishkronesign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4352,23 +4392,27 @@ public extension SFSymbol {
     /// danishkronesign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "danishkronesignBuildingClassical", message: "Use 'danishkronesignBuildingClassical' instead. This symbol has been renamed.")
     static let danishkronesignBankBuilding = SFSymbol(
         title: "danishkronesign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "danishkronesign.building.classical"
     )
 
     /// danishkronesign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "danishkronesignBuildingClassicalFill", message: "Use 'danishkronesignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let danishkronesignBankBuildingFill = SFSymbol(
         title: "danishkronesign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "danishkronesign.building.classical.fill"
     )
 
     /// danishkronesign.gauge.chart.lefthalf.righthalf
@@ -4398,7 +4442,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let danishkronesignRing = SFSymbol(
         title: "danishkronesign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4620,7 +4664,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let documentCircle = SFSymbol(
         title: "document.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: ["document"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4719,7 +4763,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dollarsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "dollarsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4728,23 +4772,27 @@ public extension SFSymbol {
     /// dollarsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "dollarsignBuildingClassical", message: "Use 'dollarsignBuildingClassical' instead. This symbol has been renamed.")
     static let dollarsignBankBuilding = SFSymbol(
         title: "dollarsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "dollarsign.building.classical"
     )
 
     /// dollarsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "dollarsignBuildingClassicalFill", message: "Use 'dollarsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let dollarsignBankBuildingFill = SFSymbol(
         title: "dollarsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "dollarsign.building.classical.fill"
     )
 
     /// dollarsign.gauge.chart.lefthalf.righthalf
@@ -4774,7 +4822,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dollarsignRing = SFSymbol(
         title: "dollarsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4796,7 +4844,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dongsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "dongsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4805,23 +4853,27 @@ public extension SFSymbol {
     /// dongsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "dongsignBuildingClassical", message: "Use 'dongsignBuildingClassical' instead. This symbol has been renamed.")
     static let dongsignBankBuilding = SFSymbol(
         title: "dongsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "dongsign.building.classical"
     )
 
     /// dongsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "dongsignBuildingClassicalFill", message: "Use 'dongsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let dongsignBankBuildingFill = SFSymbol(
         title: "dongsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "dongsign.building.classical.fill"
     )
 
     /// dongsign.gauge.chart.lefthalf.righthalf
@@ -4851,7 +4903,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dongsignRing = SFSymbol(
         title: "dongsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -4980,7 +5032,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let envelopeAndArrowTriangleheadBranchFill = SFSymbol(
         title: "envelope.and.arrow.trianglehead.branch.fill",
-        categories: [.communication],
+        categories: [.communication, .draw],
         searchTerms: ["address", "letter", "mail"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5017,7 +5069,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurosignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "eurosign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5026,23 +5078,27 @@ public extension SFSymbol {
     /// eurosign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "eurosignBuildingClassical", message: "Use 'eurosignBuildingClassical' instead. This symbol has been renamed.")
     static let eurosignBankBuilding = SFSymbol(
         title: "eurosign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "eurosign.building.classical"
     )
 
     /// eurosign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "eurosignBuildingClassicalFill", message: "Use 'eurosignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let eurosignBankBuildingFill = SFSymbol(
         title: "eurosign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "eurosign.building.classical.fill"
     )
 
     /// eurosign.gauge.chart.lefthalf.righthalf
@@ -5072,7 +5128,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurosignRing = SFSymbol(
         title: "eurosign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5094,7 +5150,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurozonesignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "eurozonesign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5103,23 +5159,27 @@ public extension SFSymbol {
     /// eurozonesign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "eurozonesignBuildingClassical", message: "Use 'eurozonesignBuildingClassical' instead. This symbol has been renamed.")
     static let eurozonesignBankBuilding = SFSymbol(
         title: "eurozonesign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "eurozonesign.building.classical"
     )
 
     /// eurozonesign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "eurozonesignBuildingClassicalFill", message: "Use 'eurozonesignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let eurozonesignBankBuildingFill = SFSymbol(
         title: "eurozonesign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "eurozonesign.building.classical.fill"
     )
 
     /// eurozonesign.gauge.chart.lefthalf.righthalf
@@ -5149,7 +5209,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurozonesignRing = SFSymbol(
         title: "eurozonesign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5171,7 +5231,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let exclamationmarkArrowTrianglehead2ClockwiseRotate90 = SFSymbol(
         title: "exclamationmark.arrow.trianglehead.2.clockwise.rotate.90",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: ["sync", "syncing", "warning"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5182,7 +5242,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let exclamationmarkArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "exclamationmark.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .time, .draw],
+        categories: [.arrows, .time],
         searchTerms: ["time", "time machine", "timemachine", "warning"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5215,7 +5275,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureAmericanFootballCircle = SFSymbol(
         title: "figure.american.football.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5237,7 +5297,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureArcheryCircle = SFSymbol(
         title: "figure.archery.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5259,7 +5319,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureAustralianFootballCircle = SFSymbol(
         title: "figure.australian.football.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5281,7 +5341,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureBadmintonCircle = SFSymbol(
         title: "figure.badminton.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5303,7 +5363,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureBarreCircle = SFSymbol(
         title: "figure.barre.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5325,7 +5385,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureBaseballCircle = SFSymbol(
         title: "figure.baseball.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5347,7 +5407,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureBasketballCircle = SFSymbol(
         title: "figure.basketball.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5369,7 +5429,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureBowlingCircle = SFSymbol(
         title: "figure.bowling.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5391,7 +5451,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureBoxingCircle = SFSymbol(
         title: "figure.boxing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5413,7 +5473,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureClimbingCircle = SFSymbol(
         title: "figure.climbing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5435,7 +5495,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureCooldownCircle = SFSymbol(
         title: "figure.cooldown.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5457,7 +5517,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureCoreTrainingCircle = SFSymbol(
         title: "figure.core.training.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5479,7 +5539,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureCricketCircle = SFSymbol(
         title: "figure.cricket.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5501,7 +5561,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureCrossTrainingCircle = SFSymbol(
         title: "figure.cross.training.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5523,7 +5583,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureCurlingCircle = SFSymbol(
         title: "figure.curling.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5545,7 +5605,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureDanceCircle = SFSymbol(
         title: "figure.dance.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5567,7 +5627,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureDiscSportsCircle = SFSymbol(
         title: "figure.disc.sports.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5589,7 +5649,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureEllipticalCircle = SFSymbol(
         title: "figure.elliptical.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5611,7 +5671,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureEquestrianSportsCircle = SFSymbol(
         title: "figure.equestrian.sports.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5633,7 +5693,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureFencingCircle = SFSymbol(
         title: "figure.fencing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5688,7 +5748,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureFishingCircle = SFSymbol(
         title: "figure.fishing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5710,7 +5770,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureFlexibilityCircle = SFSymbol(
         title: "figure.flexibility.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5732,7 +5792,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureGolfCircle = SFSymbol(
         title: "figure.golf.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5754,7 +5814,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureGymnasticsCircle = SFSymbol(
         title: "figure.gymnastics.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5776,7 +5836,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureHandCyclingCircle = SFSymbol(
         title: "figure.hand.cycling.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5798,7 +5858,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureHandballCircle = SFSymbol(
         title: "figure.handball.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5820,7 +5880,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureHighintensityIntervaltrainingCircle = SFSymbol(
         title: "figure.highintensity.intervaltraining.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["hiit", "human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5842,7 +5902,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureHikingCircle = SFSymbol(
         title: "figure.hiking.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5864,7 +5924,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureHockeyCircle = SFSymbol(
         title: "figure.hockey.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5886,7 +5946,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureHuntingCircle = SFSymbol(
         title: "figure.hunting.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5952,7 +6012,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureIceSkatingCircle = SFSymbol(
         title: "figure.ice.skating.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -5974,7 +6034,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureIndoorCycleCircle = SFSymbol(
         title: "figure.indoor.cycle.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6007,7 +6067,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureIndoorRowingCircle = SFSymbol(
         title: "figure.indoor.rowing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6040,7 +6100,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureIndoorSoccerCircle = SFSymbol(
         title: "figure.indoor.soccer.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6062,7 +6122,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureJumpropeCircle = SFSymbol(
         title: "figure.jumprope.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6084,7 +6144,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureKickboxingCircle = SFSymbol(
         title: "figure.kickboxing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6106,7 +6166,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureLacrosseCircle = SFSymbol(
         title: "figure.lacrosse.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6128,7 +6188,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureMartialArtsCircle = SFSymbol(
         title: "figure.martial.arts.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6150,7 +6210,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureMindAndBodyCircle = SFSymbol(
         title: "figure.mind.and.body.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6172,7 +6232,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureMixedCardioCircle = SFSymbol(
         title: "figure.mixed.cardio.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6194,7 +6254,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureOpenWaterSwimCircle = SFSymbol(
         title: "figure.open.water.swim.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports", "water"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6216,7 +6276,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureOutdoorCycleCircle = SFSymbol(
         title: "figure.outdoor.cycle.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["bicycle", "human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6249,7 +6309,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureOutdoorRowingCircle = SFSymbol(
         title: "figure.outdoor.rowing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6282,7 +6342,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureOutdoorSoccerCircle = SFSymbol(
         title: "figure.outdoor.soccer.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6304,7 +6364,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figurePickleballCircle = SFSymbol(
         title: "figure.pickleball.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6326,7 +6386,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figurePilatesCircle = SFSymbol(
         title: "figure.pilates.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6348,7 +6408,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figurePlayCircle = SFSymbol(
         title: "figure.play.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6370,7 +6430,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figurePoolSwimCircle = SFSymbol(
         title: "figure.pool.swim.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports", "water"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6392,7 +6452,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureRacquetballCircle = SFSymbol(
         title: "figure.racquetball.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6414,7 +6474,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureRollCircle = SFSymbol(
         title: "figure.roll.circle",
-        categories: [.accessibility, .fitness, .human, .variable, .draw],
+        categories: [.accessibility, .fitness, .human, .variable],
         searchTerms: ["human", "person", "sports", "wheelchair"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6436,7 +6496,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureRollRunningpaceCircle = SFSymbol(
         title: "figure.roll.runningpace.circle",
-        categories: [.accessibility, .fitness, .human, .variable, .draw],
+        categories: [.accessibility, .fitness, .human, .variable],
         searchTerms: ["human", "person", "sports", "wheelchair"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6458,7 +6518,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureRollingCircle = SFSymbol(
         title: "figure.rolling.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6480,7 +6540,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureRugbyCircle = SFSymbol(
         title: "figure.rugby.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6513,7 +6573,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureRunTreadmillCircle = SFSymbol(
         title: "figure.run.treadmill.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "indoor run", "person", "running", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -6535,7 +6595,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSailingCircle = SFSymbol(
         title: "figure.sailing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7382,7 +7442,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSkateboardingCircle = SFSymbol(
         title: "figure.skateboarding.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7404,7 +7464,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSkiingCrosscountryCircle = SFSymbol(
         title: "figure.skiing.crosscountry.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7426,7 +7486,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSkiingDownhillCircle = SFSymbol(
         title: "figure.skiing.downhill.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7448,7 +7508,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSnowboardingCircle = SFSymbol(
         title: "figure.snowboarding.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7470,7 +7530,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSocialdanceCircle = SFSymbol(
         title: "figure.socialdance.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7492,7 +7552,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSoftballCircle = SFSymbol(
         title: "figure.softball.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7514,7 +7574,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSquashCircle = SFSymbol(
         title: "figure.squash.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7536,7 +7596,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureStairStepperCircle = SFSymbol(
         title: "figure.stair.stepper.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7558,7 +7618,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureStairsCircle = SFSymbol(
         title: "figure.stairs.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7602,7 +7662,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureStepTrainingCircle = SFSymbol(
         title: "figure.step.training.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7624,7 +7684,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureStrengthtrainingFunctionalCircle = SFSymbol(
         title: "figure.strengthtraining.functional.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7646,7 +7706,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureStrengthtrainingTraditionalCircle = SFSymbol(
         title: "figure.strengthtraining.traditional.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7668,7 +7728,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureSurfingCircle = SFSymbol(
         title: "figure.surfing.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7690,7 +7750,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureTableTennisCircle = SFSymbol(
         title: "figure.table.tennis.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7712,7 +7772,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureTaichiCircle = SFSymbol(
         title: "figure.taichi.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7734,7 +7794,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureTennisCircle = SFSymbol(
         title: "figure.tennis.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7756,7 +7816,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureTrackAndFieldCircle = SFSymbol(
         title: "figure.track.and.field.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7778,7 +7838,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureVolleyballCircle = SFSymbol(
         title: "figure.volleyball.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7811,7 +7871,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureWalkTreadmillCircle = SFSymbol(
         title: "figure.walk.treadmill.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "indoor walk", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7855,7 +7915,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureWaterFitnessCircle = SFSymbol(
         title: "figure.water.fitness.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports", "water"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7877,7 +7937,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureWaterpoloCircle = SFSymbol(
         title: "figure.waterpolo.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports", "water"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7899,7 +7959,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureWrestlingCircle = SFSymbol(
         title: "figure.wrestling.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7921,7 +7981,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let figureYogaCircle = SFSymbol(
         title: "figure.yoga.circle",
-        categories: [.fitness, .human, .variable, .draw],
+        categories: [.fitness, .human, .variable],
         searchTerms: ["human", "person", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -7987,7 +8047,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let flagPatternCheckeredCircle = SFSymbol(
         title: "flag.pattern.checkered.circle",
-        categories: [.fitness, .gaming, .objectsAndTools, .variable, .draw],
+        categories: [.fitness, .gaming, .objectsAndTools, .variable],
         searchTerms: ["campground", "camping"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8009,7 +8069,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let florinsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "florinsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8018,23 +8078,27 @@ public extension SFSymbol {
     /// florinsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "florinsignBuildingClassical", message: "Use 'florinsignBuildingClassical' instead. This symbol has been renamed.")
     static let florinsignBankBuilding = SFSymbol(
         title: "florinsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "florinsign.building.classical"
     )
 
     /// florinsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "florinsignBuildingClassicalFill", message: "Use 'florinsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let florinsignBankBuildingFill = SFSymbol(
         title: "florinsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "florinsign.building.classical.fill"
     )
 
     /// florinsign.gauge.chart.lefthalf.righthalf
@@ -8064,7 +8128,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let florinsignRing = SFSymbol(
         title: "florinsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8130,7 +8194,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let francsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "francsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8139,23 +8203,27 @@ public extension SFSymbol {
     /// francsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "francsignBuildingClassical", message: "Use 'francsignBuildingClassical' instead. This symbol has been renamed.")
     static let francsignBankBuilding = SFSymbol(
         title: "francsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "francsign.building.classical"
     )
 
     /// francsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "francsignBuildingClassicalFill", message: "Use 'francsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let francsignBankBuildingFill = SFSymbol(
         title: "francsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "francsign.building.classical.fill"
     )
 
     /// francsign.gauge.chart.lefthalf.righthalf
@@ -8185,7 +8253,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let francsignRing = SFSymbol(
         title: "francsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8218,7 +8286,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let gamecontrollerCircle = SFSymbol(
         title: "gamecontroller.circle",
-        categories: [.devices, .fitness, .gaming, .objectsAndTools, .variable, .draw],
+        categories: [.devices, .fitness, .gaming, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8251,7 +8319,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let gearshapeArrowTrianglehead2ClockwiseRotate90 = SFSymbol(
         title: "gearshape.arrow.trianglehead.2.clockwise.rotate.90",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8273,7 +8341,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let greaterthanorequaltoCircle = SFSymbol(
         title: "greaterthanorequalto.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: [">", "≥"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8295,7 +8363,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let greaterthanorequaltoSquare = SFSymbol(
         title: "greaterthanorequalto.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: [">", "≥"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8317,7 +8385,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let guaranisignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "guaranisign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8326,23 +8394,27 @@ public extension SFSymbol {
     /// guaranisign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "guaranisignBuildingClassical", message: "Use 'guaranisignBuildingClassical' instead. This symbol has been renamed.")
     static let guaranisignBankBuilding = SFSymbol(
         title: "guaranisign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "guaranisign.building.classical"
     )
 
     /// guaranisign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "guaranisignBuildingClassicalFill", message: "Use 'guaranisignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let guaranisignBankBuildingFill = SFSymbol(
         title: "guaranisign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "guaranisign.building.classical.fill"
     )
 
     /// guaranisign.gauge.chart.lefthalf.righthalf
@@ -8372,7 +8444,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let guaranisignRing = SFSymbol(
         title: "guaranisign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8583,7 +8655,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let headphonesSlash = SFSymbol(
         title: "headphones.slash",
-        categories: [.devices, .objectsAndTools, .draw],
+        categories: [.devices, .objectsAndTools],
         searchTerms: ["audio", "sound", "speaker"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8605,7 +8677,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let headsetCircle = SFSymbol(
         title: "headset.circle",
-        categories: [.automotive, .devices, .objectsAndTools, .variable, .draw],
+        categories: [.automotive, .devices, .objectsAndTools, .variable],
         searchTerms: ["concierge", "road assistance"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -8867,7 +8939,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hifispeakerArrowForwardFill = SFSymbol(
         title: "hifispeaker.arrow.forward.fill",
-        categories: [.devices],
+        categories: [.devices, .draw],
         searchTerms: ["audio", "sound", "speaker"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -9066,7 +9138,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s HomePod.
     static let homepodArrowForwardFill = SFSymbol(
         title: "homepod.arrow.forward.fill",
-        categories: [.devices],
+        categories: [.devices, .draw],
         searchTerms: ["audio", "sound", "speaker"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -9235,7 +9307,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s HomePod mini.
     static let homepodMiniArrowForwardFill = SFSymbol(
         title: "homepod.mini.arrow.forward.fill",
-        categories: [.devices],
+        categories: [.devices, .draw],
         searchTerms: ["audio", "sound", "speaker"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -9367,7 +9439,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let houseSlash = SFSymbol(
         title: "house.slash",
-        categories: [.gaming, .home, .draw],
+        categories: [.gaming, .home],
         searchTerms: ["home", "house"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -9378,7 +9450,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let houseSlashFill = SFSymbol(
         title: "house.slash.fill",
-        categories: [.gaming, .home, .draw],
+        categories: [.gaming, .home],
         searchTerms: ["home", "house"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -9389,7 +9461,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hryvniasignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "hryvniasign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -9398,23 +9470,27 @@ public extension SFSymbol {
     /// hryvniasign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "hryvniasignBuildingClassical", message: "Use 'hryvniasignBuildingClassical' instead. This symbol has been renamed.")
     static let hryvniasignBankBuilding = SFSymbol(
         title: "hryvniasign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "hryvniasign.building.classical"
     )
 
     /// hryvniasign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "hryvniasignBuildingClassicalFill", message: "Use 'hryvniasignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let hryvniasignBankBuildingFill = SFSymbol(
         title: "hryvniasign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "hryvniasign.building.classical.fill"
     )
 
     /// hryvniasign.gauge.chart.lefthalf.righthalf
@@ -9444,7 +9520,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hryvniasignRing = SFSymbol(
         title: "hryvniasign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -9466,7 +9542,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let indianrupeesignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "indianrupeesign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -9475,23 +9551,27 @@ public extension SFSymbol {
     /// indianrupeesign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "indianrupeesignBuildingClassical", message: "Use 'indianrupeesignBuildingClassical' instead. This symbol has been renamed.")
     static let indianrupeesignBankBuilding = SFSymbol(
         title: "indianrupeesign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "indianrupeesign.building.classical"
     )
 
     /// indianrupeesign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "indianrupeesignBuildingClassicalFill", message: "Use 'indianrupeesignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let indianrupeesignBankBuildingFill = SFSymbol(
         title: "indianrupeesign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "indianrupeesign.building.classical.fill"
     )
 
     /// indianrupeesign.gauge.chart.lefthalf.righthalf
@@ -9521,7 +9601,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let indianrupeesignRing = SFSymbol(
         title: "indianrupeesign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -9765,7 +9845,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let insetFilledCenterRectangleBadgePlus = SFSymbol(
         title: "inset.filled.center.rectangle.badge.plus",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -10042,12 +10122,14 @@ public extension SFSymbol {
     /// inset.filled.rectangle.and.person.filled
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "insetFilledRectangleAndPerson", message: "Use 'insetFilledRectangleAndPerson' instead. This symbol has been renamed.")
     static let insetFilledRectangleAndPersonFilled = SFSymbol(
         title: "inset.filled.rectangle.and.person.filled",
-        categories: [.human],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "inset.filled.rectangle.and.person"
     )
 
     /// inset.filled.rectangle.badge.record
@@ -10055,7 +10137,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let insetFilledRectangleBadgeRecord = SFSymbol(
         title: "inset.filled.rectangle.badge.record",
-        categories: [.human],
+        categories: [.human, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11151,7 +11233,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let kipsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "kipsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11160,23 +11242,27 @@ public extension SFSymbol {
     /// kipsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "kipsignBuildingClassical", message: "Use 'kipsignBuildingClassical' instead. This symbol has been renamed.")
     static let kipsignBankBuilding = SFSymbol(
         title: "kipsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "kipsign.building.classical"
     )
 
     /// kipsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "kipsignBuildingClassicalFill", message: "Use 'kipsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let kipsignBankBuildingFill = SFSymbol(
         title: "kipsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "kipsign.building.classical.fill"
     )
 
     /// kipsign.gauge.chart.lefthalf.righthalf
@@ -11206,7 +11292,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let kipsignRing = SFSymbol(
         title: "kipsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11228,7 +11314,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let ladybugSlash = SFSymbol(
         title: "ladybug.slash",
-        categories: [.nature, .draw],
+        categories: [.nature],
         searchTerms: ["animals", "bug"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11239,7 +11325,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let ladybugSlashCircle = SFSymbol(
         title: "ladybug.slash.circle",
-        categories: [.nature, .variable, .draw],
+        categories: [.nature, .variable],
         searchTerms: ["animals", "bug"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11272,7 +11358,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let larisignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "larisign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11281,23 +11367,27 @@ public extension SFSymbol {
     /// larisign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "larisignBuildingClassical", message: "Use 'larisignBuildingClassical' instead. This symbol has been renamed.")
     static let larisignBankBuilding = SFSymbol(
         title: "larisign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "larisign.building.classical"
     )
 
     /// larisign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "larisignBuildingClassicalFill", message: "Use 'larisignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let larisignBankBuildingFill = SFSymbol(
         title: "larisign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "larisign.building.classical.fill"
     )
 
     /// larisign.gauge.chart.lefthalf.righthalf
@@ -11327,7 +11417,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let larisignRing = SFSymbol(
         title: "larisign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11349,7 +11439,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let leafArrowTriangleheadClockwise = SFSymbol(
         title: "leaf.arrow.trianglehead.clockwise",
-        categories: [.arrows, .multicolor, .nature, .draw],
+        categories: [.arrows, .multicolor, .nature],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11371,7 +11461,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lessthanorequaltoCircle = SFSymbol(
         title: "lessthanorequalto.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: ["<", "≤"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11393,7 +11483,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lessthanorequaltoSquare = SFSymbol(
         title: "lessthanorequalto.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: ["<", "≤"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11415,7 +11505,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lirasignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "lirasign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11424,23 +11514,27 @@ public extension SFSymbol {
     /// lirasign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "lirasignBuildingClassical", message: "Use 'lirasignBuildingClassical' instead. This symbol has been renamed.")
     static let lirasignBankBuilding = SFSymbol(
         title: "lirasign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "lirasign.building.classical"
     )
 
     /// lirasign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "lirasignBuildingClassicalFill", message: "Use 'lirasignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let lirasignBankBuildingFill = SFSymbol(
         title: "lirasign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "lirasign.building.classical.fill"
     )
 
     /// lirasign.gauge.chart.lefthalf.righthalf
@@ -11470,7 +11564,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lirasignRing = SFSymbol(
         title: "lirasign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11597,7 +11691,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let malaysianringgitsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "malaysianringgitsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11606,23 +11700,27 @@ public extension SFSymbol {
     /// malaysianringgitsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "malaysianringgitsignBuildingClassical", message: "Use 'malaysianringgitsignBuildingClassical' instead. This symbol has been renamed.")
     static let malaysianringgitsignBankBuilding = SFSymbol(
         title: "malaysianringgitsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "malaysianringgitsign.building.classical"
     )
 
     /// malaysianringgitsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "malaysianringgitsignBuildingClassicalFill", message: "Use 'malaysianringgitsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let malaysianringgitsignBankBuildingFill = SFSymbol(
         title: "malaysianringgitsign.bank.building.fill",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "malaysianringgitsign.building.classical.fill"
     )
 
     /// malaysianringgitsign.circle
@@ -11630,7 +11728,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let malaysianringgitsignCircle = SFSymbol(
         title: "malaysianringgitsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11674,7 +11772,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let malaysianringgitsignRing = SFSymbol(
         title: "malaysianringgitsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11696,7 +11794,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let malaysianringgitsignSquare = SFSymbol(
         title: "malaysianringgitsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11718,7 +11816,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let manatsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "manatsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11727,23 +11825,27 @@ public extension SFSymbol {
     /// manatsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "manatsignBuildingClassical", message: "Use 'manatsignBuildingClassical' instead. This symbol has been renamed.")
     static let manatsignBankBuilding = SFSymbol(
         title: "manatsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "manatsign.building.classical"
     )
 
     /// manatsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "manatsignBuildingClassicalFill", message: "Use 'manatsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let manatsignBankBuildingFill = SFSymbol(
         title: "manatsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "manatsign.building.classical.fill"
     )
 
     /// manatsign.gauge.chart.lefthalf.righthalf
@@ -11773,7 +11875,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let manatsignRing = SFSymbol(
         title: "manatsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -11918,7 +12020,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let microphoneCircle = SFSymbol(
         title: "microphone.circle",
-        categories: [.communication, .multicolor, .variable, .draw],
+        categories: [.communication, .multicolor, .variable],
         searchTerms: ["dictate", "dictation"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11951,7 +12053,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let microphoneSlash = SFSymbol(
         title: "microphone.slash",
-        categories: [.communication, .multicolor, .draw],
+        categories: [.communication, .multicolor],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11962,7 +12064,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let microphoneSlashCircle = SFSymbol(
         title: "microphone.slash.circle",
-        categories: [.communication, .multicolor, .variable, .draw],
+        categories: [.communication, .multicolor, .variable],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11984,7 +12086,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let microphoneSlashFill = SFSymbol(
         title: "microphone.slash.fill",
-        categories: [.communication, .multicolor, .draw],
+        categories: [.communication, .multicolor],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11995,7 +12097,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let microphoneSquare = SFSymbol(
         title: "microphone.square",
-        categories: [.communication, .multicolor, .draw],
+        categories: [.communication, .multicolor],
         searchTerms: ["dictate", "dictation"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12017,7 +12119,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let millsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "millsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12026,23 +12128,27 @@ public extension SFSymbol {
     /// millsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "millsignBuildingClassical", message: "Use 'millsignBuildingClassical' instead. This symbol has been renamed.")
     static let millsignBankBuilding = SFSymbol(
         title: "millsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "millsign.building.classical"
     )
 
     /// millsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "millsignBuildingClassicalFill", message: "Use 'millsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let millsignBankBuildingFill = SFSymbol(
         title: "millsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "millsign.building.classical.fill"
     )
 
     /// millsign.gauge.chart.lefthalf.righthalf
@@ -12072,7 +12178,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let millsignRing = SFSymbol(
         title: "millsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12158,34 +12264,40 @@ public extension SFSymbol {
     /// music.microphone
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "microphoneDynamicOnStand", message: "Use 'microphoneDynamicOnStand' instead. This symbol has been renamed.")
     static let musicMicrophone = SFSymbol(
         title: "music.microphone",
-        categories: [.objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "microphone.dynamic.on.stand"
     )
 
     /// music.microphone.circle
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "microphoneDynamicOnStandCircle", message: "Use 'microphoneDynamicOnStandCircle' instead. This symbol has been renamed.")
     static let musicMicrophoneCircle = SFSymbol(
         title: "music.microphone.circle",
-        categories: [.objectsAndTools, .variable],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "microphone.dynamic.on.stand.circle"
     )
 
     /// music.microphone.circle.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "microphoneDynamicOnStandCircleFill", message: "Use 'microphoneDynamicOnStandCircleFill' instead. This symbol has been renamed.")
     static let musicMicrophoneCircleFill = SFSymbol(
         title: "music.microphone.circle.fill",
-        categories: [.multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "microphone.dynamic.on.stand.circle.fill"
     )
 
     /// nairasign.arrow.trianglehead.counterclockwise.rotate.90
@@ -12193,7 +12305,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let nairasignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "nairasign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12202,23 +12314,27 @@ public extension SFSymbol {
     /// nairasign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "nairasignBuildingClassical", message: "Use 'nairasignBuildingClassical' instead. This symbol has been renamed.")
     static let nairasignBankBuilding = SFSymbol(
         title: "nairasign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "nairasign.building.classical"
     )
 
     /// nairasign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "nairasignBuildingClassicalFill", message: "Use 'nairasignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let nairasignBankBuildingFill = SFSymbol(
         title: "nairasign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "nairasign.building.classical.fill"
     )
 
     /// nairasign.gauge.chart.lefthalf.righthalf
@@ -12248,7 +12364,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let nairasignRing = SFSymbol(
         title: "nairasign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12270,7 +12386,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let norwegiankronesignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "norwegiankronesign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12279,23 +12395,27 @@ public extension SFSymbol {
     /// norwegiankronesign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "norwegiankronesignBuildingClassical", message: "Use 'norwegiankronesignBuildingClassical' instead. This symbol has been renamed.")
     static let norwegiankronesignBankBuilding = SFSymbol(
         title: "norwegiankronesign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "norwegiankronesign.building.classical"
     )
 
     /// norwegiankronesign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "norwegiankronesignBuildingClassicalFill", message: "Use 'norwegiankronesignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let norwegiankronesignBankBuildingFill = SFSymbol(
         title: "norwegiankronesign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "norwegiankronesign.building.classical.fill"
     )
 
     /// norwegiankronesign.gauge.chart.lefthalf.righthalf
@@ -12325,7 +12445,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let norwegiankronesignRing = SFSymbol(
         title: "norwegiankronesign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12358,7 +12478,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let notequalCircle = SFSymbol(
         title: "notequal.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: ["≠"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12380,7 +12500,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let notequalSquare = SFSymbol(
         title: "notequal.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: ["≠"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12416,7 +12536,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let numbersRectangle = SFSymbol(
         title: "numbers.rectangle",
-        categories: [.textFormatting, .draw],
+        categories: [.textFormatting],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -12441,7 +12561,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let oar2CrossedCircle = SFSymbol(
         title: "oar.2.crossed.circle",
-        categories: [.fitness, .objectsAndTools, .variable, .draw],
+        categories: [.fitness, .objectsAndTools, .variable],
         searchTerms: ["paddling", "sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12496,7 +12616,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let parkingsignRadiowavesLeftAndRightSlash = SFSymbol(
         title: "parkingsign.radiowaves.left.and.right.slash",
-        categories: [.automotive],
+        categories: [.automotive, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12507,7 +12627,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let parkingsignSquare = SFSymbol(
         title: "parkingsign.square",
-        categories: [.automotive, .draw],
+        categories: [.automotive],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12529,7 +12649,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let person2ArrowTriangleheadCounterclockwise = SFSymbol(
         title: "person.2.arrow.trianglehead.counterclockwise",
-        categories: [.arrows, .human, .draw],
+        categories: [.arrows, .human],
         searchTerms: ["people", "shared"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12615,23 +12735,27 @@ public extension SFSymbol {
     /// person.crop.badge.magnifyingglass
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "personCropCircleBadgeMagnifyingglass", message: "Use 'personCropCircleBadgeMagnifyingglass' instead. This symbol has been renamed.")
     static let personCropBadgeMagnifyingglass = SFSymbol(
         title: "person.crop.badge.magnifyingglass",
-        categories: [.human],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "person.crop.circle.badge.magnifyingglass"
     )
 
     /// person.crop.badge.magnifyingglass.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "personCropCircleBadgeMagnifyingglassFill", message: "Use 'personCropCircleBadgeMagnifyingglassFill' instead. This symbol has been renamed.")
     static let personCropBadgeMagnifyingglassFill = SFSymbol(
         title: "person.crop.badge.magnifyingglass.fill",
-        categories: [.human],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "person.crop.circle.badge.magnifyingglass.fill"
     )
 
     /// person.crop.square.on.square.angled
@@ -12672,7 +12796,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let personalhotspotSlash = SFSymbol(
         title: "personalhotspot.slash",
-        categories: [.connectivity, .objectsAndTools, .draw],
+        categories: [.connectivity, .objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12694,7 +12818,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let peruviansolessignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "peruviansolessign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12703,23 +12827,27 @@ public extension SFSymbol {
     /// peruviansolessign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "peruviansolessignBuildingClassical", message: "Use 'peruviansolessignBuildingClassical' instead. This symbol has been renamed.")
     static let peruviansolessignBankBuilding = SFSymbol(
         title: "peruviansolessign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "peruviansolessign.building.classical"
     )
 
     /// peruviansolessign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "peruviansolessignBuildingClassicalFill", message: "Use 'peruviansolessignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let peruviansolessignBankBuildingFill = SFSymbol(
         title: "peruviansolessign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "peruviansolessign.building.classical.fill"
     )
 
     /// peruviansolessign.circle
@@ -12727,7 +12855,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let peruviansolessignCircle = SFSymbol(
         title: "peruviansolessign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12771,7 +12899,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let peruviansolessignRing = SFSymbol(
         title: "peruviansolessign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12793,7 +12921,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let peruviansolessignSquare = SFSymbol(
         title: "peruviansolessign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12815,7 +12943,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesetasignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "pesetasign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12824,23 +12952,27 @@ public extension SFSymbol {
     /// pesetasign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "pesetasignBuildingClassical", message: "Use 'pesetasignBuildingClassical' instead. This symbol has been renamed.")
     static let pesetasignBankBuilding = SFSymbol(
         title: "pesetasign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "pesetasign.building.classical"
     )
 
     /// pesetasign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "pesetasignBuildingClassicalFill", message: "Use 'pesetasignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let pesetasignBankBuildingFill = SFSymbol(
         title: "pesetasign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "pesetasign.building.classical.fill"
     )
 
     /// pesetasign.gauge.chart.lefthalf.righthalf
@@ -12870,7 +13002,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesetasignRing = SFSymbol(
         title: "pesetasign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12892,7 +13024,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesosignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "pesosign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -12901,23 +13033,27 @@ public extension SFSymbol {
     /// pesosign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "pesosignBuildingClassical", message: "Use 'pesosignBuildingClassical' instead. This symbol has been renamed.")
     static let pesosignBankBuilding = SFSymbol(
         title: "pesosign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "pesosign.building.classical"
     )
 
     /// pesosign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "pesosignBuildingClassicalFill", message: "Use 'pesosignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let pesosignBankBuildingFill = SFSymbol(
         title: "pesosign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "pesosign.building.classical.fill"
     )
 
     /// pesosign.gauge.chart.lefthalf.righthalf
@@ -12947,7 +13083,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesosignRing = SFSymbol(
         title: "pesosign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13123,7 +13259,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let polishzlotysignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "polishzlotysign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13132,23 +13268,27 @@ public extension SFSymbol {
     /// polishzlotysign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "polishzlotysignBuildingClassical", message: "Use 'polishzlotysignBuildingClassical' instead. This symbol has been renamed.")
     static let polishzlotysignBankBuilding = SFSymbol(
         title: "polishzlotysign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "polishzlotysign.building.classical"
     )
 
     /// polishzlotysign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "polishzlotysignBuildingClassicalFill", message: "Use 'polishzlotysignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let polishzlotysignBankBuildingFill = SFSymbol(
         title: "polishzlotysign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "polishzlotysign.building.classical.fill"
     )
 
     /// polishzlotysign.gauge.chart.lefthalf.righthalf
@@ -13178,7 +13318,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let polishzlotysignRing = SFSymbol(
         title: "polishzlotysign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13430,7 +13570,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rublesignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "rublesign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13439,23 +13579,27 @@ public extension SFSymbol {
     /// rublesign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "rublesignBuildingClassical", message: "Use 'rublesignBuildingClassical' instead. This symbol has been renamed.")
     static let rublesignBankBuilding = SFSymbol(
         title: "rublesign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "rublesign.building.classical"
     )
 
     /// rublesign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "rublesignBuildingClassicalFill", message: "Use 'rublesignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let rublesignBankBuildingFill = SFSymbol(
         title: "rublesign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "rublesign.building.classical.fill"
     )
 
     /// rublesign.gauge.chart.lefthalf.righthalf
@@ -13485,7 +13629,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rublesignRing = SFSymbol(
         title: "rublesign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13518,7 +13662,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rugbyballCircle = SFSymbol(
         title: "rugbyball.circle",
-        categories: [.fitness, .objectsAndTools, .variable, .draw],
+        categories: [.fitness, .objectsAndTools, .variable],
         searchTerms: ["sports"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13551,7 +13695,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rupeesignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "rupeesign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13560,23 +13704,27 @@ public extension SFSymbol {
     /// rupeesign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "rupeesignBuildingClassical", message: "Use 'rupeesignBuildingClassical' instead. This symbol has been renamed.")
     static let rupeesignBankBuilding = SFSymbol(
         title: "rupeesign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "rupeesign.building.classical"
     )
 
     /// rupeesign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "rupeesignBuildingClassicalFill", message: "Use 'rupeesignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let rupeesignBankBuildingFill = SFSymbol(
         title: "rupeesign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "rupeesign.building.classical.fill"
     )
 
     /// rupeesign.gauge.chart.lefthalf.righthalf
@@ -13606,7 +13754,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rupeesignRing = SFSymbol(
         title: "rupeesign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13642,7 +13790,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Shared With You feature.
     static let sharedwithyouCircle = SFSymbol(
         title: "sharedwithyou.circle",
-        categories: [.human, .variable, .draw],
+        categories: [.human, .variable],
         searchTerms: ["people", "person"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -13680,7 +13828,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let shekelsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "shekelsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13689,23 +13837,27 @@ public extension SFSymbol {
     /// shekelsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "shekelsignBuildingClassical", message: "Use 'shekelsignBuildingClassical' instead. This symbol has been renamed.")
     static let shekelsignBankBuilding = SFSymbol(
         title: "shekelsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "shekelsign.building.classical"
     )
 
     /// shekelsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "shekelsignBuildingClassicalFill", message: "Use 'shekelsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let shekelsignBankBuildingFill = SFSymbol(
         title: "shekelsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "shekelsign.building.classical.fill"
     )
 
     /// shekelsign.gauge.chart.lefthalf.righthalf
@@ -13735,7 +13887,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let shekelsignRing = SFSymbol(
         title: "shekelsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13779,7 +13931,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let singaporedollarsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "singaporedollarsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13788,23 +13940,27 @@ public extension SFSymbol {
     /// singaporedollarsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "singaporedollarsignBuildingClassical", message: "Use 'singaporedollarsignBuildingClassical' instead. This symbol has been renamed.")
     static let singaporedollarsignBankBuilding = SFSymbol(
         title: "singaporedollarsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "singaporedollarsign.building.classical"
     )
 
     /// singaporedollarsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "singaporedollarsignBuildingClassicalFill", message: "Use 'singaporedollarsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let singaporedollarsignBankBuildingFill = SFSymbol(
         title: "singaporedollarsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "singaporedollarsign.building.classical.fill"
     )
 
     /// singaporedollarsign.circle
@@ -13812,7 +13968,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let singaporedollarsignCircle = SFSymbol(
         title: "singaporedollarsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13856,7 +14012,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let singaporedollarsignRing = SFSymbol(
         title: "singaporedollarsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13878,7 +14034,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let singaporedollarsignSquare = SFSymbol(
         title: "singaporedollarsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -13933,7 +14089,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowDownBadgeClock = SFSymbol(
         title: "square.and.arrow.down.badge.clock",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["download", "import", "save"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -13944,7 +14100,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowDownBadgeClockFill = SFSymbol(
         title: "square.and.arrow.down.badge.clock.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["download", "import", "save"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -13955,7 +14111,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowUpTrianglebadgeExclamationmarkFill = SFSymbol(
         title: "square.and.arrow.up.trianglebadge.exclamationmark.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["export", "share", "sharrow", "upload", "warning"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -14010,7 +14166,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let sterlingsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "sterlingsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14019,23 +14175,27 @@ public extension SFSymbol {
     /// sterlingsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "sterlingsignBuildingClassical", message: "Use 'sterlingsignBuildingClassical' instead. This symbol has been renamed.")
     static let sterlingsignBankBuilding = SFSymbol(
         title: "sterlingsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "sterlingsign.building.classical"
     )
 
     /// sterlingsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "sterlingsignBuildingClassicalFill", message: "Use 'sterlingsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let sterlingsignBankBuildingFill = SFSymbol(
         title: "sterlingsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "sterlingsign.building.classical.fill"
     )
 
     /// sterlingsign.gauge.chart.lefthalf.righthalf
@@ -14065,7 +14225,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let sterlingsignRing = SFSymbol(
         title: "sterlingsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14230,7 +14390,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let swedishkronasignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "swedishkronasign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14239,23 +14399,27 @@ public extension SFSymbol {
     /// swedishkronasign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "swedishkronasignBuildingClassical", message: "Use 'swedishkronasignBuildingClassical' instead. This symbol has been renamed.")
     static let swedishkronasignBankBuilding = SFSymbol(
         title: "swedishkronasign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "swedishkronasign.building.classical"
     )
 
     /// swedishkronasign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "swedishkronasignBuildingClassicalFill", message: "Use 'swedishkronasignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let swedishkronasignBankBuildingFill = SFSymbol(
         title: "swedishkronasign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "swedishkronasign.building.classical.fill"
     )
 
     /// swedishkronasign.gauge.chart.lefthalf.righthalf
@@ -14285,7 +14449,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let swedishkronasignRing = SFSymbol(
         title: "swedishkronasign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14318,7 +14482,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tengesignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "tengesign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14327,23 +14491,27 @@ public extension SFSymbol {
     /// tengesign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "tengesignBuildingClassical", message: "Use 'tengesignBuildingClassical' instead. This symbol has been renamed.")
     static let tengesignBankBuilding = SFSymbol(
         title: "tengesign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "tengesign.building.classical"
     )
 
     /// tengesign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "tengesignBuildingClassicalFill", message: "Use 'tengesignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let tengesignBankBuildingFill = SFSymbol(
         title: "tengesign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "tengesign.building.classical.fill"
     )
 
     /// tengesign.gauge.chart.lefthalf.righthalf
@@ -14373,7 +14541,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tengesignRing = SFSymbol(
         title: "tengesign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14396,7 +14564,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let textBubbleBadgeClock = SFSymbol(
         title: "text.bubble.badge.clock",
-        categories: [.communication, .multicolor],
+        categories: [.communication, .multicolor, .draw],
         searchTerms: ["speech"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -14409,7 +14577,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let textBubbleBadgeClockFill = SFSymbol(
         title: "text.bubble.badge.clock.fill",
-        categories: [.communication, .multicolor],
+        categories: [.communication, .multicolor, .draw],
         searchTerms: ["speech"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -14488,7 +14656,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let textPageSlash = SFSymbol(
         title: "text.page.slash",
-        categories: nil,
+        categories: [.draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -14501,7 +14669,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let textPageSlashFill = SFSymbol(
         title: "text.page.slash.fill",
-        categories: nil,
+        categories: [.draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -14873,7 +15041,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tsaCircle = SFSymbol(
         title: "tsa.circle",
-        categories: [.automotive, .variable, .draw],
+        categories: [.automotive, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14895,7 +15063,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tsaSlash = SFSymbol(
         title: "tsa.slash",
-        categories: [.automotive, .draw],
+        categories: [.automotive],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14906,7 +15074,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tugriksignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "tugriksign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14915,23 +15083,27 @@ public extension SFSymbol {
     /// tugriksign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "tugriksignBuildingClassical", message: "Use 'tugriksignBuildingClassical' instead. This symbol has been renamed.")
     static let tugriksignBankBuilding = SFSymbol(
         title: "tugriksign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "tugriksign.building.classical"
     )
 
     /// tugriksign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "tugriksignBuildingClassicalFill", message: "Use 'tugriksignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let tugriksignBankBuildingFill = SFSymbol(
         title: "tugriksign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "tugriksign.building.classical.fill"
     )
 
     /// tugriksign.gauge.chart.lefthalf.righthalf
@@ -14961,7 +15133,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tugriksignRing = SFSymbol(
         title: "tugriksign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14983,7 +15155,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let turkishlirasignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "turkishlirasign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -14992,23 +15164,27 @@ public extension SFSymbol {
     /// turkishlirasign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "turkishlirasignBuildingClassical", message: "Use 'turkishlirasignBuildingClassical' instead. This symbol has been renamed.")
     static let turkishlirasignBankBuilding = SFSymbol(
         title: "turkishlirasign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "turkishlirasign.building.classical"
     )
 
     /// turkishlirasign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "turkishlirasignBuildingClassicalFill", message: "Use 'turkishlirasignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let turkishlirasignBankBuildingFill = SFSymbol(
         title: "turkishlirasign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "turkishlirasign.building.classical.fill"
     )
 
     /// turkishlirasign.gauge.chart.lefthalf.righthalf
@@ -15038,7 +15214,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let turkishlirasignRing = SFSymbol(
         title: "turkishlirasign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -15087,7 +15263,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple Vision Pro.
     static let visionProAndArrowForwardFill = SFSymbol(
         title: "vision.pro.and.arrow.forward.fill",
-        categories: [.devices],
+        categories: [.devices, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -15152,7 +15328,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple Vision Pro.
     static let visionProCircle = SFSymbol(
         title: "vision.pro.circle",
-        categories: [.devices, .variable, .draw],
+        categories: [.devices, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -15204,7 +15380,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple Vision Pro.
     static let visionProSlashCircle = SFSymbol(
         title: "vision.pro.slash.circle",
-        categories: [.devices, .variable, .draw],
+        categories: [.devices, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -15230,7 +15406,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple Vision Pro.
     static let visionProSlashFill = SFSymbol(
         title: "vision.pro.slash.fill",
-        categories: [.devices, .draw],
+        categories: [.devices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical],
@@ -15323,7 +15499,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let waterWavesAndArrowTriangleheadDownTrianglebadgeExclamationmark = SFSymbol(
         title: "water.waves.and.arrow.trianglehead.down.trianglebadge.exclamationmark",
-        categories: [.fitness, .multicolor, .nature, .variable],
+        categories: [.fitness, .multicolor, .nature, .variable, .draw],
         searchTerms: ["!", "dive", "ocean", "sea", "sports", "surface", "swim", "warning", "water", "wave"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -15609,7 +15785,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let wonsignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "wonsign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -15618,23 +15794,27 @@ public extension SFSymbol {
     /// wonsign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "wonsignBuildingClassical", message: "Use 'wonsignBuildingClassical' instead. This symbol has been renamed.")
     static let wonsignBankBuilding = SFSymbol(
         title: "wonsign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "wonsign.building.classical"
     )
 
     /// wonsign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "wonsignBuildingClassicalFill", message: "Use 'wonsignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let wonsignBankBuildingFill = SFSymbol(
         title: "wonsign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "wonsign.building.classical.fill"
     )
 
     /// wonsign.gauge.chart.lefthalf.righthalf
@@ -15664,7 +15844,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let wonsignRing = SFSymbol(
         title: "wonsign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -15708,7 +15888,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let yensignArrowTriangleheadCounterclockwiseRotate90 = SFSymbol(
         title: "yensign.arrow.trianglehead.counterclockwise.rotate.90",
-        categories: [.arrows, .commerce, .draw],
+        categories: [.arrows, .commerce],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]
@@ -15717,23 +15897,27 @@ public extension SFSymbol {
     /// yensign.bank.building
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "yensignBuildingClassical", message: "Use 'yensignBuildingClassical' instead. This symbol has been renamed.")
     static let yensignBankBuilding = SFSymbol(
         title: "yensign.bank.building",
-        categories: [.commerce, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "yensign.building.classical"
     )
 
     /// yensign.bank.building.fill
     /// - Since: iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "yensignBuildingClassicalFill", message: "Use 'yensignBuildingClassicalFill' instead. This symbol has been renamed.")
     static let yensignBankBuildingFill = SFSymbol(
         title: "yensign.bank.building.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "yensign.building.classical.fill"
     )
 
     /// yensign.gauge.chart.lefthalf.righthalf
@@ -15763,7 +15947,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let yensignRing = SFSymbol(
         title: "yensign.ring",
-        categories: [.commerce, .home, .draw],
+        categories: [.commerce, .home],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 18.0, macOS: 15.0, tvOS: 18.0, watchOS: 11.0, visionOS: 2.0),
         layersets: [.monochrome, .hierarchical]

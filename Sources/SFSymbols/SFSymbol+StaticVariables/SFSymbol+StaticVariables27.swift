@@ -272,8 +272,129 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let alarmSlashFill = SFSymbol(
         title: "alarm.slash.fill",
-        categories: [.objectsAndTools, .time, .whatsNew, .draw],
+        categories: [.objectsAndTools, .time, .whatsNew],
         searchTerms: ["alarm"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let appGrid2x2 = SFSymbol(
+        title: "app.grid.2x2",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// app.grid.2x2.and.person.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2AndPersonFill = SFSymbol(
+        title: "app.grid.2x2.and.person.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.bottom.dashed
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2BottomDashed = SFSymbol(
+        title: "app.grid.2x2.bottom.dashed",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.bottom.dashed.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2BottomDashedFill = SFSymbol(
+        title: "app.grid.2x2.bottom.dashed.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let appGrid2x2Fill = SFSymbol(
+        title: "app.grid.2x2.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// app.grid.2x2.topleading.dashed
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2TopleadingDashed = SFSymbol(
+        title: "app.grid.2x2.topleading.dashed",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.topleading.dashed.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2TopleadingDashedFill = SFSymbol(
+        title: "app.grid.2x2.topleading.dashed.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.topleading.filled
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2TopleadingFilled = SFSymbol(
+        title: "app.grid.2x2.topleading.filled",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.topleft.dashed
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2TopleftDashed = SFSymbol(
+        title: "app.grid.2x2.topleft.dashed",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.topleft.dashed.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2TopleftDashedFill = SFSymbol(
+        title: "app.grid.2x2.topleft.dashed.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// app.grid.2x2.topleft.filled
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let appGrid2x2TopleftFilled = SFSymbol(
+        title: "app.grid.2x2.topleft.filled",
+        categories: [.whatsNew],
+        searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
     )
@@ -283,7 +404,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let appSlash = SFSymbol(
         title: "app.slash",
-        categories: [.whatsNew, .draw],
+        categories: [.whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -294,7 +415,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let appSlashFill = SFSymbol(
         title: "app.slash.fill",
-        categories: [.whatsNew, .draw],
+        categories: [.whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -331,7 +452,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleBackwardInsetFilledLeadingthirdRectangle = SFSymbol(
         title: "arrowtriangle.backward.inset.filled.leadingthird.rectangle",
-        categories: [.draw],
+        categories: [.whatsNew, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -408,7 +529,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australiandollarsignBuildingClassical = SFSymbol(
         title: "australiandollarsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -419,7 +540,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let australiandollarsignBuildingClassicalFill = SFSymbol(
         title: "australiandollarsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -430,7 +551,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australsignBuildingClassical = SFSymbol(
         title: "australsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -441,7 +562,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let australsignBuildingClassicalFill = SFSymbol(
         title: "australsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -478,7 +599,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bahtsignBuildingClassical = SFSymbol(
         title: "bahtsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -489,7 +610,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bahtsignBuildingClassicalFill = SFSymbol(
         title: "bahtsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -500,7 +621,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bitcoinsignBuildingClassical = SFSymbol(
         title: "bitcoinsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -511,7 +632,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bitcoinsignBuildingClassicalFill = SFSymbol(
         title: "bitcoinsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -522,7 +643,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let brazilianrealsignBuildingClassical = SFSymbol(
         title: "brazilianrealsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -533,7 +654,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let brazilianrealsignBuildingClassicalFill = SFSymbol(
         title: "brazilianrealsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -566,7 +687,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buildingClassicalColumns = SFSymbol(
         title: "building.classical.columns",
-        categories: nil,
+        categories: [.whatsNew],
         searchTerms: ["library"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome]
@@ -577,7 +698,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let buildingClassicalColumnsCircle = SFSymbol(
         title: "building.classical.columns.circle",
-        categories: [.variable, .draw],
+        categories: [.variable, .whatsNew],
         searchTerms: ["library"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -588,7 +709,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let buildingClassicalColumnsFill = SFSymbol(
         title: "building.classical.columns.fill",
-        categories: nil,
+        categories: [.whatsNew],
         searchTerms: ["library"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome]
@@ -603,6 +724,28 @@ public extension SFSymbol {
         searchTerms: ["date"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .multicolor]
+    )
+
+    /// capsule.on.rectangle.liquid.glass
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let capsuleOnRectangleLiquidGlass = SFSymbol(
+        title: "capsule.on.rectangle.liquid.glass",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// capsule.on.rectangle.liquid.glass.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let capsuleOnRectangleLiquidGlassFill = SFSymbol(
+        title: "capsule.on.rectangle.liquid.glass.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
     )
 
     /// car.card
@@ -632,7 +775,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cedisignBuildingClassical = SFSymbol(
         title: "cedisign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -643,7 +786,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let cedisignBuildingClassicalFill = SFSymbol(
         title: "cedisign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -665,7 +808,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let centsignBuildingClassical = SFSymbol(
         title: "centsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -676,7 +819,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let centsignBuildingClassicalFill = SFSymbol(
         title: "centsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -687,7 +830,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chineseyuanrenminbisignBuildingClassical = SFSymbol(
         title: "chineseyuanrenminbisign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -698,10 +841,32 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let chineseyuanrenminbisignBuildingClassicalFill = SFSymbol(
         title: "chineseyuanrenminbisign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// circle.on.app.liquid.glass
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let circleOnAppLiquidGlass = SFSymbol(
+        title: "circle.on.app.liquid.glass",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// circle.on.app.liquid.glass.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let circleOnAppLiquidGlassFill = SFSymbol(
+        title: "circle.on.app.liquid.glass.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
     )
 
     /// coloncurrencysign.building.classical
@@ -709,7 +874,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let coloncurrencysignBuildingClassical = SFSymbol(
         title: "coloncurrencysign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -720,8 +885,30 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let coloncurrencysignBuildingClassicalFill = SFSymbol(
         title: "coloncurrencysign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// creditcard.badge.plus
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    static let creditcardBadgePlus = SFSymbol(
+        title: "creditcard.badge.plus",
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// creditcard.badge.plus.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    static let creditcardBadgePlusFill = SFSymbol(
+        title: "creditcard.badge.plus.fill",
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
+        searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
     )
@@ -731,7 +918,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cruzeirosignBuildingClassical = SFSymbol(
         title: "cruzeirosign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -742,10 +929,54 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let cruzeirosignBuildingClassicalFill = SFSymbol(
         title: "cruzeirosign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// cube.badge.paintbrush
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let cubeBadgePaintbrush = SFSymbol(
+        title: "cube.badge.paintbrush",
+        categories: [.objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// cube.badge.paintbrush.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let cubeBadgePaintbrushFill = SFSymbol(
+        title: "cube.badge.paintbrush.fill",
+        categories: [.objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// cube.plane.bottom.right.detached
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let cubePlaneBottomRightDetached = SFSymbol(
+        title: "cube.plane.bottom.right.detached",
+        categories: [.objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// cube.plane.bottom.right.detached.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let cubePlaneBottomRightDetachedFill = SFSymbol(
+        title: "cube.plane.bottom.right.detached.fill",
+        categories: [.objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// danishkronesign.building.classical
@@ -753,7 +984,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let danishkronesignBuildingClassical = SFSymbol(
         title: "danishkronesign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -764,7 +995,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let danishkronesignBuildingClassicalFill = SFSymbol(
         title: "danishkronesign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -775,7 +1006,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dollarsignBuildingClassical = SFSymbol(
         title: "dollarsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -786,7 +1017,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let dollarsignBuildingClassicalFill = SFSymbol(
         title: "dollarsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -797,7 +1028,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dongsignBuildingClassical = SFSymbol(
         title: "dongsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -808,7 +1039,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let dongsignBuildingClassicalFill = SFSymbol(
         title: "dongsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -819,7 +1050,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurosignBuildingClassical = SFSymbol(
         title: "eurosign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -830,7 +1061,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let eurosignBuildingClassicalFill = SFSymbol(
         title: "eurosign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -841,7 +1072,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurozonesignBuildingClassical = SFSymbol(
         title: "eurozonesign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -852,7 +1083,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let eurozonesignBuildingClassicalFill = SFSymbol(
         title: "eurozonesign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -864,6 +1095,17 @@ public extension SFSymbol {
     static let exclamationmarkViewfinder = SFSymbol(
         title: "exclamationmark.viewfinder",
         categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// eyedropper.and.sparkles
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let eyedropperAndSparkles = SFSymbol(
+        title: "eyedropper.and.sparkles",
+        categories: [.editing, .objectsAndTools, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -889,6 +1131,28 @@ public extension SFSymbol {
         searchTerms: ["adult", "child", "family", "human", "kid", "parent", "person", "teen", "teenager"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
+    )
+
+    /// figure.child.shield
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let figureChildShield = SFSymbol(
+        title: "figure.child.shield",
+        categories: [.human, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// figure.child.shield.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    static let figureChildShieldFill = SFSymbol(
+        title: "figure.child.shield.fill",
+        categories: [.human, .multicolor, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor]
     )
 
     /// figure.stand.and.figure.teen
@@ -957,12 +1221,34 @@ public extension SFSymbol {
         layersets: [.monochrome, .hierarchical]
     )
 
+    /// figure.teen.shield
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let figureTeenShield = SFSymbol(
+        title: "figure.teen.shield",
+        categories: [.human, .whatsNew],
+        searchTerms: ["human", "teen"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// figure.teen.shield.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    static let figureTeenShieldFill = SFSymbol(
+        title: "figure.teen.shield.fill",
+        categories: [.human, .multicolor, .whatsNew],
+        searchTerms: ["human", "teen"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
     /// florinsign.building.classical
     /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
     /// - Layersets: monochrome, hierarchical
     static let florinsignBuildingClassical = SFSymbol(
         title: "florinsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -973,10 +1259,32 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let florinsignBuildingClassicalFill = SFSymbol(
         title: "florinsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// folder.and.person
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let folderAndPerson = SFSymbol(
+        title: "folder.and.person",
+        categories: [.human, .objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// folder.and.person.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let folderAndPersonFill = SFSymbol(
+        title: "folder.and.person.fill",
+        categories: [.human, .objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// francsign.building.classical
@@ -984,7 +1292,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let francsignBuildingClassical = SFSymbol(
         title: "francsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -995,10 +1303,32 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let francsignBuildingClassicalFill = SFSymbol(
         title: "francsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// fuelpump.nozzle.and.drop
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let fuelpumpNozzleAndDrop = SFSymbol(
+        title: "fuelpump.nozzle.and.drop",
+        categories: [.automotive, .objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// gauge.range.33to100.dotted.with.needle
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let gaugeRange33To100DottedWithNeedle = SFSymbol(
+        title: "gauge.range.33to100.dotted.with.needle",
+        categories: [.objectsAndTools, .time, .whatsNew],
+        searchTerms: ["timer"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// globe.and.person
@@ -1017,7 +1347,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let guaranisignBuildingClassical = SFSymbol(
         title: "guaranisign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1028,7 +1358,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let guaranisignBuildingClassicalFill = SFSymbol(
         title: "guaranisign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1039,7 +1369,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hammerSlash = SFSymbol(
         title: "hammer.slash",
-        categories: [.objectsAndTools, .whatsNew, .draw],
+        categories: [.objectsAndTools, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1050,7 +1380,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hammerSlashFill = SFSymbol(
         title: "hammer.slash.fill",
-        categories: [.objectsAndTools, .whatsNew, .draw],
+        categories: [.objectsAndTools, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1489,7 +1819,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hryvniasignBuildingClassical = SFSymbol(
         title: "hryvniasign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1500,7 +1830,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let hryvniasignBuildingClassicalFill = SFSymbol(
         title: "hryvniasign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1511,7 +1841,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let indianrupeesignBuildingClassical = SFSymbol(
         title: "indianrupeesign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1522,7 +1852,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let indianrupeesignBuildingClassicalFill = SFSymbol(
         title: "indianrupeesign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1548,6 +1878,32 @@ public extension SFSymbol {
         searchTerms: ["info"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// info.circle.badge
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    /// - Localizations: Right-to-Left
+    static let infoCircleBadge = SFSymbol(
+        title: "info.circle.badge",
+        categories: [.multicolor, .whatsNew],
+        searchTerms: ["info"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor],
+        localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 27.2, macOS: 27.2, tvOS: 27.2, watchOS: 27.2, visionOS: 27.2))]
+    )
+
+    /// info.circle.badge.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    /// - Localizations: Right-to-Left
+    static let infoCircleBadgeFill = SFSymbol(
+        title: "info.circle.badge.fill",
+        categories: [.multicolor, .whatsNew],
+        searchTerms: ["info"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor],
+        localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 27.2, macOS: 27.2, tvOS: 27.2, watchOS: 27.2, visionOS: 27.2))]
     )
 
     /// inset.filled.bubble
@@ -1577,7 +1933,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let insetFilledLeadingthirdRectangleBadgeXmark = SFSymbol(
         title: "inset.filled.leadingthird.rectangle.badge.xmark",
-        categories: [.multicolor, .whatsNew],
+        categories: [.multicolor, .whatsNew, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1599,7 +1955,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let insetFilledLeftthirdRectangleBadgeXmark = SFSymbol(
         title: "inset.filled.leftthird.rectangle.badge.xmark",
-        categories: [.multicolor, .whatsNew],
+        categories: [.multicolor, .whatsNew, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1610,7 +1966,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let insetFilledRectangleAndPerson = SFSymbol(
         title: "inset.filled.rectangle.and.person",
-        categories: [.human],
+        categories: [.human, .whatsNew],
         searchTerms: ["people", "screen sharing"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1622,7 +1978,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let insetFilledRectangleAndPersonSlash = SFSymbol(
         title: "inset.filled.rectangle.and.person.slash",
-        categories: [.human],
+        categories: [.human, .whatsNew],
         searchTerms: ["people", "screen sharing"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical],
@@ -1645,7 +2001,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let insetFilledRightthirdRectangleBadgeXmark = SFSymbol(
         title: "inset.filled.rightthird.rectangle.badge.xmark",
-        categories: [.multicolor, .whatsNew],
+        categories: [.multicolor, .whatsNew, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1678,7 +2034,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let insetFilledTrailingthirdRectangleBadgeXmark = SFSymbol(
         title: "inset.filled.trailingthird.rectangle.badge.xmark",
-        categories: [.multicolor, .whatsNew],
+        categories: [.multicolor, .whatsNew, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1722,7 +2078,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let interfaceWindow = SFSymbol(
         title: "interface.window",
-        categories: [.multicolor],
+        categories: [.multicolor, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1734,7 +2090,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let interfaceWindowAndPointerArrow = SFSymbol(
         title: "interface.window.and.pointer.arrow",
-        categories: [.multicolor],
+        categories: [.multicolor, .whatsNew],
         searchTerms: ["cursor"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1746,7 +2102,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let interfaceWindowBadgePlus = SFSymbol(
         title: "interface.window.badge.plus",
-        categories: [.multicolor],
+        categories: [.multicolor, .whatsNew],
         searchTerms: ["+", "add", "create", "new"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1769,7 +2125,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let interfaceWindowOnRectangle = SFSymbol(
         title: "interface.window.on.rectangle",
-        categories: [.multicolor],
+        categories: [.multicolor, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1794,7 +2150,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, multicolor
     static let interfaceWindowStack = SFSymbol(
         title: "interface.window.stack",
-        categories: [.multicolor],
+        categories: [.multicolor, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .multicolor]
@@ -1805,7 +2161,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let keyboardInterfaceWindow = SFSymbol(
         title: "keyboard.interface.window",
-        categories: [.multicolor],
+        categories: [.multicolor, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1816,7 +2172,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let kipsignBuildingClassical = SFSymbol(
         title: "kipsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1827,7 +2183,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let kipsignBuildingClassicalFill = SFSymbol(
         title: "kipsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1849,7 +2205,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let larisignBuildingClassical = SFSymbol(
         title: "larisign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1860,10 +2216,21 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let larisignBuildingClassicalFill = SFSymbol(
         title: "larisign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// light.tube.rays
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let lightTubeRays = SFSymbol(
+        title: "light.tube.rays",
+        categories: [.cameraAndPhotos, .home, .objectsAndTools, .variable, .whatsNew, .draw],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// lirasign.building.classical
@@ -1871,7 +2238,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lirasignBuildingClassical = SFSymbol(
         title: "lirasign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1882,7 +2249,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let lirasignBuildingClassicalFill = SFSymbol(
         title: "lirasign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1894,7 +2261,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Mac Pro.
     static let macproGen3BadgeCheckmark = SFSymbol(
         title: "macpro.gen3.badge.checkmark",
-        categories: [.devices, .multicolor],
+        categories: [.devices, .multicolor, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1907,7 +2274,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Mac Pro.
     static let macproGen3BadgeCheckmarkFill = SFSymbol(
         title: "macpro.gen3.badge.checkmark.fill",
-        categories: [.devices, .multicolor],
+        categories: [.devices, .multicolor, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1919,7 +2286,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let malaysianringgitsignBuildingClassical = SFSymbol(
         title: "malaysianringgitsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1930,7 +2297,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let malaysianringgitsignBuildingClassicalFill = SFSymbol(
         title: "malaysianringgitsign.building.classical.fill",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1941,7 +2308,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let manatsignBuildingClassical = SFSymbol(
         title: "manatsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1952,7 +2319,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let manatsignBuildingClassicalFill = SFSymbol(
         title: "manatsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1963,7 +2330,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let microphoneDynamicOnStand = SFSymbol(
         title: "microphone.dynamic.on.stand",
-        categories: [.objectsAndTools],
+        categories: [.objectsAndTools, .whatsNew],
         searchTerms: ["microphone"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome]
@@ -1974,7 +2341,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let microphoneDynamicOnStandCircle = SFSymbol(
         title: "microphone.dynamic.on.stand.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable, .whatsNew],
         searchTerms: ["microphone"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -1985,7 +2352,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let microphoneDynamicOnStandCircleFill = SFSymbol(
         title: "microphone.dynamic.on.stand.circle.fill",
-        categories: [.multicolor, .objectsAndTools],
+        categories: [.multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["microphone"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1996,7 +2363,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let millsignBuildingClassical = SFSymbol(
         title: "millsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2007,10 +2374,21 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let millsignBuildingClassicalFill = SFSymbol(
         title: "millsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// motor.electric.vehicle
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let motorElectricVehicle = SFSymbol(
+        title: "motor.electric.vehicle",
+        categories: [.automotive, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
     )
 
     /// nairasign.building.classical
@@ -2018,7 +2396,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let nairasignBuildingClassical = SFSymbol(
         title: "nairasign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2029,7 +2407,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let nairasignBuildingClassicalFill = SFSymbol(
         title: "nairasign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2040,7 +2418,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let norwegiankronesignBuildingClassical = SFSymbol(
         title: "norwegiankronesign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2051,7 +2429,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let norwegiankronesignBuildingClassicalFill = SFSymbol(
         title: "norwegiankronesign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2062,7 +2440,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let numberSign = SFSymbol(
         title: "number.sign",
-        categories: [.math],
+        categories: [.math, .whatsNew],
         searchTerms: ["#", "hash", "octothorpe", "pound"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome]
@@ -2073,7 +2451,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let numberSignCircle = SFSymbol(
         title: "number.sign.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable, .whatsNew],
         searchTerms: ["#", "hash", "octothorpe", "pound"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2084,7 +2462,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let numberSignCircleFill = SFSymbol(
         title: "number.sign.circle.fill",
-        categories: [.math, .multicolor],
+        categories: [.math, .multicolor, .whatsNew],
         searchTerms: ["#", "hash", "octothorpe", "pound"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2095,7 +2473,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let numberSignSquare = SFSymbol(
         title: "number.sign.square",
-        categories: [.math, .draw],
+        categories: [.math, .whatsNew],
         searchTerms: ["#", "hash", "octothorpe", "pound"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2106,7 +2484,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let numberSignSquareFill = SFSymbol(
         title: "number.sign.square.fill",
-        categories: [.math, .multicolor],
+        categories: [.math, .multicolor, .whatsNew],
         searchTerms: ["#", "hash", "octothorpe", "pound"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2118,7 +2496,7 @@ public extension SFSymbol {
     /// - Unicode: U+2116
     static let numeroSign = SFSymbol(
         title: "numero.sign",
-        categories: [.textFormatting],
+        categories: [.textFormatting, .whatsNew],
         searchTerms: ["numero"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome],
@@ -2130,7 +2508,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let paintbrushSlash = SFSymbol(
         title: "paintbrush.slash",
-        categories: [.editing, .objectsAndTools, .whatsNew, .draw],
+        categories: [.editing, .objectsAndTools, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2141,7 +2519,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let paintbrushSlashFill = SFSymbol(
         title: "paintbrush.slash.fill",
-        categories: [.editing, .objectsAndTools, .whatsNew, .draw],
+        categories: [.editing, .objectsAndTools, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2284,7 +2662,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let personCropCircleBadgeMagnifyingglass = SFSymbol(
         title: "person.crop.circle.badge.magnifyingglass",
-        categories: [.human],
+        categories: [.human, .whatsNew],
         searchTerms: ["people"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2295,7 +2673,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let personCropCircleBadgeMagnifyingglassFill = SFSymbol(
         title: "person.crop.circle.badge.magnifyingglass.fill",
-        categories: [.human],
+        categories: [.human, .whatsNew],
         searchTerms: ["people"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2345,12 +2723,34 @@ public extension SFSymbol {
         layersets: [.monochrome, .hierarchical, .multicolor]
     )
 
+    /// person.wave.2.inward
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let personWave2Inward = SFSymbol(
+        title: "person.wave.2.inward",
+        categories: [.human, .whatsNew],
+        searchTerms: ["people"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// person.wave.2.inward.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let personWave2InwardFill = SFSymbol(
+        title: "person.wave.2.inward.fill",
+        categories: [.human, .whatsNew],
+        searchTerms: ["people"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
     /// peruviansolessign.building.classical
     /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
     /// - Layersets: monochrome, hierarchical
     static let peruviansolessignBuildingClassical = SFSymbol(
         title: "peruviansolessign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2361,7 +2761,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let peruviansolessignBuildingClassicalFill = SFSymbol(
         title: "peruviansolessign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2372,7 +2772,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesetasignBuildingClassical = SFSymbol(
         title: "pesetasign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2383,7 +2783,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let pesetasignBuildingClassicalFill = SFSymbol(
         title: "pesetasign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2394,7 +2794,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesosignBuildingClassical = SFSymbol(
         title: "pesosign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2405,7 +2805,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let pesosignBuildingClassicalFill = SFSymbol(
         title: "pesosign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2530,7 +2930,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let polishzlotysignBuildingClassical = SFSymbol(
         title: "polishzlotysign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2541,7 +2941,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let polishzlotysignBuildingClassicalFill = SFSymbol(
         title: "polishzlotysign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2580,6 +2980,50 @@ public extension SFSymbol {
         layersets: [.monochrome, .hierarchical, .multicolor]
     )
 
+    /// rectangle.3.portrait.pano
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let rectangle3PortraitPano = SFSymbol(
+        title: "rectangle.3.portrait.pano",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// rectangle.3.portrait.pano.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let rectangle3PortraitPanoFill = SFSymbol(
+        title: "rectangle.3.portrait.pano.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// rectangle.stack.and.person
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let rectangleStackAndPerson = SFSymbol(
+        title: "rectangle.stack.and.person",
+        categories: [.human, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
+    /// rectangle.stack.and.person.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let rectangleStackAndPersonFill = SFSymbol(
+        title: "rectangle.stack.and.person.fill",
+        categories: [.human, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
+    )
+
     /// ring.light
     /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
     /// - Layersets: monochrome, hierarchical
@@ -2596,7 +3040,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rublesignBuildingClassical = SFSymbol(
         title: "rublesign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2607,7 +3051,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let rublesignBuildingClassicalFill = SFSymbol(
         title: "rublesign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2618,7 +3062,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rupeesignBuildingClassical = SFSymbol(
         title: "rupeesign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2629,7 +3073,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let rupeesignBuildingClassicalFill = SFSymbol(
         title: "rupeesign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2651,7 +3095,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let shekelsignBuildingClassical = SFSymbol(
         title: "shekelsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2662,10 +3106,21 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let shekelsignBuildingClassicalFill = SFSymbol(
         title: "shekelsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
+    )
+
+    /// shoe.running.and.shadow.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let shoeRunningAndShadowFill = SFSymbol(
+        title: "shoe.running.and.shadow.fill",
+        categories: [.fitness, .objectsAndTools, .whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// singaporedollarsign.building.classical
@@ -2673,7 +3128,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let singaporedollarsignBuildingClassical = SFSymbol(
         title: "singaporedollarsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2684,7 +3139,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let singaporedollarsignBuildingClassicalFill = SFSymbol(
         title: "singaporedollarsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2727,6 +3182,17 @@ public extension SFSymbol {
         layersets: [.monochrome, .hierarchical]
     )
 
+    /// square.grid.month
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let squareGridMonth = SFSymbol(
+        title: "square.grid.month",
+        categories: [.whatsNew],
+        searchTerms: ["date"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
     /// squareshape.on.pattern.diagonalline
     /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
     /// - Layersets: monochrome, hierarchical
@@ -2754,7 +3220,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let sterlingsignBuildingClassical = SFSymbol(
         title: "sterlingsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2765,7 +3231,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let sterlingsignBuildingClassicalFill = SFSymbol(
         title: "sterlingsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2776,7 +3242,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let swedishkronasignBuildingClassical = SFSymbol(
         title: "swedishkronasign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2787,7 +3253,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let swedishkronasignBuildingClassicalFill = SFSymbol(
         title: "swedishkronasign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2798,7 +3264,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tengesignBuildingClassical = SFSymbol(
         title: "tengesign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2809,7 +3275,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let tengesignBuildingClassicalFill = SFSymbol(
         title: "tengesign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2820,7 +3286,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let textAndCommandInterfaceWindow = SFSymbol(
         title: "text.and.command.interface.window",
-        categories: [.multicolor],
+        categories: [.multicolor, .whatsNew],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2832,7 +3298,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let textBubbleBadgeSparkles = SFSymbol(
         title: "text.bubble.badge.sparkles",
-        categories: [.communication, .whatsNew],
+        categories: [.communication, .whatsNew, .draw],
         searchTerms: ["speech"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical],
@@ -2845,7 +3311,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let textBubbleBadgeSparklesFill = SFSymbol(
         title: "text.bubble.badge.sparkles.fill",
-        categories: [.communication, .whatsNew],
+        categories: [.communication, .whatsNew, .draw],
         searchTerms: ["speech"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical],
@@ -2881,7 +3347,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tugriksignBuildingClassical = SFSymbol(
         title: "tugriksign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2892,7 +3358,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let tugriksignBuildingClassicalFill = SFSymbol(
         title: "tugriksign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2903,7 +3369,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let turkishlirasignBuildingClassical = SFSymbol(
         title: "turkishlirasign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -2914,7 +3380,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let turkishlirasignBuildingClassicalFill = SFSymbol(
         title: "turkishlirasign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2968,26 +3434,67 @@ public extension SFSymbol {
     /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
     /// - Layersets: monochrome, hierarchical, multicolor
     /// - Localizations: Arabic
+    /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
     static let videoBadgeQuestionmark = SFSymbol(
         title: "video.badge.questionmark",
         categories: [.communication, .multicolor, .whatsNew],
         searchTerms: ["facetime"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
-        localizations: [LocalizationInfo(code: .ar, availability: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0))]
+        localizations: [LocalizationInfo(code: .ar, availability: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0))],
+        restriction: "This symbol may not be modified and may only be used to refer to Apple’s FaceTime app."
     )
 
     /// video.badge.questionmark.fill
     /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
     /// - Layersets: monochrome, hierarchical, multicolor
     /// - Localizations: Arabic
+    /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
     static let videoBadgeQuestionmarkFill = SFSymbol(
         title: "video.badge.questionmark.fill",
         categories: [.communication, .multicolor, .whatsNew],
         searchTerms: ["facetime"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
-        localizations: [LocalizationInfo(code: .ar, availability: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0))]
+        localizations: [LocalizationInfo(code: .ar, availability: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0))],
+        restriction: "This symbol may not be modified and may only be used to refer to Apple’s FaceTime app."
+    )
+
+    /// video.badge.shield.exclamationmark
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
+    static let videoBadgeShieldExclamationmark = SFSymbol(
+        title: "video.badge.shield.exclamationmark",
+        categories: [.communication, .multicolor, .whatsNew],
+        searchTerms: ["facetime"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor],
+        restriction: "This symbol may not be modified and may only be used to refer to Apple’s FaceTime app."
+    )
+
+    /// video.badge.shield.exclamationmark.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
+    static let videoBadgeShieldExclamationmarkFill = SFSymbol(
+        title: "video.badge.shield.exclamationmark.fill",
+        categories: [.communication, .multicolor, .whatsNew],
+        searchTerms: ["facetime"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor],
+        restriction: "This symbol may not be modified and may only be used to refer to Apple’s FaceTime app."
+    )
+
+    /// viewfinder.and.person
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical
+    static let viewfinderAndPerson = SFSymbol(
+        title: "viewfinder.and.person",
+        categories: [.cameraAndPhotos, .human, .whatsNew],
+        searchTerms: ["people"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// waveform.and.person
@@ -2995,10 +3502,43 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let waveformAndPerson = SFSymbol(
         title: "waveform.and.person",
-        categories: [.communication, .human, .variable],
+        categories: [.communication, .human, .variable, .whatsNew],
         searchTerms: ["people", "person"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
+    )
+
+    /// widget.grid.2x1.rectangle
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let widgetGrid2x1Rectangle = SFSymbol(
+        title: "widget.grid.2x1.rectangle",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// widget.grid.2x1.rectangle.fill
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome
+    static let widgetGrid2x1RectangleFill = SFSymbol(
+        title: "widget.grid.2x1.rectangle.fill",
+        categories: [.whatsNew],
+        searchTerms: nil,
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome]
+    )
+
+    /// widget.small.badge.exclamationmark
+    /// - Since: iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0
+    /// - Layersets: monochrome, hierarchical, multicolor
+    static let widgetSmallBadgeExclamationmark = SFSymbol(
+        title: "widget.small.badge.exclamationmark",
+        categories: [.multicolor, .whatsNew],
+        searchTerms: ["2x2"],
+        releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
+        layersets: [.monochrome, .hierarchical, .multicolor]
     )
 
     /// wonsign.building.classical
@@ -3006,7 +3546,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let wonsignBuildingClassical = SFSymbol(
         title: "wonsign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -3017,7 +3557,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let wonsignBuildingClassicalFill = SFSymbol(
         title: "wonsign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3039,7 +3579,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let xmarkViewfinder = SFSymbol(
         title: "xmark.viewfinder",
-        categories: [.whatsNew],
+        categories: [.whatsNew, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -3050,7 +3590,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let yensignBuildingClassical = SFSymbol(
         title: "yensign.building.classical",
-        categories: [.commerce, .objectsAndTools],
+        categories: [.commerce, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical]
@@ -3061,7 +3601,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let yensignBuildingClassicalFill = SFSymbol(
         title: "yensign.building.classical.fill",
-        categories: [.commerce, .multicolor, .objectsAndTools],
+        categories: [.commerce, .multicolor, .objectsAndTools, .whatsNew],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 27.0, macOS: 27.0, tvOS: 27.0, watchOS: 27.0, visionOS: 27.0),
         layersets: [.monochrome, .hierarchical, .multicolor]

@@ -673,7 +673,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowBackwardToLineCircleFill = SFSymbol(
         title: "arrow.backward.to.line.circle.fill",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -695,7 +695,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowDownToLineCircleFill = SFSymbol(
         title: "arrow.down.to.line.circle.fill",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -739,7 +739,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowForwardToLineCircleFill = SFSymbol(
         title: "arrow.forward.to.line.circle.fill",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -761,7 +761,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowLeftToLineCircleFill = SFSymbol(
         title: "arrow.left.to.line.circle.fill",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -794,7 +794,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowRightToLineCircleFill = SFSymbol(
         title: "arrow.right.to.line.circle.fill",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -840,7 +840,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let arrowUpToLineCircleFill = SFSymbol(
         title: "arrow.up.to.line.circle.fill",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -895,7 +895,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let backwardCircle = SFSymbol(
         title: "backward.circle",
-        categories: [.media, .variable, .draw],
+        categories: [.media, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -1125,7 +1125,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bedDoubleCircle = SFSymbol(
         title: "bed.double.circle",
-        categories: [.health, .home, .multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.health, .home, .multicolor, .objectsAndTools, .variable],
         searchTerms: ["medical", "sleep"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1173,7 +1173,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bellBadgeCircle = SFSymbol(
         title: "bell.badge.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1195,7 +1195,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bellSquare = SFSymbol(
         title: "bell.square",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["notify"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1239,7 +1239,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let boltCarCircle = SFSymbol(
         title: "bolt.car.circle",
-        categories: [.automotive, .devices, .multicolor, .transportation, .variable, .draw],
+        categories: [.automotive, .devices, .multicolor, .transportation, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1283,7 +1283,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let boltSquare = SFSymbol(
         title: "bolt.square",
-        categories: [.cameraAndPhotos, .multicolor, .nature, .draw],
+        categories: [.cameraAndPhotos, .multicolor, .nature],
         searchTerms: ["camera", "energy", "power"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1305,7 +1305,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bookClosedCircle = SFSymbol(
         title: "book.closed.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -1327,7 +1327,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bookmarkSquare = SFSymbol(
         title: "bookmark.square",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1349,7 +1349,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let booksVerticalCircle = SFSymbol(
         title: "books.vertical.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -1393,7 +1393,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let briefcaseCircle = SFSymbol(
         title: "briefcase.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1437,7 +1437,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bubbleLeftCircle = SFSymbol(
         title: "bubble.left.circle",
-        categories: [.communication, .variable, .draw],
+        categories: [.communication, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -1459,7 +1459,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bubbleRightCircle = SFSymbol(
         title: "bubble.right.circle",
-        categories: [.communication, .variable, .draw],
+        categories: [.communication, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -1479,12 +1479,14 @@ public extension SFSymbol {
     /// building.columns.circle
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "buildingClassicalColumnsCircle", message: "Use 'buildingClassicalColumnsCircle' instead. This symbol has been renamed.")
     static let buildingColumnsCircle = SFSymbol(
         title: "building.columns.circle",
-        categories: [.variable],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "building.classical.columns.circle"
     )
 
     /// building.columns.circle.fill
@@ -1771,7 +1773,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let chartLineUptrendXyaxisCircleFill = SFSymbol(
         title: "chart.line.uptrend.xyaxis.circle.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1845,7 +1847,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let checkmarkCircleTrianglebadgeExclamationmark = SFSymbol(
         title: "checkmark.circle.trianglebadge.exclamationmark",
-        categories: [.multicolor, .privacyAndSecurity, .variable],
+        categories: [.multicolor, .privacyAndSecurity, .variable, .draw],
         searchTerms: ["warning"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -1900,7 +1902,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let circleAndLineHorizontalFill = SFSymbol(
         title: "circle.and.line.horizontal.fill",
-        categories: [.cameraAndPhotos, .editing],
+        categories: [.cameraAndPhotos, .editing, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome]
@@ -1992,7 +1994,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let circleGrid3x3Circle = SFSymbol(
         title: "circle.grid.3x3.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -2069,7 +2071,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let circleHexagongridCircle = SFSymbol(
         title: "circle.hexagongrid.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -2185,7 +2187,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let circleSquareFill = SFSymbol(
         title: "circle.square.fill",
-        categories: [.gaming, .multicolor],
+        categories: [.gaming, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2253,7 +2255,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let clockCircle = SFSymbol(
         title: "clock.circle",
-        categories: [.objectsAndTools, .time, .variable, .draw],
+        categories: [.objectsAndTools, .time, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -2387,7 +2389,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let deleteBackwardFill = SFSymbol(
         title: "delete.backward.fill",
-        categories: [.keyboard, .multicolor],
+        categories: [.keyboard, .multicolor, .draw],
         searchTerms: ["delete"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2409,7 +2411,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let deleteForwardFill = SFSymbol(
         title: "delete.forward.fill",
-        categories: [.keyboard, .multicolor],
+        categories: [.keyboard, .multicolor, .draw],
         searchTerms: ["delete"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2455,7 +2457,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let diamondCircle = SFSymbol(
         title: "diamond.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -2858,7 +2860,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dropCircle = SFSymbol(
         title: "drop.circle",
-        categories: [.nature, .variable, .draw],
+        categories: [.nature, .variable],
         searchTerms: ["blood", "oil", "water"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -2981,7 +2983,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let exclamationmarkBubbleCircle = SFSymbol(
         title: "exclamationmark.bubble.circle",
-        categories: [.communication, .maps, .privacyAndSecurity, .variable, .draw],
+        categories: [.communication, .maps, .privacyAndSecurity, .variable],
         searchTerms: ["!", "warning"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3003,7 +3005,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eyeSlashCircle = SFSymbol(
         title: "eye.slash.circle",
-        categories: [.accessibility, .human, .privacyAndSecurity, .variable, .draw],
+        categories: [.accessibility, .human, .privacyAndSecurity, .variable],
         searchTerms: ["hidden", "remove"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3025,7 +3027,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eyeSquare = SFSymbol(
         title: "eye.square",
-        categories: [.accessibility, .health, .human, .privacyAndSecurity, .draw],
+        categories: [.accessibility, .health, .human, .privacyAndSecurity],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3161,7 +3163,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let filmCircle = SFSymbol(
         title: "film.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3227,7 +3229,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let flagSquare = SFSymbol(
         title: "flag.square",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3249,7 +3251,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let flameCircle = SFSymbol(
         title: "flame.circle",
-        categories: [.nature, .variable, .draw],
+        categories: [.nature, .variable],
         searchTerms: ["fire"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3304,7 +3306,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let forkKnifeCircle = SFSymbol(
         title: "fork.knife.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: ["drink", "food"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3326,7 +3328,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let forwardCircle = SFSymbol(
         title: "forward.circle",
-        categories: [.media, .variable, .draw],
+        categories: [.media, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3359,7 +3361,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let fuelpumpCircle = SFSymbol(
         title: "fuelpump.circle",
-        categories: [.automotive, .maps, .objectsAndTools, .transportation, .variable, .draw],
+        categories: [.automotive, .maps, .objectsAndTools, .transportation, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3425,7 +3427,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let gearCircle = SFSymbol(
         title: "gear.circle",
-        categories: [.multicolor, .variable, .draw],
+        categories: [.multicolor, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3447,7 +3449,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let gearshapeCircle = SFSymbol(
         title: "gearshape.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3576,7 +3578,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let graduationcapCircle = SFSymbol(
         title: "graduationcap.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: ["college", "education", "hat", "school", "student"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3609,7 +3611,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hammerCircle = SFSymbol(
         title: "hammer.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3631,7 +3633,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let handRaisedCircle = SFSymbol(
         title: "hand.raised.circle",
-        categories: [.human, .multicolor, .privacyAndSecurity, .variable, .draw],
+        categories: [.human, .multicolor, .privacyAndSecurity, .variable],
         searchTerms: ["privacy"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3653,7 +3655,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let handRaisedSquare = SFSymbol(
         title: "hand.raised.square",
-        categories: [.human, .multicolor, .privacyAndSecurity, .draw],
+        categories: [.human, .multicolor, .privacyAndSecurity],
         searchTerms: ["privacy"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3697,7 +3699,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let handThumbsdownCircle = SFSymbol(
         title: "hand.thumbsdown.circle",
-        categories: [.human, .variable, .draw],
+        categories: [.human, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3719,7 +3721,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let handThumbsupCircle = SFSymbol(
         title: "hand.thumbsup.circle",
-        categories: [.human, .variable, .draw],
+        categories: [.human, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -3763,7 +3765,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let heartRectangleFill = SFSymbol(
         title: "heart.rectangle.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["medical"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3785,7 +3787,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let heartSquareFill = SFSymbol(
         title: "heart.square.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["medical"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3837,30 +3839,30 @@ public extension SFSymbol {
 
     /// hifispeaker.and.appletv
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
-    /// - Layersets: monochrome
+    /// - Layersets: monochrome, multicolor
     /// - Localizations: Right-to-Left
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple TV.
     static let hifispeakerAndAppletv = SFSymbol(
         title: "hifispeaker.and.appletv",
-        categories: [.devices],
+        categories: [.devices, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
-        layersets: [.monochrome],
+        layersets: [.monochrome, .multicolor],
         localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 16.0, macOS: 13.0, tvOS: 16.0, watchOS: 9.0, visionOS: 1.0))],
         restriction: "This symbol may not be modified and may only be used to refer to Apple TV."
     )
 
     /// hifispeaker.and.appletv.fill
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
-    /// - Layersets: monochrome, hierarchical
+    /// - Layersets: monochrome, hierarchical, multicolor
     /// - Localizations: Right-to-Left
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple TV.
     static let hifispeakerAndAppletvFill = SFSymbol(
         title: "hifispeaker.and.appletv.fill",
-        categories: [.devices],
+        categories: [.devices, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
-        layersets: [.monochrome, .hierarchical],
+        layersets: [.monochrome, .hierarchical, .multicolor],
         localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 16.0, macOS: 13.0, tvOS: 16.0, watchOS: 9.0, visionOS: 1.0))],
         restriction: "This symbol may not be modified and may only be used to refer to Apple TV."
     )
@@ -3882,15 +3884,15 @@ public extension SFSymbol {
 
     /// homepod.and.appletv.fill
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
-    /// - Layersets: monochrome, hierarchical
+    /// - Layersets: monochrome, hierarchical, multicolor
     /// - Localizations: Right-to-Left
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s HomePod and Apple TV.
     static let homepodAndAppletvFill = SFSymbol(
         title: "homepod.and.appletv.fill",
-        categories: [.devices],
+        categories: [.devices, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
-        layersets: [.monochrome, .hierarchical],
+        layersets: [.monochrome, .hierarchical, .multicolor],
         localizations: [LocalizationInfo(code: .rtl, availability: ReleaseInfo(iOS: 16.0, macOS: 13.0, tvOS: 16.0, watchOS: 9.0, visionOS: 1.0))],
         restriction: "This symbol may not be modified and may only be used to refer to Apple’s HomePod and Apple TV."
     )
@@ -3941,7 +3943,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let hourglassCircle = SFSymbol(
         title: "hourglass.circle",
-        categories: [.multicolor, .objectsAndTools, .time, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .time, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3997,7 +3999,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iCloud service.
     static let icloudSquare = SFSymbol(
         title: "icloud.square",
-        categories: [.connectivity, .multicolor, .draw],
+        categories: [.connectivity, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -4071,7 +4073,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iPhone.
     static let iphoneCircle = SFSymbol(
         title: "iphone.circle",
-        categories: [.devices, .variable, .draw],
+        categories: [.devices, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -4188,7 +4190,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iPhone.
     static let iphoneRadiowavesLeftAndRightCircleFill = SFSymbol(
         title: "iphone.radiowaves.left.and.right.circle.fill",
-        categories: [.devices, .multicolor, .variable],
+        categories: [.devices, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -4212,7 +4214,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iPhone.
     static let iphoneSlashCircle = SFSymbol(
         title: "iphone.slash.circle",
-        categories: [.devices, .variable, .draw],
+        categories: [.devices, .variable],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -4487,7 +4489,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let leafCircle = SFSymbol(
         title: "leaf.circle",
-        categories: [.multicolor, .nature, .variable, .draw],
+        categories: [.multicolor, .nature, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -4509,7 +4511,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lightbulbCircle = SFSymbol(
         title: "lightbulb.circle",
-        categories: [.home, .objectsAndTools, .variable, .draw],
+        categories: [.home, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -4641,7 +4643,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let listBulletCircleFill = SFSymbol(
         title: "list.bullet.circle.fill",
-        categories: [.multicolor, .textFormatting],
+        categories: [.multicolor, .textFormatting, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -4660,24 +4662,28 @@ public extension SFSymbol {
 
     /// list.bullet.rectangle.portrait
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
-    /// - Layersets: monochrome, hierarchical
+    /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "listBulletPage", message: "Use 'listBulletPage' instead. This symbol has been renamed.")
     static let listBulletRectanglePortrait = SFSymbol(
         title: "list.bullet.rectangle.portrait",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
-        layersets: [.monochrome, .hierarchical]
+        layersets: [.monochrome],
+        deprecatedNewName: "list.bullet.page"
     )
 
     /// list.bullet.rectangle.portrait.fill
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
-    /// - Layersets: monochrome, hierarchical
+    /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "listBulletPageFill", message: "Use 'listBulletPageFill' instead. This symbol has been renamed.")
     static let listBulletRectanglePortraitFill = SFSymbol(
         title: "list.bullet.rectangle.portrait.fill",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
-        layersets: [.monochrome, .hierarchical]
+        layersets: [.monochrome],
+        deprecatedNewName: "list.bullet.page.fill"
     )
 
     /// list.dash.header.rectangle
@@ -4707,7 +4713,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let locationNorthCircle = SFSymbol(
         title: "location.north.circle",
-        categories: [.arrows, .maps, .multicolor, .variable, .draw],
+        categories: [.arrows, .maps, .multicolor, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -4729,7 +4735,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let locationSquare = SFSymbol(
         title: "location.square",
-        categories: [.arrows, .maps, .multicolor, .draw],
+        categories: [.arrows, .maps, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -5000,7 +5006,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let mapCircle = SFSymbol(
         title: "map.circle",
-        categories: [.maps, .objectsAndTools, .variable, .draw],
+        categories: [.maps, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5022,7 +5028,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let mappinSlashCircle = SFSymbol(
         title: "mappin.slash.circle",
-        categories: [.maps, .multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.maps, .multicolor, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -5044,7 +5050,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let mappinSquare = SFSymbol(
         title: "mappin.square",
-        categories: [.maps, .multicolor, .objectsAndTools, .draw],
+        categories: [.maps, .multicolor, .objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -5223,27 +5229,27 @@ public extension SFSymbol {
     /// music.mic.circle
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
     /// - Layersets: monochrome
-    @available(*, deprecated, renamed: "musicMicrophoneCircle", message: "Use 'musicMicrophoneCircle' instead. This symbol has been renamed.")
+    @available(*, deprecated, renamed: "microphoneDynamicOnStandCircle", message: "Use 'microphoneDynamicOnStandCircle' instead. This symbol has been renamed.")
     static let musicMicCircle = SFSymbol(
         title: "music.mic.circle",
         categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome],
-        deprecatedNewName: "music.microphone.circle"
+        deprecatedNewName: "microphone.dynamic.on.stand.circle"
     )
 
     /// music.mic.circle.fill
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
     /// - Layersets: monochrome
-    @available(*, deprecated, renamed: "musicMicrophoneCircleFill", message: "Use 'musicMicrophoneCircleFill' instead. This symbol has been renamed.")
+    @available(*, deprecated, renamed: "microphoneDynamicOnStandCircleFill", message: "Use 'microphoneDynamicOnStandCircleFill' instead. This symbol has been renamed.")
     static let musicMicCircleFill = SFSymbol(
         title: "music.mic.circle.fill",
         categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome],
-        deprecatedNewName: "music.microphone.circle.fill"
+        deprecatedNewName: "microphone.dynamic.on.stand.circle.fill"
     )
 
     /// music.note.tv
@@ -5259,13 +5265,13 @@ public extension SFSymbol {
 
     /// music.note.tv.fill
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
-    /// - Layersets: monochrome, hierarchical
+    /// - Layersets: monochrome, hierarchical, multicolor
     static let musicNoteTvFill = SFSymbol(
         title: "music.note.tv.fill",
-        categories: [.devices],
+        categories: [.devices, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
-        layersets: [.monochrome, .hierarchical]
+        layersets: [.monochrome, .hierarchical, .multicolor]
     )
 
     /// network.badge.shield.half.filled
@@ -5284,7 +5290,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let newspaperCircle = SFSymbol(
         title: "newspaper.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5486,7 +5492,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let parkingsignCircle = SFSymbol(
         title: "parkingsign.circle",
-        categories: [.automotive, .variable, .draw],
+        categories: [.automotive, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5519,7 +5525,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pawprintCircle = SFSymbol(
         title: "pawprint.circle",
-        categories: [.nature, .variable, .draw],
+        categories: [.nature, .variable],
         searchTerms: ["animals", "pet friendly"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5908,7 +5914,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let personalhotspotCircle = SFSymbol(
         title: "personalhotspot.circle",
-        categories: [.connectivity, .objectsAndTools, .variable, .draw],
+        categories: [.connectivity, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5967,7 +5973,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let photoCircle = SFSymbol(
         title: "photo.circle",
-        categories: [.cameraAndPhotos, .variable, .draw],
+        categories: [.cameraAndPhotos, .variable],
         searchTerms: ["environment", "image", "mountain", "photograph", "picture", "place", "sun"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5989,7 +5995,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pillsCircle = SFSymbol(
         title: "pills.circle",
-        categories: [.health, .objectsAndTools, .variable, .draw],
+        categories: [.health, .objectsAndTools, .variable],
         searchTerms: ["medical"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6011,7 +6017,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let pinSquare = SFSymbol(
         title: "pin.square",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6140,7 +6146,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let playRectangleOnRectangleCircle = SFSymbol(
         title: "play.rectangle.on.rectangle.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6173,7 +6179,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let playSquare = SFSymbol(
         title: "play.square",
-        categories: [.media, .draw],
+        categories: [.media],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6799,14 +6805,14 @@ public extension SFSymbol {
     /// rectangle.inset.filled.and.person.filled
     /// - Since: iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0
     /// - Layersets: monochrome
-    @available(*, deprecated, renamed: "insetFilledRectangleAndPersonFilled", message: "Use 'insetFilledRectangleAndPersonFilled' instead. This symbol has been renamed.")
+    @available(*, deprecated, renamed: "insetFilledRectangleAndPerson", message: "Use 'insetFilledRectangleAndPerson' instead. This symbol has been renamed.")
     static let rectangleInsetFilledAndPersonFilled = SFSymbol(
         title: "rectangle.inset.filled.and.person.filled",
         categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome],
-        deprecatedNewName: "inset.filled.rectangle.and.person.filled"
+        deprecatedNewName: "inset.filled.rectangle.and.person"
     )
 
     /// rectangle.inset.filled.on.rectangle
@@ -6968,7 +6974,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectangleOnRectangleCircle = SFSymbol(
         title: "rectangle.on.rectangle.circle",
-        categories: [.gaming, .variable, .draw],
+        categories: [.gaming, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6990,7 +6996,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectangleOnRectangleSlashCircle = SFSymbol(
         title: "rectangle.on.rectangle.slash.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7023,7 +7029,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectangleOnRectangleSquare = SFSymbol(
         title: "rectangle.on.rectangle.square",
-        categories: [.gaming, .draw],
+        categories: [.gaming],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7056,7 +7062,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectanglePortraitAndArrowRightFill = SFSymbol(
         title: "rectangle.portrait.and.arrow.right.fill",
-        categories: nil,
+        categories: [.draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7326,7 +7332,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectanglePortraitSlash = SFSymbol(
         title: "rectangle.portrait.slash",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7337,7 +7343,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectanglePortraitSlashFill = SFSymbol(
         title: "rectangle.portrait.slash.fill",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7370,7 +7376,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectanglePortraitSplit2x1Slash = SFSymbol(
         title: "rectangle.portrait.split.2x1.slash",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7381,7 +7387,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectanglePortraitSplit2x1SlashFill = SFSymbol(
         title: "rectangle.portrait.split.2x1.slash.fill",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7557,7 +7563,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectangleSplit2x1Slash = SFSymbol(
         title: "rectangle.split.2x1.slash",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7568,7 +7574,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rectangleSplit2x1SlashFill = SFSymbol(
         title: "rectangle.split.2x1.slash.fill",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7721,7 +7727,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let scissorsCircle = SFSymbol(
         title: "scissors.circle",
-        categories: [.editing, .objectsAndTools, .variable, .draw],
+        categories: [.editing, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7812,7 +7818,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s SharePlay.
     static let shareplaySlash = SFSymbol(
         title: "shareplay.slash",
-        categories: [.human],
+        categories: [.human, .draw],
         searchTerms: ["people", "person", "rainbow", "remove"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -7835,7 +7841,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let shieldLefthalfFilledSlash = SFSymbol(
         title: "shield.lefthalf.filled.slash",
-        categories: [.objectsAndTools, .privacyAndSecurity, .draw],
+        categories: [.objectsAndTools, .privacyAndSecurity],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7857,7 +7863,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let shippingboxCircle = SFSymbol(
         title: "shippingbox.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7879,7 +7885,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let sleepCircle = SFSymbol(
         title: "sleep.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7938,7 +7944,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let smallcircleFilledCircleFill = SFSymbol(
         title: "smallcircle.filled.circle.fill",
-        categories: [.accessibility, .multicolor],
+        categories: [.accessibility, .multicolor, .draw],
         searchTerms: ["dot"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -7973,7 +7979,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let snowflakeCircleFill = SFSymbol(
         title: "snowflake.circle.fill",
-        categories: [.automotive, .multicolor, .nature, .weather],
+        categories: [.automotive, .multicolor, .nature, .weather, .draw],
         searchTerms: ["weather"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8050,7 +8056,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let speakerCircle = SFSymbol(
         title: "speaker.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: ["volume"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8148,7 +8154,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowUpCircleFill = SFSymbol(
         title: "square.and.arrow.up.circle.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["export", "share", "sharrow", "upload"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8159,7 +8165,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let squareAndArrowUpTrianglebadgeExclamationmark = SFSymbol(
         title: "square.and.arrow.up.trianglebadge.exclamationmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["export", "share", "sharrow", "upload", "warning"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8328,7 +8334,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let squareGrid3x3Square = SFSymbol(
         title: "square.grid.3x3.square",
-        categories: [.draw],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8479,7 +8485,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let stethoscopeCircle = SFSymbol(
         title: "stethoscope.circle",
-        categories: [.health, .objectsAndTools, .variable, .draw],
+        categories: [.health, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8582,7 +8588,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let sunMaxCircleFill = SFSymbol(
         title: "sun.max.circle.fill",
-        categories: [.keyboard, .multicolor, .nature, .weather],
+        categories: [.keyboard, .multicolor, .nature, .weather, .draw],
         searchTerms: ["weather"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8604,7 +8610,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tagSquare = SFSymbol(
         title: "tag.square",
-        categories: [.objectsAndTools, .draw],
+        categories: [.objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8649,7 +8655,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Teletype feature.
     static let teletypeAnswerCircle = SFSymbol(
         title: "teletype.answer.circle",
-        categories: [.accessibility, .communication, .multicolor, .variable, .draw],
+        categories: [.accessibility, .communication, .multicolor, .variable],
         searchTerms: ["phone", "rtt"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -8707,7 +8713,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let theatermasksCircle = SFSymbol(
         title: "theatermasks.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8795,7 +8801,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let trapezoidAndLineHorizontalFill = SFSymbol(
         title: "trapezoid.and.line.horizontal.fill",
-        categories: [.cameraAndPhotos, .editing],
+        categories: [.cameraAndPhotos, .editing, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome]
@@ -8817,7 +8823,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let trapezoidAndLineVerticalFill = SFSymbol(
         title: "trapezoid.and.line.vertical.fill",
-        categories: [.cameraAndPhotos, .editing],
+        categories: [.cameraAndPhotos, .editing, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome]
@@ -8828,7 +8834,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let trashSlashCircle = SFSymbol(
         title: "trash.slash.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8850,7 +8856,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let trashSlashSquare = SFSymbol(
         title: "trash.slash.square",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8872,7 +8878,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let trashSquare = SFSymbol(
         title: "trash.square",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9043,7 +9049,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
     static let videoSquare = SFSymbol(
         title: "video.square",
-        categories: [.communication, .multicolor, .draw],
+        categories: [.communication, .multicolor],
         searchTerms: ["facetime"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -9068,7 +9074,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let wakeCircle = SFSymbol(
         title: "wake.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9129,7 +9135,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let waveformBadgeExclamationmark = SFSymbol(
         title: "waveform.badge.exclamationmark",
-        categories: [.communication, .multicolor, .variable],
+        categories: [.communication, .multicolor, .variable, .draw],
         searchTerms: ["warning"],
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9140,7 +9146,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let waveformBadgeMinus = SFSymbol(
         title: "waveform.badge.minus",
-        categories: [.communication, .multicolor, .variable],
+        categories: [.communication, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9151,7 +9157,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let waveformBadgePlus = SFSymbol(
         title: "waveform.badge.plus",
-        categories: [.communication, .multicolor, .variable],
+        categories: [.communication, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9173,7 +9179,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let wifiCircleFill = SFSymbol(
         title: "wifi.circle.fill",
-        categories: [.connectivity, .multicolor, .variable],
+        categories: [.connectivity, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9195,7 +9201,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let wifiSquareFill = SFSymbol(
         title: "wifi.square.fill",
-        categories: [.connectivity, .multicolor, .variable],
+        categories: [.connectivity, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 15.0, macOS: 12.0, tvOS: 15.0, watchOS: 8.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]

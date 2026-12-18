@@ -30,7 +30,7 @@ public extension SFSymbol {
     /// - Unicode: U+24FF, U+1F10C
     static let _0CircleFill = SFSymbol(
         title: "0.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -57,7 +57,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _0SquareFill = SFSymbol(
         title: "0.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -83,7 +83,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _00CircleFill = SFSymbol(
         title: "00.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -109,7 +109,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _00SquareFill = SFSymbol(
         title: "00.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -135,7 +135,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _01CircleFill = SFSymbol(
         title: "01.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -161,7 +161,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _01SquareFill = SFSymbol(
         title: "01.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -187,7 +187,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _02CircleFill = SFSymbol(
         title: "02.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -213,7 +213,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _02SquareFill = SFSymbol(
         title: "02.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -239,7 +239,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _03CircleFill = SFSymbol(
         title: "03.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -265,7 +265,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _03SquareFill = SFSymbol(
         title: "03.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -291,7 +291,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _04CircleFill = SFSymbol(
         title: "04.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -317,7 +317,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _04SquareFill = SFSymbol(
         title: "04.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -343,7 +343,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _05CircleFill = SFSymbol(
         title: "05.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -369,7 +369,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _05SquareFill = SFSymbol(
         title: "05.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -395,7 +395,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _06CircleFill = SFSymbol(
         title: "06.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -421,7 +421,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _06SquareFill = SFSymbol(
         title: "06.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -447,7 +447,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _07CircleFill = SFSymbol(
         title: "07.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -473,7 +473,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _07SquareFill = SFSymbol(
         title: "07.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -499,7 +499,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _08CircleFill = SFSymbol(
         title: "08.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -525,7 +525,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _08SquareFill = SFSymbol(
         title: "08.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -551,7 +551,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _09CircleFill = SFSymbol(
         title: "09.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -577,7 +577,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _09SquareFill = SFSymbol(
         title: "09.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -606,7 +606,7 @@ public extension SFSymbol {
     /// - Unicode: U+278A, U+2776
     static let _1CircleFill = SFSymbol(
         title: "1.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -646,7 +646,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _1SquareFill = SFSymbol(
         title: "1.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -675,7 +675,7 @@ public extension SFSymbol {
     /// - Unicode: U+2793, U+277F
     static let _10CircleFill = SFSymbol(
         title: "10.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -702,7 +702,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _10SquareFill = SFSymbol(
         title: "10.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -731,7 +731,7 @@ public extension SFSymbol {
     /// - Unicode: U+24EB
     static let _11CircleFill = SFSymbol(
         title: "11.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -758,7 +758,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _11SquareFill = SFSymbol(
         title: "11.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -787,7 +787,7 @@ public extension SFSymbol {
     /// - Unicode: U+24EC
     static let _12CircleFill = SFSymbol(
         title: "12.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -814,7 +814,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _12SquareFill = SFSymbol(
         title: "12.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -843,7 +843,7 @@ public extension SFSymbol {
     /// - Unicode: U+24ED
     static let _13CircleFill = SFSymbol(
         title: "13.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -870,7 +870,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _13SquareFill = SFSymbol(
         title: "13.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -899,7 +899,7 @@ public extension SFSymbol {
     /// - Unicode: U+24EE
     static let _14CircleFill = SFSymbol(
         title: "14.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -926,7 +926,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _14SquareFill = SFSymbol(
         title: "14.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -955,7 +955,7 @@ public extension SFSymbol {
     /// - Unicode: U+24EF
     static let _15CircleFill = SFSymbol(
         title: "15.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -982,7 +982,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _15SquareFill = SFSymbol(
         title: "15.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1011,7 +1011,7 @@ public extension SFSymbol {
     /// - Unicode: U+24F0
     static let _16CircleFill = SFSymbol(
         title: "16.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1038,7 +1038,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _16SquareFill = SFSymbol(
         title: "16.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1067,7 +1067,7 @@ public extension SFSymbol {
     /// - Unicode: U+24F1
     static let _17CircleFill = SFSymbol(
         title: "17.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1094,7 +1094,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _17SquareFill = SFSymbol(
         title: "17.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1123,7 +1123,7 @@ public extension SFSymbol {
     /// - Unicode: U+24F2
     static let _18CircleFill = SFSymbol(
         title: "18.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1150,7 +1150,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _18SquareFill = SFSymbol(
         title: "18.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1179,7 +1179,7 @@ public extension SFSymbol {
     /// - Unicode: U+24F3
     static let _19CircleFill = SFSymbol(
         title: "19.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1206,7 +1206,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _19SquareFill = SFSymbol(
         title: "19.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1235,7 +1235,7 @@ public extension SFSymbol {
     /// - Unicode: U+278B, U+2777
     static let _2CircleFill = SFSymbol(
         title: "2.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1262,7 +1262,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _2SquareFill = SFSymbol(
         title: "2.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1291,7 +1291,7 @@ public extension SFSymbol {
     /// - Unicode: U+24F4
     static let _20CircleFill = SFSymbol(
         title: "20.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1318,7 +1318,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _20SquareFill = SFSymbol(
         title: "20.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1346,7 +1346,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _21CircleFill = SFSymbol(
         title: "21.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1372,7 +1372,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _21SquareFill = SFSymbol(
         title: "21.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1400,7 +1400,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _22CircleFill = SFSymbol(
         title: "22.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1426,7 +1426,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _22SquareFill = SFSymbol(
         title: "22.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1454,7 +1454,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _23CircleFill = SFSymbol(
         title: "23.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1480,7 +1480,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _23SquareFill = SFSymbol(
         title: "23.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1508,7 +1508,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _24CircleFill = SFSymbol(
         title: "24.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1534,7 +1534,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _24SquareFill = SFSymbol(
         title: "24.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1562,7 +1562,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _25CircleFill = SFSymbol(
         title: "25.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1588,7 +1588,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _25SquareFill = SFSymbol(
         title: "25.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1616,7 +1616,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _26CircleFill = SFSymbol(
         title: "26.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1642,7 +1642,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _26SquareFill = SFSymbol(
         title: "26.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1670,7 +1670,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _27CircleFill = SFSymbol(
         title: "27.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1696,7 +1696,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _27SquareFill = SFSymbol(
         title: "27.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1724,7 +1724,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _28CircleFill = SFSymbol(
         title: "28.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1750,7 +1750,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _28SquareFill = SFSymbol(
         title: "28.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1778,7 +1778,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _29CircleFill = SFSymbol(
         title: "29.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1804,7 +1804,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _29SquareFill = SFSymbol(
         title: "29.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1833,7 +1833,7 @@ public extension SFSymbol {
     /// - Unicode: U+278C, U+2778
     static let _3CircleFill = SFSymbol(
         title: "3.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1860,7 +1860,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _3SquareFill = SFSymbol(
         title: "3.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1888,7 +1888,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _30CircleFill = SFSymbol(
         title: "30.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1914,7 +1914,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _30SquareFill = SFSymbol(
         title: "30.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1942,7 +1942,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _31CircleFill = SFSymbol(
         title: "31.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1968,7 +1968,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _31SquareFill = SFSymbol(
         title: "31.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -1996,7 +1996,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _32CircleFill = SFSymbol(
         title: "32.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2022,7 +2022,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _32SquareFill = SFSymbol(
         title: "32.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2050,7 +2050,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _33CircleFill = SFSymbol(
         title: "33.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2076,7 +2076,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _33SquareFill = SFSymbol(
         title: "33.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2104,7 +2104,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _34CircleFill = SFSymbol(
         title: "34.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2130,7 +2130,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _34SquareFill = SFSymbol(
         title: "34.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2158,7 +2158,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _35CircleFill = SFSymbol(
         title: "35.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2184,7 +2184,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _35SquareFill = SFSymbol(
         title: "35.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2212,7 +2212,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _36CircleFill = SFSymbol(
         title: "36.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2238,7 +2238,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _36SquareFill = SFSymbol(
         title: "36.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2266,7 +2266,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _37CircleFill = SFSymbol(
         title: "37.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2292,7 +2292,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _37SquareFill = SFSymbol(
         title: "37.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2320,7 +2320,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _38CircleFill = SFSymbol(
         title: "38.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2346,7 +2346,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _38SquareFill = SFSymbol(
         title: "38.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2374,7 +2374,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _39CircleFill = SFSymbol(
         title: "39.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2400,7 +2400,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _39SquareFill = SFSymbol(
         title: "39.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2423,7 +2423,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let _4AltCircleFill = SFSymbol(
         title: "4.alt.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2445,7 +2445,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let _4AltSquareFill = SFSymbol(
         title: "4.alt.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -2473,7 +2473,7 @@ public extension SFSymbol {
     /// - Unicode: U+278D, U+2779
     static let _4CircleFill = SFSymbol(
         title: "4.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2500,7 +2500,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _4SquareFill = SFSymbol(
         title: "4.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2528,7 +2528,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _40CircleFill = SFSymbol(
         title: "40.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2554,7 +2554,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _40SquareFill = SFSymbol(
         title: "40.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2582,7 +2582,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _41CircleFill = SFSymbol(
         title: "41.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2608,7 +2608,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _41SquareFill = SFSymbol(
         title: "41.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2636,7 +2636,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _42CircleFill = SFSymbol(
         title: "42.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2662,7 +2662,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _42SquareFill = SFSymbol(
         title: "42.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2690,7 +2690,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _43CircleFill = SFSymbol(
         title: "43.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2716,7 +2716,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _43SquareFill = SFSymbol(
         title: "43.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2744,7 +2744,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _44CircleFill = SFSymbol(
         title: "44.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2770,7 +2770,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _44SquareFill = SFSymbol(
         title: "44.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2798,7 +2798,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _45CircleFill = SFSymbol(
         title: "45.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2824,7 +2824,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _45SquareFill = SFSymbol(
         title: "45.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2852,7 +2852,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _46CircleFill = SFSymbol(
         title: "46.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2878,7 +2878,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _46SquareFill = SFSymbol(
         title: "46.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2906,7 +2906,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _47CircleFill = SFSymbol(
         title: "47.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2932,7 +2932,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _47SquareFill = SFSymbol(
         title: "47.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2960,7 +2960,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _48CircleFill = SFSymbol(
         title: "48.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -2986,7 +2986,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _48SquareFill = SFSymbol(
         title: "48.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3014,7 +3014,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _49CircleFill = SFSymbol(
         title: "49.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3040,7 +3040,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _49SquareFill = SFSymbol(
         title: "49.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3069,7 +3069,7 @@ public extension SFSymbol {
     /// - Unicode: U+278E, U+277A
     static let _5CircleFill = SFSymbol(
         title: "5.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3096,7 +3096,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _5SquareFill = SFSymbol(
         title: "5.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3124,7 +3124,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _50CircleFill = SFSymbol(
         title: "50.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3150,7 +3150,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _50SquareFill = SFSymbol(
         title: "50.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3173,7 +3173,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let _6AltCircleFill = SFSymbol(
         title: "6.alt.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3195,7 +3195,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let _6AltSquareFill = SFSymbol(
         title: "6.alt.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3223,7 +3223,7 @@ public extension SFSymbol {
     /// - Unicode: U+278F, U+277B
     static let _6CircleFill = SFSymbol(
         title: "6.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3250,7 +3250,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _6SquareFill = SFSymbol(
         title: "6.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3279,7 +3279,7 @@ public extension SFSymbol {
     /// - Unicode: U+2790, U+277C
     static let _7CircleFill = SFSymbol(
         title: "7.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3306,7 +3306,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _7SquareFill = SFSymbol(
         title: "7.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3335,7 +3335,7 @@ public extension SFSymbol {
     /// - Unicode: U+2791, U+277D
     static let _8CircleFill = SFSymbol(
         title: "8.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3362,7 +3362,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _8SquareFill = SFSymbol(
         title: "8.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3385,7 +3385,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let _9AltCircleFill = SFSymbol(
         title: "9.alt.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3407,7 +3407,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let _9AltSquareFill = SFSymbol(
         title: "9.alt.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -3435,7 +3435,7 @@ public extension SFSymbol {
     /// - Unicode: U+2792, U+277E
     static let _9CircleFill = SFSymbol(
         title: "9.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3462,7 +3462,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic, Hindi
     static let _9SquareFill = SFSymbol(
         title: "9.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3501,7 +3501,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F150
     static let aCircleFill = SFSymbol(
         title: "a.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3527,7 +3527,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F170
     static let aSquareFill = SFSymbol(
         title: "a.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -3624,7 +3624,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let antCircle = SFSymbol(
         title: "ant.circle",
-        categories: [.nature, .variable, .draw],
+        categories: [.nature, .variable],
         searchTerms: ["animals", "bug", "radar"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5312,7 +5312,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowshapeTurnUpLeftCircle = SFSymbol(
         title: "arrowshape.turn.up.left.circle",
-        categories: [.arrows, .variable, .draw],
+        categories: [.arrows, .variable],
         searchTerms: ["reply"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5356,7 +5356,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowshapeTurnUpRightCircle = SFSymbol(
         title: "arrowshape.turn.up.right.circle",
-        categories: [.arrows, .variable, .draw],
+        categories: [.arrows, .variable],
         searchTerms: ["forward"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5402,7 +5402,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleDownCircle = SFSymbol(
         title: "arrowtriangle.down.circle",
-        categories: [.arrows, .gaming, .variable, .draw],
+        categories: [.arrows, .gaming, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5437,7 +5437,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleDownSquare = SFSymbol(
         title: "arrowtriangle.down.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5472,7 +5472,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleLeftCircle = SFSymbol(
         title: "arrowtriangle.left.circle",
-        categories: [.arrows, .gaming, .variable, .draw],
+        categories: [.arrows, .gaming, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5507,7 +5507,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleLeftSquare = SFSymbol(
         title: "arrowtriangle.left.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5542,7 +5542,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleRightCircle = SFSymbol(
         title: "arrowtriangle.right.circle",
-        categories: [.arrows, .gaming, .variable, .draw],
+        categories: [.arrows, .gaming, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5577,7 +5577,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleRightSquare = SFSymbol(
         title: "arrowtriangle.right.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5612,7 +5612,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleUpCircle = SFSymbol(
         title: "arrowtriangle.up.circle",
-        categories: [.arrows, .gaming, .variable, .draw],
+        categories: [.arrows, .gaming, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5647,7 +5647,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let arrowtriangleUpSquare = SFSymbol(
         title: "arrowtriangle.up.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5670,7 +5670,7 @@ public extension SFSymbol {
     /// - Unicode: U+229B
     static let asteriskCircle = SFSymbol(
         title: "asterisk.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: ["*"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -5726,7 +5726,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australsignCircle = SFSymbol(
         title: "australsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5748,7 +5748,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let australsignSquare = SFSymbol(
         title: "australsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5784,7 +5784,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F151
     static let bCircleFill = SFSymbol(
         title: "b.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -5810,7 +5810,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F171
     static let bSquareFill = SFSymbol(
         title: "b.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -5965,7 +5965,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bahtsignCircle = SFSymbol(
         title: "bahtsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -5987,7 +5987,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bahtsignSquare = SFSymbol(
         title: "bahtsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6125,7 +6125,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bellCircle = SFSymbol(
         title: "bell.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: ["mail", "notify"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6158,7 +6158,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bellSlash = SFSymbol(
         title: "bell.slash",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["mail", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6169,7 +6169,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let bellSlashFill = SFSymbol(
         title: "bell.slash.fill",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["mail", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6206,7 +6206,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bitcoinsignCircle = SFSymbol(
         title: "bitcoinsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6228,7 +6228,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bitcoinsignSquare = SFSymbol(
         title: "bitcoinsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6320,7 +6320,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let boltCircle = SFSymbol(
         title: "bolt.circle",
-        categories: [.cameraAndPhotos, .multicolor, .nature, .variable, .draw],
+        categories: [.cameraAndPhotos, .multicolor, .nature, .variable],
         searchTerms: ["camera", "energy", "power"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6364,7 +6364,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let boltHorizontalCircle = SFSymbol(
         title: "bolt.horizontal.circle",
-        categories: [.connectivity, .variable, .draw],
+        categories: [.connectivity, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6423,7 +6423,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let boltSlash = SFSymbol(
         title: "bolt.slash",
-        categories: [.cameraAndPhotos, .multicolor, .nature, .draw],
+        categories: [.cameraAndPhotos, .multicolor, .nature],
         searchTerms: ["camera", "energy", "power", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6434,7 +6434,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let boltSlashFill = SFSymbol(
         title: "bolt.slash.fill",
-        categories: [.cameraAndPhotos, .multicolor, .nature, .draw],
+        categories: [.cameraAndPhotos, .multicolor, .nature],
         searchTerms: ["camera", "energy", "power", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6456,7 +6456,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let bookCircle = SFSymbol(
         title: "book.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: ["bookmark"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -6690,7 +6690,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F152
     static let cCircleFill = SFSymbol(
         title: "c.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -6716,7 +6716,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F172
     static let cSquareFill = SFSymbol(
         title: "c.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -6761,7 +6761,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let calendarCircle = SFSymbol(
         title: "calendar.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: ["calendar", "date"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -6794,7 +6794,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cameraCircle = SFSymbol(
         title: "camera.circle",
-        categories: [.cameraAndPhotos, .objectsAndTools, .variable, .draw],
+        categories: [.cameraAndPhotos, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7031,7 +7031,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cedisignCircle = SFSymbol(
         title: "cedisign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7053,7 +7053,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cedisignSquare = SFSymbol(
         title: "cedisign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7075,7 +7075,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let centsignCircle = SFSymbol(
         title: "centsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7097,7 +7097,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let centsignSquare = SFSymbol(
         title: "centsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7119,7 +7119,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let chartBar = SFSymbol(
         title: "chart.bar",
-        categories: [.connectivity, .variable],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome]
@@ -7130,7 +7130,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let chartBarFill = SFSymbol(
         title: "chart.bar.fill",
-        categories: [.connectivity, .variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome]
@@ -7343,7 +7343,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronDownCircle = SFSymbol(
         title: "chevron.down.circle",
-        categories: [.arrows, .cameraAndPhotos, .variable, .draw],
+        categories: [.arrows, .cameraAndPhotos, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7365,7 +7365,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronDownSquare = SFSymbol(
         title: "chevron.down.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7409,7 +7409,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronLeftCircle = SFSymbol(
         title: "chevron.left.circle",
-        categories: [.arrows, .cameraAndPhotos, .variable, .draw],
+        categories: [.arrows, .cameraAndPhotos, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7444,7 +7444,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronLeftSquare = SFSymbol(
         title: "chevron.left.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7488,7 +7488,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronRightCircle = SFSymbol(
         title: "chevron.right.circle",
-        categories: [.arrows, .cameraAndPhotos, .variable, .draw],
+        categories: [.arrows, .cameraAndPhotos, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7510,7 +7510,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronRightSquare = SFSymbol(
         title: "chevron.right.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7554,7 +7554,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronUpCircle = SFSymbol(
         title: "chevron.up.circle",
-        categories: [.arrows, .cameraAndPhotos, .variable, .draw],
+        categories: [.arrows, .cameraAndPhotos, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7576,7 +7576,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let chevronUpSquare = SFSymbol(
         title: "chevron.up.square",
-        categories: [.arrows, .draw],
+        categories: [.arrows],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -7625,7 +7625,7 @@ public extension SFSymbol {
     /// - Unicode: U+25CF
     static let circleFill = SFSymbol(
         title: "circle.fill",
-        categories: [.shapes],
+        categories: [.shapes, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome],
@@ -7724,7 +7724,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let clearFill = SFSymbol(
         title: "clear.fill",
-        categories: [.keyboard, .multicolor],
+        categories: [.keyboard, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8109,7 +8109,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let coloncurrencysignCircle = SFSymbol(
         title: "coloncurrencysign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8131,7 +8131,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let coloncurrencysignSquare = SFSymbol(
         title: "coloncurrencysign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8223,7 +8223,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cruzeirosignCircle = SFSymbol(
         title: "cruzeirosign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8245,7 +8245,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let cruzeirosignSquare = SFSymbol(
         title: "cruzeirosign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8342,7 +8342,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F153
     static let dCircleFill = SFSymbol(
         title: "d.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -8368,7 +8368,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F173
     static let dSquareFill = SFSymbol(
         title: "d.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -8415,7 +8415,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let deleteLeftFill = SFSymbol(
         title: "delete.left.fill",
-        categories: [.keyboard, .multicolor],
+        categories: [.keyboard, .multicolor, .draw],
         searchTerms: ["delete"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8439,7 +8439,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let deleteRightFill = SFSymbol(
         title: "delete.right.fill",
-        categories: [.keyboard, .multicolor],
+        categories: [.keyboard, .multicolor, .draw],
         searchTerms: ["delete"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8498,7 +8498,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let divideCircle = SFSymbol(
         title: "divide.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: ["/", "÷"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8520,7 +8520,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let divideSquare = SFSymbol(
         title: "divide.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: ["/", "÷"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8741,7 +8741,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dollarsignCircle = SFSymbol(
         title: "dollarsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8763,7 +8763,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dollarsignSquare = SFSymbol(
         title: "dollarsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8785,7 +8785,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dongsignCircle = SFSymbol(
         title: "dongsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8807,7 +8807,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let dongsignSquare = SFSymbol(
         title: "dongsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -8864,7 +8864,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let dotSquareFill = SFSymbol(
         title: "dot.square.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -8911,7 +8911,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F154
     static let eCircleFill = SFSymbol(
         title: "e.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -8937,7 +8937,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F174, U+F79E
     static let eSquareFill = SFSymbol(
         title: "e.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -9021,7 +9021,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let ellipsisCircle = SFSymbol(
         title: "ellipsis.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: ["action", "dot.3", "extra", "more", "overflow", "…"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9076,7 +9076,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let envelopeCircle = SFSymbol(
         title: "envelope.circle",
-        categories: [.communication, .variable, .draw],
+        categories: [.communication, .variable],
         searchTerms: ["address", "letter", "mail"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9143,7 +9143,7 @@ public extension SFSymbol {
     /// - Unicode: U+229C
     static let equalCircle = SFSymbol(
         title: "equal.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: ["="],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -9166,7 +9166,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let equalSquare = SFSymbol(
         title: "equal.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: ["="],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9201,7 +9201,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurosignCircle = SFSymbol(
         title: "eurosign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9223,7 +9223,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eurosignSquare = SFSymbol(
         title: "eurosign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9278,7 +9278,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let exclamationmarkCircle = SFSymbol(
         title: "exclamationmark.circle",
-        categories: [.indices, .multicolor, .variable, .draw],
+        categories: [.indices, .multicolor, .variable],
         searchTerms: ["warning"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9370,7 +9370,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let exclamationmarkSquare = SFSymbol(
         title: "exclamationmark.square",
-        categories: [.indices, .multicolor, .draw],
+        categories: [.indices, .multicolor],
         searchTerms: ["warning"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9438,7 +9438,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eyeSlash = SFSymbol(
         title: "eye.slash",
-        categories: [.accessibility, .health, .human, .privacyAndSecurity, .draw],
+        categories: [.accessibility, .health, .human, .privacyAndSecurity],
         searchTerms: ["hidden", "hide", "remove", "remove red eye"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9449,7 +9449,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let eyeSlashFill = SFSymbol(
         title: "eye.slash.fill",
-        categories: [.accessibility, .health, .human, .privacyAndSecurity, .draw],
+        categories: [.accessibility, .health, .human, .privacyAndSecurity],
         searchTerms: ["hidden", "hide", "remove", "remove red eye"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9518,7 +9518,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F155
     static let fCircleFill = SFSymbol(
         title: "f.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -9541,7 +9541,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let fCursiveCircle = SFSymbol(
         title: "f.cursive.circle",
-        categories: [.cameraAndPhotos, .variable, .draw],
+        categories: [.cameraAndPhotos, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9577,7 +9577,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F175
     static let fSquareFill = SFSymbol(
         title: "f.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -9635,7 +9635,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let flagCircle = SFSymbol(
         title: "flag.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: ["mail"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9668,7 +9668,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let flagSlash = SFSymbol(
         title: "flag.slash",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["mail", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9679,7 +9679,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let flagSlashFill = SFSymbol(
         title: "flag.slash.fill",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["mail", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9712,7 +9712,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let florinsignCircle = SFSymbol(
         title: "florinsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9734,7 +9734,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let florinsignSquare = SFSymbol(
         title: "florinsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9822,7 +9822,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let folderCircle = SFSymbol(
         title: "folder.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: ["move"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -9954,7 +9954,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let francsignCircle = SFSymbol(
         title: "francsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -9976,7 +9976,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let francsignSquare = SFSymbol(
         title: "francsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -10036,7 +10036,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F156
     static let gCircleFill = SFSymbol(
         title: "g.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -10062,7 +10062,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F176
     static let gSquareFill = SFSymbol(
         title: "g.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -10452,7 +10452,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let greaterthanCircle = SFSymbol(
         title: "greaterthan.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: [">"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -10474,7 +10474,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let greaterthanSquare = SFSymbol(
         title: "greaterthan.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: [">"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -10518,7 +10518,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let gridCircleFill = SFSymbol(
         title: "grid.circle.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -10529,7 +10529,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let guaranisignCircle = SFSymbol(
         title: "guaranisign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -10551,7 +10551,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let guaranisignSquare = SFSymbol(
         title: "guaranisign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -10598,7 +10598,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F157
     static let hCircleFill = SFSymbol(
         title: "h.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -10624,7 +10624,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F177
     static let hSquareFill = SFSymbol(
         title: "h.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -10746,7 +10746,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let handRaisedSlash = SFSymbol(
         title: "hand.raised.slash",
-        categories: [.human, .multicolor, .privacyAndSecurity, .draw],
+        categories: [.human, .multicolor, .privacyAndSecurity],
         searchTerms: ["privacy", "remove", "unblock"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -10757,7 +10757,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let handRaisedSlashFill = SFSymbol(
         title: "hand.raised.slash.fill",
-        categories: [.human, .privacyAndSecurity, .draw],
+        categories: [.human, .privacyAndSecurity],
         searchTerms: ["privacy", "remove", "unblock"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -10867,7 +10867,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let heartCircleFill = SFSymbol(
         title: "heart.circle.fill",
-        categories: [.health, .multicolor],
+        categories: [.health, .multicolor, .draw],
         searchTerms: ["love", "medical"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -10878,7 +10878,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, multicolor
     static let heartFill = SFSymbol(
         title: "heart.fill",
-        categories: [.health, .multicolor],
+        categories: [.health, .multicolor, .draw],
         searchTerms: ["love", "medical"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .multicolor]
@@ -10911,7 +10911,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let heartSlashCircleFill = SFSymbol(
         title: "heart.slash.circle.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11051,7 +11051,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hryvniasignCircle = SFSymbol(
         title: "hryvniasign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11073,7 +11073,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let hryvniasignSquare = SFSymbol(
         title: "hryvniasign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11120,7 +11120,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F158
     static let iCircleFill = SFSymbol(
         title: "i.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11146,7 +11146,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F178
     static let iSquareFill = SFSymbol(
         title: "i.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11211,7 +11211,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iCloud service.
     static let icloudAndArrowUpFill = SFSymbol(
         title: "icloud.and.arrow.up.fill",
-        categories: [.connectivity],
+        categories: [.connectivity, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -11224,7 +11224,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iCloud service.
     static let icloudCircle = SFSymbol(
         title: "icloud.circle",
-        categories: [.connectivity, .multicolor, .variable, .draw],
+        categories: [.connectivity, .multicolor, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11263,7 +11263,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iCloud service.
     static let icloudSlash = SFSymbol(
         title: "icloud.slash",
-        categories: [.connectivity, .multicolor, .draw],
+        categories: [.connectivity, .multicolor],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11276,7 +11276,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s iCloud service.
     static let icloudSlashFill = SFSymbol(
         title: "icloud.slash.fill",
-        categories: [.connectivity, .multicolor, .draw],
+        categories: [.connectivity, .multicolor],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11310,7 +11310,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let indianrupeesignCircle = SFSymbol(
         title: "indianrupeesign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11332,7 +11332,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let indianrupeesignSquare = SFSymbol(
         title: "indianrupeesign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11365,7 +11365,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let infoCircle = SFSymbol(
         title: "info.circle",
-        categories: [.multicolor, .variable, .draw],
+        categories: [.multicolor, .variable],
         searchTerms: ["info"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11412,7 +11412,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F159
     static let jCircleFill = SFSymbol(
         title: "j.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11438,7 +11438,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F179
     static let jSquareFill = SFSymbol(
         title: "j.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11451,7 +11451,7 @@ public extension SFSymbol {
     /// - Unicode: U+24C0
     static let kCircle = SFSymbol(
         title: "k.circle",
-        categories: [.indices, .variable, .draw],
+        categories: [.indices, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -11477,7 +11477,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F13A
     static let kSquare = SFSymbol(
         title: "k.square",
-        categories: [.indices, .draw],
+        categories: [.indices],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -11524,7 +11524,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let kipsignCircle = SFSymbol(
         title: "kipsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11546,7 +11546,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let kipsignSquare = SFSymbol(
         title: "kipsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11582,7 +11582,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F15B
     static let lCircleFill = SFSymbol(
         title: "l.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11608,7 +11608,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F17B
     static let lSquareFill = SFSymbol(
         title: "l.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -11633,7 +11633,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let larisignCircle = SFSymbol(
         title: "larisign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11655,7 +11655,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let larisignSquare = SFSymbol(
         title: "larisign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11712,7 +11712,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lessthanCircle = SFSymbol(
         title: "lessthan.circle",
-        categories: [.math, .variable, .draw],
+        categories: [.math, .variable],
         searchTerms: ["<"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11734,7 +11734,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lessthanSquare = SFSymbol(
         title: "lessthan.square",
-        categories: [.math, .draw],
+        categories: [.math],
         searchTerms: ["<"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11800,7 +11800,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lightbulbSlash = SFSymbol(
         title: "lightbulb.slash",
-        categories: [.home, .objectsAndTools, .draw],
+        categories: [.home, .objectsAndTools],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11885,7 +11885,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let linkCircle = SFSymbol(
         title: "link.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -11933,7 +11933,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lirasignCircle = SFSymbol(
         title: "lirasign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -11955,7 +11955,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let lirasignSquare = SFSymbol(
         title: "lirasign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -12084,7 +12084,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let locationCircle = SFSymbol(
         title: "location.circle",
-        categories: [.arrows, .maps, .multicolor, .variable, .draw],
+        categories: [.arrows, .maps, .multicolor, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12161,7 +12161,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let locationSlash = SFSymbol(
         title: "location.slash",
-        categories: [.arrows, .maps, .multicolor, .draw],
+        categories: [.arrows, .maps, .multicolor],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12172,7 +12172,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let locationSlashFill = SFSymbol(
         title: "location.slash.fill",
-        categories: [.arrows, .maps, .multicolor, .draw],
+        categories: [.arrows, .maps, .multicolor],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12194,7 +12194,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let lockCircle = SFSymbol(
         title: "lock.circle",
-        categories: [.multicolor, .objectsAndTools, .privacyAndSecurity, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .privacyAndSecurity, .variable],
         searchTerms: ["lock", "padlock", "password", "security"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12321,7 +12321,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let lockSlash = SFSymbol(
         title: "lock.slash",
-        categories: [.multicolor, .objectsAndTools, .privacyAndSecurity, .draw],
+        categories: [.multicolor, .objectsAndTools, .privacyAndSecurity],
         searchTerms: ["padlock", "password", "remove", "security"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12332,7 +12332,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let lockSlashFill = SFSymbol(
         title: "lock.slash.fill",
-        categories: [.multicolor, .objectsAndTools, .privacyAndSecurity, .draw],
+        categories: [.multicolor, .objectsAndTools, .privacyAndSecurity],
         searchTerms: ["padlock", "password", "remove", "security"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12357,7 +12357,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F15C
     static let mCircleFill = SFSymbol(
         title: "m.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -12383,7 +12383,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F17C
     static let mSquareFill = SFSymbol(
         title: "m.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -12393,12 +12393,14 @@ public extension SFSymbol {
     /// macwindow
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "interfaceWindow", message: "Use 'interfaceWindow' instead. This symbol has been renamed.")
     static let macwindow = SFSymbol(
         title: "macwindow",
-        categories: [.multicolor],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "interface.window"
     )
 
     /// magnifyingglass
@@ -12417,7 +12419,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let magnifyingglassCircle = SFSymbol(
         title: "magnifyingglass.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: ["search"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -12439,7 +12441,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let manatsignCircle = SFSymbol(
         title: "manatsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -12461,7 +12463,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let manatsignSquare = SFSymbol(
         title: "manatsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -12549,7 +12551,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let memoriesBadgeMinus = SFSymbol(
         title: "memories.badge.minus",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: ["arrow", "play", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12560,7 +12562,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let memoriesBadgePlus = SFSymbol(
         title: "memories.badge.plus",
-        categories: [.arrows, .multicolor],
+        categories: [.arrows, .multicolor, .draw],
         searchTerms: ["add", "arrow", "play"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -12585,7 +12587,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s Messages app.
     static let messageCircle = SFSymbol(
         title: "message.circle",
-        categories: [.communication, .multicolor, .variable, .draw],
+        categories: [.communication, .multicolor, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -12712,7 +12714,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let millsignCircle = SFSymbol(
         title: "millsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -12734,7 +12736,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let millsignSquare = SFSymbol(
         title: "millsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -12870,7 +12872,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let moonCircle = SFSymbol(
         title: "moon.circle",
-        categories: [.nature, .variable, .weather, .draw],
+        categories: [.nature, .variable, .weather],
         searchTerms: ["dnd", "do not disturb", "weather"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -13030,14 +13032,14 @@ public extension SFSymbol {
     /// music.mic
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
     /// - Layersets: monochrome
-    @available(*, deprecated, renamed: "musicMicrophone", message: "Use 'musicMicrophone' instead. This symbol has been renamed.")
+    @available(*, deprecated, renamed: "microphoneDynamicOnStand", message: "Use 'microphoneDynamicOnStand' instead. This symbol has been renamed.")
     static let musicMic = SFSymbol(
         title: "music.mic",
         categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome],
-        deprecatedNewName: "music.microphone"
+        deprecatedNewName: "microphone.dynamic.on.stand"
     )
 
     /// music.note
@@ -13081,7 +13083,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F15D
     static let nCircleFill = SFSymbol(
         title: "n.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -13107,7 +13109,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F17D
     static let nSquareFill = SFSymbol(
         title: "n.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -13119,7 +13121,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let nairasignCircle = SFSymbol(
         title: "nairasign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -13141,7 +13143,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let nairasignSquare = SFSymbol(
         title: "nairasign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -13172,56 +13174,66 @@ public extension SFSymbol {
     /// number
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "numberSign", message: "Use 'numberSign' instead. This symbol has been renamed.")
     static let number = SFSymbol(
         title: "number",
-        categories: [.math],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "number.sign"
     )
 
     /// number.circle
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "numberSignCircle", message: "Use 'numberSignCircle' instead. This symbol has been renamed.")
     static let numberCircle = SFSymbol(
         title: "number.circle",
-        categories: [.math, .variable],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "number.sign.circle"
     )
 
     /// number.circle.fill
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "numberSignCircleFill", message: "Use 'numberSignCircleFill' instead. This symbol has been renamed.")
     static let numberCircleFill = SFSymbol(
         title: "number.circle.fill",
-        categories: [.math, .multicolor],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "number.sign.circle.fill"
     )
 
     /// number.square
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "numberSignSquare", message: "Use 'numberSignSquare' instead. This symbol has been renamed.")
     static let numberSquare = SFSymbol(
         title: "number.square",
-        categories: [.math],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "number.sign.square"
     )
 
     /// number.square.fill
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
     /// - Layersets: monochrome
+    @available(*, deprecated, renamed: "numberSignSquareFill", message: "Use 'numberSignSquareFill' instead. This symbol has been renamed.")
     static let numberSquareFill = SFSymbol(
         title: "number.square.fill",
-        categories: [.math, .multicolor],
+        categories: nil,
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
-        layersets: [.monochrome]
+        layersets: [.monochrome],
+        deprecatedNewName: "number.sign.square.fill"
     )
 
     /// o.circle
@@ -13243,7 +13255,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F15E
     static let oCircleFill = SFSymbol(
         title: "o.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -13269,7 +13281,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F17E
     static let oSquareFill = SFSymbol(
         title: "o.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -13308,7 +13320,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F15F
     static let pCircleFill = SFSymbol(
         title: "p.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -13334,7 +13346,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F17F
     static let pSquareFill = SFSymbol(
         title: "p.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -13447,7 +13459,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pauseCircle = SFSymbol(
         title: "pause.circle",
-        categories: [.media, .variable, .draw],
+        categories: [.media, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -13480,7 +13492,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pauseRectangle = SFSymbol(
         title: "pause.rectangle",
-        categories: [.media, .draw],
+        categories: [.media],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -13537,7 +13549,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pencilCircle = SFSymbol(
         title: "pencil.circle",
-        categories: [.editing, .objectsAndTools, .variable, .draw],
+        categories: [.editing, .objectsAndTools, .variable],
         searchTerms: ["write", "writing"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -13559,7 +13571,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pencilSlash = SFSymbol(
         title: "pencil.slash",
-        categories: [.editing, .objectsAndTools, .draw],
+        categories: [.editing, .objectsAndTools],
         searchTerms: ["remove", "write", "writing"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -13764,7 +13776,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let personCircle = SFSymbol(
         title: "person.circle",
-        categories: [.human, .variable, .draw],
+        categories: [.human, .variable],
         searchTerms: ["people", "user"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14025,7 +14037,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesetasignCircle = SFSymbol(
         title: "pesetasign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14047,7 +14059,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesetasignSquare = SFSymbol(
         title: "pesetasign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14069,7 +14081,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesosignCircle = SFSymbol(
         title: "pesosign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14091,7 +14103,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let pesosignSquare = SFSymbol(
         title: "pesosign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14168,7 +14180,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let phoneCircle = SFSymbol(
         title: "phone.circle",
-        categories: [.communication, .multicolor, .variable, .draw],
+        categories: [.communication, .multicolor, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -14201,7 +14213,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let phoneDownCircle = SFSymbol(
         title: "phone.down.circle",
-        categories: [.communication, .multicolor, .variable, .draw],
+        categories: [.communication, .multicolor, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -14361,7 +14373,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let pinSlash = SFSymbol(
         title: "pin.slash",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -14372,7 +14384,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let pinSlashFill = SFSymbol(
         title: "pin.slash.fill",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -14394,7 +14406,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let playCircle = SFSymbol(
         title: "play.circle",
-        categories: [.media, .variable, .draw],
+        categories: [.media, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14427,7 +14439,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let playRectangle = SFSymbol(
         title: "play.rectangle",
-        categories: [.media, .draw],
+        categories: [.media],
         searchTerms: ["slideshow"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14583,7 +14595,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let plusRectangleFillOnRectangleFill = SFSymbol(
         title: "plus.rectangle.fill.on.rectangle.fill",
-        categories: nil,
+        categories: [.draw],
         searchTerms: ["add"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14594,7 +14606,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let plusRectangleOnRectangle = SFSymbol(
         title: "plus.rectangle.on.rectangle",
-        categories: nil,
+        categories: [.draw],
         searchTerms: ["add"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14754,7 +14766,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let purchasedCircle = SFSymbol(
         title: "purchased.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -14790,7 +14802,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F160
     static let qCircleFill = SFSymbol(
         title: "q.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -14816,7 +14828,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F180
     static let qSquareFill = SFSymbol(
         title: "q.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -14864,7 +14876,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic
     static let questionmarkCircle = SFSymbol(
         title: "questionmark.circle",
-        categories: [.indices, .multicolor, .variable, .draw],
+        categories: [.indices, .multicolor, .variable],
         searchTerms: ["help"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -14918,7 +14930,7 @@ public extension SFSymbol {
     /// - Localizations: Arabic
     static let questionmarkSquare = SFSymbol(
         title: "questionmark.square",
-        categories: [.indices, .multicolor, .draw],
+        categories: [.indices, .multicolor],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -15013,7 +15025,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F161
     static let rCircleFill = SFSymbol(
         title: "r.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -15039,7 +15051,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F181
     static let rSquareFill = SFSymbol(
         title: "r.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -15169,7 +15181,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let rectangleBadgeCheckmark = SFSymbol(
         title: "rectangle.badge.checkmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -15180,7 +15192,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let rectangleBadgeXmark = SFSymbol(
         title: "rectangle.badge.xmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["x"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -15226,7 +15238,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome
     static let rectangleFill = SFSymbol(
         title: "rectangle.fill",
-        categories: [.shapes],
+        categories: [.shapes, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome]
@@ -15237,7 +15249,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let rectangleFillBadgeCheckmark = SFSymbol(
         title: "rectangle.fill.badge.checkmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -15248,7 +15260,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let rectangleFillBadgeXmark = SFSymbol(
         title: "rectangle.fill.badge.xmark",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["x"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -15643,7 +15655,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rublesignCircle = SFSymbol(
         title: "rublesign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -15665,7 +15677,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rublesignSquare = SFSymbol(
         title: "rublesign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -15687,7 +15699,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rupeesignCircle = SFSymbol(
         title: "rupeesign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -15709,7 +15721,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let rupeesignSquare = SFSymbol(
         title: "rupeesign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -15745,7 +15757,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F162
     static let sCircleFill = SFSymbol(
         title: "s.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -15771,7 +15783,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F182
     static let sSquareFill = SFSymbol(
         title: "s.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -15940,7 +15952,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let shieldSlash = SFSymbol(
         title: "shield.slash",
-        categories: [.objectsAndTools, .privacyAndSecurity, .draw],
+        categories: [.objectsAndTools, .privacyAndSecurity],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -15951,7 +15963,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let shieldSlashFill = SFSymbol(
         title: "shield.slash.fill",
-        categories: [.objectsAndTools, .privacyAndSecurity, .draw],
+        categories: [.objectsAndTools, .privacyAndSecurity],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -16056,7 +16068,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let slashCircleFill = SFSymbol(
         title: "slash.circle.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: ["/", "÷"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -16113,7 +16125,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let smallcircleCircleFill = SFSymbol(
         title: "smallcircle.circle.fill",
-        categories: [.multicolor],
+        categories: [.multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -16323,7 +16335,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let speakerSlash = SFSymbol(
         title: "speaker.slash",
-        categories: [.objectsAndTools, .draw],
+        categories: [.objectsAndTools],
         searchTerms: ["mute", "remove", "volume"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -16336,7 +16348,7 @@ public extension SFSymbol {
     /// - Localizations: Right-to-Left
     static let speakerSlashFill = SFSymbol(
         title: "speaker.slash.fill",
-        categories: [.objectsAndTools, .draw],
+        categories: [.objectsAndTools],
         searchTerms: ["mute", "remove", "volume"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical],
@@ -16433,7 +16445,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let squareAndArrowDownFill = SFSymbol(
         title: "square.and.arrow.down.fill",
-        categories: nil,
+        categories: [.draw],
         searchTerms: ["download", "import", "save"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -16477,7 +16489,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let squareAndArrowUpFill = SFSymbol(
         title: "square.and.arrow.up.fill",
-        categories: nil,
+        categories: [.draw],
         searchTerms: ["export", "share", "sharrow", "upload"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -16546,7 +16558,7 @@ public extension SFSymbol {
     /// - Unicode: U+25A0
     static let squareFill = SFSymbol(
         title: "square.fill",
-        categories: [.shapes],
+        categories: [.shapes, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome],
@@ -16904,7 +16916,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let starCircle = SFSymbol(
         title: "star.circle",
-        categories: [.multicolor, .variable, .draw],
+        categories: [.multicolor, .variable],
         searchTerms: ["favorite"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -16952,7 +16964,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let starSlash = SFSymbol(
         title: "star.slash",
-        categories: [.multicolor, .draw],
+        categories: [.multicolor],
         searchTerms: ["favorite", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -16963,7 +16975,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let starSlashFill = SFSymbol(
         title: "star.slash.fill",
-        categories: [.multicolor, .draw],
+        categories: [.multicolor],
         searchTerms: ["favorite", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -16996,7 +17008,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let sterlingsignCircle = SFSymbol(
         title: "sterlingsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -17018,7 +17030,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let sterlingsignSquare = SFSymbol(
         title: "sterlingsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -17051,7 +17063,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let stopCircle = SFSymbol(
         title: "stop.circle",
-        categories: [.media, .variable, .draw],
+        categories: [.media, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -17410,7 +17422,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F163
     static let tCircleFill = SFSymbol(
         title: "t.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -17436,7 +17448,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F183
     static let tSquareFill = SFSymbol(
         title: "t.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -17511,7 +17523,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tagCircle = SFSymbol(
         title: "tag.circle",
-        categories: [.objectsAndTools, .variable, .draw],
+        categories: [.objectsAndTools, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -17570,7 +17582,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tengesignCircle = SFSymbol(
         title: "tengesign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -17592,7 +17604,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tengesignSquare = SFSymbol(
         title: "tengesign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -18050,7 +18062,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let trashCircle = SFSymbol(
         title: "trash.circle",
-        categories: [.multicolor, .objectsAndTools, .variable, .draw],
+        categories: [.multicolor, .objectsAndTools, .variable],
         searchTerms: ["mail", "trash"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -18083,7 +18095,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let trashSlash = SFSymbol(
         title: "trash.slash",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -18094,7 +18106,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical, multicolor
     static let trashSlashFill = SFSymbol(
         title: "trash.slash.fill",
-        categories: [.multicolor, .objectsAndTools, .draw],
+        categories: [.multicolor, .objectsAndTools],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor]
@@ -18276,7 +18288,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tugriksignCircle = SFSymbol(
         title: "tugriksign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -18298,7 +18310,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tugriksignSquare = SFSymbol(
         title: "tugriksign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -18331,7 +18343,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let turkishlirasignCircle = SFSymbol(
         title: "turkishlirasign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -18353,7 +18365,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let turkishlirasignSquare = SFSymbol(
         title: "turkishlirasign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -18386,7 +18398,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let tvCircle = SFSymbol(
         title: "tv.circle",
-        categories: [.devices, .variable, .draw],
+        categories: [.devices, .variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -18459,7 +18471,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F164
     static let uCircleFill = SFSymbol(
         title: "u.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18485,7 +18497,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F184
     static let uSquareFill = SFSymbol(
         title: "u.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18557,7 +18569,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F165
     static let vCircleFill = SFSymbol(
         title: "v.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18583,7 +18595,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F185
     static let vSquareFill = SFSymbol(
         title: "v.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18635,7 +18647,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
     static let videoCircle = SFSymbol(
         title: "video.circle",
-        categories: [.communication, .multicolor, .variable, .draw],
+        categories: [.communication, .multicolor, .variable],
         searchTerms: ["facetime"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18674,7 +18686,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
     static let videoSlash = SFSymbol(
         title: "video.slash",
-        categories: [.communication, .multicolor, .draw],
+        categories: [.communication, .multicolor],
         searchTerms: ["facetime", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18687,7 +18699,7 @@ public extension SFSymbol {
     /// - Warning: This symbol may not be modified and may only be used to refer to Apple’s FaceTime app.
     static let videoSlashFill = SFSymbol(
         title: "video.slash.fill",
-        categories: [.communication, .multicolor, .draw],
+        categories: [.communication, .multicolor],
         searchTerms: ["facetime", "remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18732,7 +18744,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let viewfinderCircle = SFSymbol(
         title: "viewfinder.circle",
-        categories: [.variable, .draw],
+        categories: [.variable],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -18768,7 +18780,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F166
     static let wCircleFill = SFSymbol(
         title: "w.circle.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18794,7 +18806,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F186
     static let wSquareFill = SFSymbol(
         title: "w.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -18931,7 +18943,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, multicolor
     static let wifi = SFSymbol(
         title: "wifi",
-        categories: [.connectivity, .multicolor, .variable],
+        categories: [.connectivity, .multicolor, .variable, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .multicolor]
@@ -18950,13 +18962,13 @@ public extension SFSymbol {
 
     /// wifi.slash
     /// - Since: iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0
-    /// - Layersets: monochrome, hierarchical, multicolor
+    /// - Layersets: monochrome, hierarchical
     static let wifiSlash = SFSymbol(
         title: "wifi.slash",
-        categories: [.connectivity, .multicolor],
+        categories: [.connectivity, .draw],
         searchTerms: ["remove"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
-        layersets: [.monochrome, .hierarchical, .multicolor]
+        layersets: [.monochrome, .hierarchical]
     )
 
     /// wind
@@ -18986,7 +18998,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let wonsignCircle = SFSymbol(
         title: "wonsign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -19008,7 +19020,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let wonsignSquare = SFSymbol(
         title: "wonsign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -19070,7 +19082,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F167
     static let xCircleFill = SFSymbol(
         title: "x.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -19096,7 +19108,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F187
     static let xSquareFill = SFSymbol(
         title: "x.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -19308,7 +19320,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F168
     static let yCircleFill = SFSymbol(
         title: "y.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -19334,7 +19346,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F188
     static let ySquareFill = SFSymbol(
         title: "y.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -19346,7 +19358,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let yensignCircle = SFSymbol(
         title: "yensign.circle",
-        categories: [.commerce, .indices, .variable, .draw],
+        categories: [.commerce, .indices, .variable],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -19368,7 +19380,7 @@ public extension SFSymbol {
     /// - Layersets: monochrome, hierarchical
     static let yensignSquare = SFSymbol(
         title: "yensign.square",
-        categories: [.commerce, .indices, .draw],
+        categories: [.commerce, .indices],
         searchTerms: ["currencies", "currency"],
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical]
@@ -19404,7 +19416,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F169
     static let zCircleFill = SFSymbol(
         title: "z.circle.fill",
-        categories: [.gaming, .indices, .multicolor],
+        categories: [.gaming, .indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
@@ -19430,7 +19442,7 @@ public extension SFSymbol {
     /// - Unicode: U+1F189
     static let zSquareFill = SFSymbol(
         title: "z.square.fill",
-        categories: [.indices, .multicolor],
+        categories: [.indices, .multicolor, .draw],
         searchTerms: nil,
         releaseInfo: ReleaseInfo(iOS: 13.0, macOS: 10.15, tvOS: 13.0, watchOS: 6.0, visionOS: 1.0),
         layersets: [.monochrome, .hierarchical, .multicolor],
